@@ -15,8 +15,16 @@
     "skinning": "stock-system:skinning",
     "tailoring": "stock-system:tailoring"
   },
+  "classes": ["stock-system:warrior", "stock-system:paladin", "stock-system:druid", "stock-system:mage"],
+  "levelCap": 60,
+  "origins": [
+    {
+      "origin": "stock-system:human",
+      "arrivals": ["xz6piwt3"]
+    }
+  ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:27:12Z"
+    "at": "2026-12-19T23:11:37Z"
   }
 }
