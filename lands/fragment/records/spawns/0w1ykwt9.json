@@ -1,6 +1,6 @@
 {
   "id": "0w1ykwt9",
-  "npc": "frgentry",
+  "npc": "frgentel",
   "at": [708.0, null, 478.0],
   "yaw": 180.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Clerk",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:18Z"
+    "at": "2026-12-19T23:36:54Z"
   }
 }

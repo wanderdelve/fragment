@@ -1,7 +1,7 @@
 {
   "id": "pvm96jd4",
-  "npc": "frgentry",
-  "at": [811.2, 19.75, 325.1],
+  "npc": "frgentgn",
+  "at": [811.2, 21.5, 325.1],
   "yaw": 0.0,
   "levels": 10,
   "respawn": 300,
@@ -11,6 +11,6 @@
   "title": "Gems and Metals",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:25:39Z"
+    "at": "2026-12-19T23:37:05Z"
   }
 }

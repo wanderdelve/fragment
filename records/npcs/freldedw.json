@@ -1,0 +1,59 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [4, 4.6],
+    "build": [0.6, 1],
+    "hair": ["bun", "short", "receding"],
+    "beard": ["full", "full", "goatee"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#8a8680", "#b8b4ac", "#d8d4cc"],
+      "primary": ["#6a6458", "#5a6068", "#70584a"],
+      "secondary": ["#3e3a34"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#6a6458", "#5a6068", "#70584a"],
+          ["#3a3028"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#3e3a34"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "limbs": [0.6, 1],
+    "shoulders": [0.6, 1],
+    "jaw": [0.6, 1],
+    "legs": [0.15, 0.3],
+    "head": [0.55, 0.7],
+    "faceLength": [0, 0.2],
+    "nose": ["bulbous", "broad"]
+  },
+  "reaction": "friendly",
+  "name": "Old townsfolk, dwarf",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "id": "freldedw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T23:36:50Z"
+  }
+}

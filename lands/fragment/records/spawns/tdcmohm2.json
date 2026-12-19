@@ -1,6 +1,6 @@
 {
   "id": "tdcmohm2",
-  "npc": "frchildr",
+  "npc": "frchilgn",
   "at": [291.0, null, 727.0],
   "yaw": 270.0,
   "levels": 10,
@@ -10,6 +10,6 @@
   "dialogue": "frrobi46",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:16Z"
+    "at": "2026-12-19T23:36:56Z"
   }
 }

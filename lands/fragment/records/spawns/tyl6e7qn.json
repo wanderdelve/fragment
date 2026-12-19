@@ -1,6 +1,6 @@
 {
   "id": "tyl6e7qn",
-  "npc": "frgentry",
+  "npc": "frgentha",
   "at": [757.0, null, 615.0],
   "yaw": 180.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Travelling merchant",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:19Z"
+    "at": "2026-12-19T23:36:55Z"
   }
 }

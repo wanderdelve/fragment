@@ -1,6 +1,6 @@
 {
   "id": "i07nmwmt",
-  "npc": "frelders",
+  "npc": "freldedw",
   "at": [1034.0, null, 648.0],
   "yaw": 247.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Keeps the graveyard",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:11Z"
+    "at": "2026-12-19T23:36:51Z"
   }
 }

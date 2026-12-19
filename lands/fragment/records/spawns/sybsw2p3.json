@@ -1,6 +1,6 @@
 {
   "id": "sybsw2p3",
-  "npc": "frcrafts",
+  "npc": "frcrafel",
   "at": [553.0, 21.0, 424.0],
   "yaw": 323.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Weaver",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:25:28Z"
+    "at": "2026-12-19T23:36:52Z"
   }
 }

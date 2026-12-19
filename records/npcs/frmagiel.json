@@ -1,0 +1,58 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.7, 6.5],
+    "build": [-0.2, 0.5],
+    "hair": ["long", "braids", "ponytail", "bun", "topknot"],
+    "beard": ["none"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#8a8680", "#b8b4ac", "#d8d4cc"],
+      "primary": ["#3a3470"],
+      "secondary": ["#26244a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#3a3470"],
+          ["#9ad0e0"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#26244a"],
+          ["#9ad0e0"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"]
+  },
+  "reaction": "friendly",
+  "name": "Enchanter, elf",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "id": "frmagiel",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T23:36:53Z"
+  }
+}

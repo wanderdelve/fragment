@@ -1,0 +1,58 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [3.2, 3.8],
+    "build": [0.3, 0.65],
+    "hair": ["short", "bun", "long"],
+    "beard": ["none"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#2a1a12", "#4a2e1c", "#6b4526", "#8a5a2e", "#a8763e", "#7a2e1a", "#1a1614"],
+      "primary": ["#5a2430", "#2e3a5a"],
+      "secondary": ["#2a2630"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#5a2430", "#2e3a5a"],
+          ["#c8a450"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#2a2630"],
+          ["#c8a450"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "legs": [0.3, 0.4],
+    "head": [0.65, 0.75],
+    "faceLength": [0.35, 0.5],
+    "eyeSize": [0.65, 0.85],
+    "feet": [0.85, 1],
+    "ears": "peaked"
+  },
+  "reaction": "friendly",
+  "name": "Gentlefolk, halfling",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "id": "frgentha",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T23:36:55Z"
+  }
+}

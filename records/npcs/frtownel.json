@@ -1,0 +1,58 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.7, 6.5],
+    "build": [-0.2, 0.5],
+    "hair": ["long", "braids", "ponytail", "bun", "topknot"],
+    "beard": ["none"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#2a1a12", "#4a2e1c", "#6b4526", "#8a5a2e", "#a8763e", "#7a2e1a", "#1a1614"],
+      "primary": ["#6a4a5a", "#4a5a6e", "#7a5a3a", "#5a6a4a"],
+      "secondary": ["#4a4238", "#3a3a44"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#6a4a5a", "#4a5a6e", "#7a5a3a", "#5a6a4a"],
+          ["#3a3028"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#4a4238", "#3a3a44"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"]
+  },
+  "reaction": "friendly",
+  "name": "Townsfolk, elf",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "id": "frtownel",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T23:36:52Z"
+  }
+}

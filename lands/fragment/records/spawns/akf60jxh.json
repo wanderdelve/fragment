@@ -1,6 +1,6 @@
 {
   "id": "akf60jxh",
-  "npc": "frelders",
+  "npc": "freldedw",
   "at": [946.3, null, 369.2],
   "yaw": 11.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Retired miner",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:10Z"
+    "at": "2026-12-19T23:36:51Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "bnfv4pnt",
-  "npc": "frtownfk",
+  "npc": "frtownha",
   "at": [744.0, null, 437.0],
   "yaw": 227.0,
   "levels": 10,
@@ -14,6 +14,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:25:47Z"
+    "at": "2026-12-19T23:36:54Z"
   }
 }

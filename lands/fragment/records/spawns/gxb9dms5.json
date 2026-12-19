@@ -1,6 +1,6 @@
 {
   "id": "gxb9dms5",
-  "npc": "frcrafts",
+  "npc": "frcrafdw",
   "at": [968.8, null, 632.0],
   "yaw": 159.0,
   "levels": 10,
@@ -11,6 +11,6 @@
   "title": "Potter",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:26:04Z"
+    "at": "2026-12-19T23:36:51Z"
   }
 }

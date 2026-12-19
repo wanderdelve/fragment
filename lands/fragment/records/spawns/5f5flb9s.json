@@ -1,6 +1,6 @@
 {
   "id": "5f5flb9s",
-  "npc": "frapothe",
+  "npc": "frapotel",
   "at": [555.0, 21.25, 350.0],
   "yaw": 180.0,
   "levels": 10,
@@ -15,6 +15,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T16:25:24Z"
+    "at": "2026-12-19T23:36:52Z"
   }
 }

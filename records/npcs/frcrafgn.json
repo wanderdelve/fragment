@@ -1,0 +1,58 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [2.8, 3.4],
+    "build": [0.3, 0.65],
+    "hair": ["short", "long", "bun", "braids", "ponytail"],
+    "beard": ["none", "none", "goatee"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#2a1a12", "#4a2e1c", "#6b4526", "#8a5a2e", "#a8763e", "#7a2e1a", "#1a1614"],
+      "primary": ["#7a5c3e", "#6a6a58", "#5c4a3c"],
+      "secondary": ["#3e382e"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#7a5c3e", "#6a6a58", "#5c4a3c"],
+          ["#a8885a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#3e382e"],
+          ["#a8885a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "legs": [0.25, 0.35],
+    "head": [0.8, 0.95],
+    "faceLength": [0.4, 0.5],
+    "eyeSize": [0.8, 1],
+    "nose": ["large", "bulbous", "human"],
+    "ears": ["pointed", "long"]
+  },
+  "reaction": "friendly",
+  "name": "Craftsperson, gnome",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "id": "frcrafgn",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T23:36:56Z"
+  }
+}
