@@ -21,10 +21,26 @@
     {
       "origin": "stock-system:human",
       "arrivals": ["xz6piwt3"]
+    },
+    {
+      "origin": "stock-system:dwarf",
+      "arrivals": ["xz6piwt3"]
+    },
+    {
+      "origin": "stock-system:elf",
+      "arrivals": ["xz6piwt3"]
+    },
+    {
+      "origin": "stock-system:halfling",
+      "arrivals": ["xz6piwt3"]
+    },
+    {
+      "origin": "stock-system:gnome",
+      "arrivals": ["xz6piwt3"]
     }
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T23:11:37Z"
+    "at": "2026-12-19T23:35:56Z"
   }
 }
