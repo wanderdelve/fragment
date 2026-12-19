@@ -24,8 +24,6 @@
 {"kind":"stock-objects:b1ml03es","at":[1979.5,363.75],"turn":354.375,"scale":1.09}
 {"kind":"stock-trees:b0ib4ppx","at":[13.0,365.0],"turn":281.25,"scale":0.82,"byHand":true}
 {"kind":"stock-objects:b1jj4gs3","at":[383.0,368.0],"turn":270.0,"scale":1.05}
-{"kind":"stock-objects:b11r2fiq","at":[667.5,374.25],"turn":315.0,"scale":0.85}
-{"kind":"stock-trees:b1qemd3e","at":[1064.0,378.0],"turn":264.375,"scale":0.83,"byHand":true}
 {"kind":"stock-trees:b03605q3","at":[1197.0,378.0],"turn":337.5,"scale":0.99,"byHand":true}
 {"kind":"stock-trees:b03fzrf2","at":[1990.0,382.0],"turn":202.5,"scale":1.01,"byHand":true}
 {"kind":"stock-trees:b1uivxjz","at":[1543.0,386.75],"turn":337.5,"scale":1.14}
@@ -40,7 +38,6 @@
 {"kind":"stock-trees:b03fzrf2","at":[1156.0,466.0],"turn":157.5,"scale":0.9,"byHand":true}
 {"kind":"stock-objects:b19t88s2","at":[1174.25,466.5],"turn":123.75,"scale":0.98}
 {"kind":"stock-trees:b03fzrf2","at":[2042.0,468.0],"turn":112.5,"scale":0.96,"byHand":true}
-{"kind":"stock-trees:b09i95cn","at":[741.75,476.0],"turn":309.375,"scale":1.15}
 {"kind":"stock-trees:b03605q3","at":[2176.0,476.0],"turn":292.5,"scale":0.83,"byHand":true}
 {"kind":"stock-trees:b1usvj8y","at":[1586.0,493.0],"turn":140.625,"scale":0.84,"byHand":true}
 {"kind":"stock-trees:b04txrvx","at":[1952.0,494.0],"turn":95.625,"scale":0.88,"byHand":true}
@@ -56,7 +53,6 @@
 {"kind":"stock-trees:b03fzrf2","at":[1846.0,550.0],"turn":157.5,"scale":1.04,"byHand":true}
 {"kind":"stock-trees:b03fzrf2","at":[130.0,564.0],"turn":343.125,"scale":0.85,"byHand":true}
 {"kind":"stock-trees:b0tklucp","at":[975.0,566.0],"turn":298.125,"scale":0.75,"byHand":true}
-{"kind":"stock-objects:b1n4zasq","at":[416.75,566.25],"turn":112.5,"scale":0.8}
 {"kind":"stock-trees:b09i95cn","at":[1174.25,566.5],"turn":331.875,"scale":1.03}
 {"kind":"stock-objects:b0ryfh9a","at":[915.25,568.0],"turn":118.125,"scale":0.93}
 {"kind":"stock-trees:b07ogrla","at":[2174.0,568.0],"turn":185.625,"scale":1.01,"byHand":true}

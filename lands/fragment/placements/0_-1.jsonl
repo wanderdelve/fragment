@@ -55,10 +55,8 @@
 {"kind":"stock-objects:b18fa8b7","at":[1007.0,-575.75],"turn":73.125,"scale":0.8}
 {"kind":"stock-trees:b0a28cql","at":[551.25,-571.25],"turn":90.0,"scale":0.85}
 {"kind":"stock-objects:b0t2dw16","at":[1647.75,-537.75],"turn":315.0,"scale":1.07}
-{"kind":"stock-objects:b1m10w0u","at":[39.75,-535.0],"turn":0.0,"scale":0.98}
 {"kind":"stock-objects:b0qkebag","at":[890.75,-527.0],"turn":320.625,"scale":1.12}
 {"kind":"stock-objects:b0t2dw16","at":[579.0,-463.0],"turn":151.875,"scale":0.95}
-{"kind":"stock-objects:b18p9u06","at":[327.5,-421.5],"turn":123.75,"scale":1.14}
 {"kind":"stock-objects:b19j8n33","at":[1667.75,-418.0],"turn":303.75,"scale":1.08}
 {"kind":"stock-objects:b0rycbrb","at":[2444.75,-377.75],"turn":123.75,"scale":1.15}
 {"kind":"stock-objects:b1n4zasq","at":[2134.0,-365.0],"turn":326.25,"scale":1.13}
@@ -80,7 +78,6 @@
 {"kind":"stock-objects:b0s8bxga","at":[935.5,-155.0],"turn":78.75,"scale":1.0}
 {"kind":"stock-objects:b0r4dioe","at":[1712.5,-144.5],"turn":28.125,"scale":1.04}
 {"kind":"stock-objects:b0owgp4m","at":[1198.25,-139.5],"turn":298.125,"scale":0.99}
-{"kind":"stock-trees:b1v2v4xx","at":[1258.0,-124.75],"turn":348.75,"scale":0.86}
 {"kind":"stock-trees:b09s8r1m","at":[759.0,-112.5],"turn":151.875,"scale":0.82}
 {"kind":"stock-objects:b0qudwzf","at":[787.0,-107.75],"turn":315.0,"scale":1.13}
 {"kind":"stock-trees:b1qemd3e","at":[2449.0,-105.0],"turn":33.75,"scale":0.74,"byHand":true}
