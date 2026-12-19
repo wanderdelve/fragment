@@ -1,0 +1,26 @@
+{
+  "at": [2452.17, 1.6, 105.83],
+  "turn": [270.0, 0, 0],
+  "outline": [
+    [0, 0],
+    [0.35, 0],
+    [0.35, 0.35],
+    [0, 0.35]
+  ],
+  "thickness": 11.5,
+  "surface": {
+    "color": "#7a5a3a",
+    "tile": {
+      "image": "stock-objects:biplank0",
+      "every": 3,
+      "jitter": 0.1
+    },
+    "palette": ["#8a6a44", "#7a5a3a"]
+  },
+  "id": "wacvj4d5",
+  "template": "stock-structures:bstru017",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T15:03:56Z"
+  }
+}

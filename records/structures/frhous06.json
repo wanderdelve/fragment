@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 12,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-13, -38, 17, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-13, -38],
+          "to": [17, -38]
+        },
+        {
+          "from": [17, -38],
+          "to": [17, -22]
+        },
+        {
+          "from": [17, -22],
+          "to": [17, 0]
+        },
+        {
+          "from": [17, 0],
+          "to": [-13, 0]
+        },
+        {
+          "from": [-13, 0],
+          "to": [-13, -22]
+        },
+        {
+          "from": [-13, -22],
+          "to": [-13, -38]
+        },
+        {
+          "from": [-13, -22],
+          "to": [17, -22]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-13, -38],
+          "to": [17, -38],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 20
+            }
+          ]
+        },
+        {
+          "from": [17, -38],
+          "to": [17, -22],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            }
+          ]
+        },
+        {
+          "from": [17, -22],
+          "to": [17, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 9
+            }
+          ]
+        },
+        {
+          "from": [17, 0],
+          "to": [-13, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 10,
+              "along": 13
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 24
+            }
+          ]
+        },
+        {
+          "from": [-13, 0],
+          "to": [-13, -22],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 9
+            }
+          ]
+        },
+        {
+          "from": [-13, -22],
+          "to": [-13, -38],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            }
+          ]
+        },
+        {
+          "from": [-13, -22],
+          "to": [17, -22],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 18
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:bhome006",
+          "at": [-10.5, -11],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6.6, 5.72]
+          },
+          "height": 11.5
+        }
+      ],
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [2, -21.5],
+          "up": 7,
+          "yaw": 0
+        },
+        {
+          "kind": "sconce",
+          "at": [16.5, -11],
+          "up": 7,
+          "yaw": 270
+        },
+        {
+          "kind": "sconce",
+          "at": [2, -37.5],
+          "up": 7,
+          "yaw": 0
+        }
+      ],
+      "areas": [
+        [
+          [17, 0],
+          [-13, 0],
+          [-13, -38],
+          [17, -38]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [8.0, -0.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 10.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [3, 1]
+        },
+        {
+          "type": "door",
+          "at": [2.0, -22.6],
+          "up": 0.0,
+          "yaw": 3.142,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [6, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-13, -38],
+        [17, -38],
+        [17, 0],
+        [-13, 0]
+      ],
+      "y": 12,
+      "style": "gable",
+      "pitch": 50,
+      "overhang": 2,
+      "ridge": 90,
+      "sag": 2.6,
+      "clip": 0.5,
+      "surface": "thatch"
+    }
+  ],
+  "name": "Crooked cottage",
+  "id": "frhous06",
+  "theme": "stock-structures:timber",
+  "tags": ["home"],
+  "lean": 0.02,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T15:02:44Z"
+  }
+}

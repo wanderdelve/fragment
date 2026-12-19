@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "cellar",
+      "y": -12,
+      "height": 11,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-30, -46, 8, -10]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-30, -46],
+          "to": [8, -46]
+        },
+        {
+          "from": [8, -46],
+          "to": [8, -10]
+        },
+        {
+          "from": [8, -10],
+          "to": [-30, -10]
+        },
+        {
+          "from": [-30, -10],
+          "to": [-30, -46]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-30, -46],
+          "to": [8, -46],
+          "openings": []
+        },
+        {
+          "from": [8, -46],
+          "to": [8, -10],
+          "openings": []
+        },
+        {
+          "from": [8, -10],
+          "to": [-30, -10],
+          "openings": []
+        },
+        {
+          "from": [-30, -10],
+          "to": [-30, -46],
+          "openings": []
+        }
+      ],
+      "name": "Cellar",
+      "ambient": "dark",
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [7.5, -28],
+          "up": 6,
+          "yaw": 270
+        },
+        {
+          "kind": "sconce",
+          "at": [-10, -10.5],
+          "up": 6,
+          "yaw": 180
+        }
+      ],
+      "areas": [
+        [
+          [8, -10],
+          [-30, -10],
+          [-30, -46],
+          [8, -46]
+        ]
+      ]
+    },
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 14,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-30, -46, 38, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-30, -46],
+          "to": [12, -46]
+        },
+        {
+          "from": [12, -46],
+          "to": [38, -46]
+        },
+        {
+          "from": [38, -46],
+          "to": [38, -23]
+        },
+        {
+          "from": [38, -23],
+          "to": [38, 0]
+        },
+        {
+          "from": [38, 0],
+          "to": [12, 0]
+        },
+        {
+          "from": [12, 0],
+          "to": [-30, 0]
+        },
+        {
+          "from": [-30, 0],
+          "to": [-30, -46]
+        },
+        {
+          "from": [12, -46],
+          "to": [12, 0]
+        },
+        {
+          "from": [12, -23],
+          "to": [38, -23]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-30, -46],
+          "to": [12, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 5
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 19
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 33
+            }
+          ]
+        },
+        {
+          "from": [12, -46],
+          "to": [38, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [38, -46],
+          "to": [38, -23],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 10
+            }
+          ]
+        },
+        {
+          "from": [38, -23],
+          "to": [38, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 10
+            }
+          ]
+        },
+        {
+          "from": [38, 0],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [12, 0],
+          "to": [-30, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 2
+            },
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 8,
+              "door": {
+                "hinge": "end"
+              }
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 19
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 27
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 33
+            }
+          ]
+        },
+        {
+          "from": [-30, 0],
+          "to": [-30, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 21
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 36
+            }
+          ]
+        },
+        {
+          "from": [12, -46],
+          "to": [12, -23]
+        },
+        {
+          "from": [12, -23],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 7
+            }
+          ]
+        },
+        {
+          "from": [12, -23],
+          "to": [38, -23],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 10
+            }
+          ]
+        }
+      ],
+      "thickness": 1,
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [-6, -45.5],
+          "up": 7,
+          "yaw": 0
+        },
+        {
+          "kind": "sconce",
+          "at": [11.5, -6],
+          "up": 7,
+          "yaw": 270
+        },
+        {
+          "kind": "sconce",
+          "at": [-29.5, -24],
+          "up": 7,
+          "yaw": 90
+        },
+        {
+          "kind": "sconce",
+          "at": [37.5, -10],
+          "up": 7,
+          "yaw": 270
+        },
+        {
+          "kind": "sconce",
+          "at": [37.5, -34],
+          "up": 7,
+          "yaw": 270
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b0b7405w",
+          "at": [-2, -43.6],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [6.8, 2.8]
+          },
+          "height": 14
+        }
+      ],
+      "areas": [
+        [
+          [38, 0],
+          [-30, 0],
+          [-30, -46],
+          [38, -46]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [-8.0, -1.1],
+          "up": 0.0,
+          "yaw": 3.142,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [5, 1]
+        },
+        {
+          "type": "door",
+          "at": [13.1, -19.0],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [8, 0]
+        },
+        {
+          "type": "door",
+          "at": [19.0, -24.1],
+          "up": 0.0,
+          "yaw": 3.142,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [9, 0]
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "y": 15,
+      "height": 13,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-30, -46, 38, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-30, -46],
+          "to": [-14, -46]
+        },
+        {
+          "from": [-14, -46],
+          "to": [12, -46]
+        },
+        {
+          "from": [12, -46],
+          "to": [38, -46]
+        },
+        {
+          "from": [38, -46],
+          "to": [38, 0]
+        },
+        {
+          "from": [38, 0],
+          "to": [12, 0]
+        },
+        {
+          "from": [12, 0],
+          "to": [-30, 0]
+        },
+        {
+          "from": [-30, 0],
+          "to": [-30, -46]
+        },
+        {
+          "from": [-14, -46],
+          "to": [-14, -22]
+        },
+        {
+          "from": [12, -46],
+          "to": [12, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-30, -46],
+          "to": [-14, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [-14, -46],
+          "to": [12, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 11
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [12, -46],
+          "to": [38, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 11
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [38, -46],
+          "to": [38, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 21
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 36
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [38, 0],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 11
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [12, 0],
+          "to": [-30, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 5
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 19
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 33
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [-30, 0],
+          "to": [-30, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 21
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 36
+            }
+          ],
+          "paint": {
+            "left": "plaster"
+          }
+        },
+        {
+          "from": [-14, -46],
+          "to": [-14, -22],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 10
+            }
+          ]
+        },
+        {
+          "from": [12, -46],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 30
+            }
+          ]
+        }
+      ],
+      "thickness": 1,
+      "theme": "stock-structures:timber",
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-2, -12],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [-2, -34],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [25, -12],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [25, -34],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [-22, -36],
+          "up": 8
+        }
+      ],
+      "areas": [
+        [
+          [38, 0],
+          [-30, 0],
+          [-30, -46],
+          [38, -46]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [-12.9, -39.0],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [7, 0]
+        },
+        {
+          "type": "door",
+          "at": [13.1, -19.0],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [8, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "upper",
+      "foot": [-26, -5],
+      "head": [-26, -20],
+      "width": 5,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "cellar",
+      "upper": "ground",
+      "foot": [-26, -41],
+      "head": [-26, -27],
+      "width": 5
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-30, -46],
+        [38, -46],
+        [38, 0],
+        [-30, 0]
+      ],
+      "y": 28,
+      "style": "hip",
+      "pitch": 38,
+      "overhang": 3
+    }
+  ],
+  "name": "Mayor's house",
+  "id": "frmayor2",
+  "theme": "stock-structures:stone",
+  "tags": ["house", "town", "two-story", "cellar"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T15:02:47Z"
+  }
+}

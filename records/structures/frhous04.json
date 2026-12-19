@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-14, -34, 18, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-14, -34],
+          "to": [18, -34]
+        },
+        {
+          "from": [18, -34],
+          "to": [18, 0]
+        },
+        {
+          "from": [18, 0],
+          "to": [-14, 0]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -34]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-14, -34],
+          "to": [18, -34],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 22
+            }
+          ],
+          "paint": {
+            "left": "stoneBlocks"
+          }
+        },
+        {
+          "from": [18, -34],
+          "to": [18, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 24
+            }
+          ],
+          "paint": {
+            "left": "stoneBlocks"
+          }
+        },
+        {
+          "from": [18, 0],
+          "to": [-14, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 14
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 25
+            }
+          ],
+          "paint": {
+            "left": "stoneBlocks"
+          }
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -34],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 24
+            }
+          ],
+          "paint": {
+            "left": "stoneBlocks"
+          }
+        }
+      ],
+      "theme": "stock-structures:stone",
+      "objects": [
+        {
+          "type": "stock-objects:bhome006",
+          "at": [-11.5, -17],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6.6, 5.72]
+          },
+          "height": 11.5
+        }
+      ],
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [0, -33.5],
+          "up": 7,
+          "yaw": 0
+        },
+        {
+          "kind": "sconce",
+          "at": [17.5, -28],
+          "up": 7,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [18, 0],
+          [-14, 0],
+          [-14, -34],
+          [18, -34]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [8.0, -0.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [2, 1]
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "y": 14,
+      "height": 11,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-14, -34, 18, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-14, -34],
+          "to": [18, -34]
+        },
+        {
+          "from": [18, -34],
+          "to": [18, 0]
+        },
+        {
+          "from": [18, 0],
+          "to": [-14, 0]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -34]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-14, -34],
+          "to": [18, -34],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 22
+            }
+          ]
+        },
+        {
+          "from": [18, -34],
+          "to": [18, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 24
+            }
+          ]
+        },
+        {
+          "from": [18, 0],
+          "to": [-14, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 22
+            }
+          ]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -34],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 24
+            }
+          ]
+        }
+      ],
+      "thickness": 1,
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [-13.5, -17],
+          "up": 7,
+          "yaw": 90
+        },
+        {
+          "kind": "sconce",
+          "at": [0, -33.5],
+          "up": 7,
+          "yaw": 0
+        }
+      ],
+      "areas": [
+        [
+          [18, 0],
+          [-14, 0],
+          [-14, -34],
+          [18, -34]
+        ]
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "upper",
+      "foot": [14, -5],
+      "head": [14, -20],
+      "width": 5,
+      "rail": true
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-14, -34],
+        [18, -34],
+        [18, 0],
+        [-14, 0]
+      ],
+      "y": 25,
+      "style": "gable",
+      "pitch": 42,
+      "overhang": 2,
+      "ridge": 0,
+      "clip": 0.3,
+      "surface": "shingles"
+    }
+  ],
+  "name": "Stone-footed house",
+  "id": "frhous04",
+  "theme": "stock-structures:timber",
+  "tags": ["home", "two-story"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T15:02:43Z"
+  }
+}

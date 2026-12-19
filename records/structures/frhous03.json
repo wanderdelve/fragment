@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-14, -36, 14, 0]
+        },
+        {
+          "op": "add",
+          "rect": [14, -30, 26, -8]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-14, -36],
+          "to": [14, -36]
+        },
+        {
+          "from": [14, -36],
+          "to": [14, -30]
+        },
+        {
+          "from": [14, -30],
+          "to": [26, -30],
+          "height": 8
+        },
+        {
+          "from": [26, -30],
+          "to": [26, -8],
+          "height": 8
+        },
+        {
+          "from": [26, -8],
+          "to": [14, -8],
+          "height": 8
+        },
+        {
+          "from": [14, -8],
+          "to": [14, 0]
+        },
+        {
+          "from": [14, 0],
+          "to": [-14, 0]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -36]
+        },
+        {
+          "from": [14, -30],
+          "to": [14, -8]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-14, -36],
+          "to": [14, -36],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 5
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 19
+            }
+          ]
+        },
+        {
+          "from": [14, -36],
+          "to": [14, -30],
+          "openings": []
+        },
+        {
+          "from": [14, -30],
+          "to": [26, -30],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 2,
+              "height": 4,
+              "glass": true,
+              "along": 4
+            }
+          ],
+          "height": 8
+        },
+        {
+          "from": [26, -30],
+          "to": [26, -8],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 2,
+              "height": 4,
+              "glass": true,
+              "along": 9
+            }
+          ],
+          "height": 8
+        },
+        {
+          "from": [26, -8],
+          "to": [14, -8],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 2,
+              "height": 4,
+              "glass": true,
+              "along": 4
+            }
+          ],
+          "height": 8
+        },
+        {
+          "from": [14, -8],
+          "to": [14, 0],
+          "openings": []
+        },
+        {
+          "from": [14, 0],
+          "to": [-14, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 3
+            },
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 10
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 21
+            }
+          ]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -36],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 7
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 25
+            }
+          ]
+        },
+        {
+          "from": [14, -30],
+          "to": [14, -8],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 8
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:bhome006",
+          "at": [-11.5, -18],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6.6, 5.72]
+          },
+          "height": 11.5
+        }
+      ],
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [0, -35.5],
+          "up": 7,
+          "yaw": 0
+        },
+        {
+          "kind": "sconce",
+          "at": [13.5, -4],
+          "up": 7,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [14, -30],
+          [26, -30],
+          [26, -8],
+          [14, -8],
+          [14, 0],
+          [-14, 0],
+          [-14, -36],
+          [14, -36]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [8.0, -0.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [6, 1]
+        },
+        {
+          "type": "door",
+          "at": [14.6, -25.0],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [6.0, 0.2]
+          },
+          "opening": [8, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-14, -36],
+        [14, -36],
+        [14, 0],
+        [-14, 0]
+      ],
+      "y": 13,
+      "style": "gable",
+      "pitch": 46,
+      "overhang": 2,
+      "ridge": 90,
+      "sag": 1.2,
+      "surface": "clayTiles"
+    },
+    {
+      "outline": [
+        [14, -30],
+        [26, -30],
+        [26, -8],
+        [14, -8]
+      ],
+      "y": 8,
+      "style": "shed",
+      "pitch": 20,
+      "overhang": 1,
+      "ridge": 0,
+      "surface": "shingles"
+    }
+  ],
+  "name": "Cottage with a lean-to",
+  "id": "frhous03",
+  "theme": "stock-structures:cottage",
+  "tags": ["home"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T15:02:43Z"
+  }
+}
