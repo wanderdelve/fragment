@@ -1,0 +1,20 @@
+{
+  "id": "j7",
+  "ends": [
+    {
+      "net": "old-mine",
+      "at": [-978.0, 52.0, -1142.0]
+    },
+    {
+      "net": "high-cave",
+      "at": [-1034.5045, 68.0, -1121.8198]
+    }
+  ],
+  "width": 12.0,
+  "height": 12.0,
+  "style": "timbered",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T18:30:33Z"
+  }
+}

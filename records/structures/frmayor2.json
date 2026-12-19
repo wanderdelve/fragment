@@ -49,7 +49,14 @@
         {
           "from": [-30, -10],
           "to": [-30, -46],
-          "openings": []
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 9,
+              "along": 14
+            }
+          ]
         }
       ],
       "name": "Cellar",
@@ -75,6 +82,20 @@
           [-30, -46],
           [8, -46]
         ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [-28.9, -20.0],
+          "up": 0.0,
+          "yaw": -1.571,
+          "scale": 1,
+          "height": 9.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [3, 0]
+        }
       ]
     },
     {
@@ -755,6 +776,6 @@
   "tags": ["house", "town", "two-story", "cellar"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T15:02:47Z"
+    "at": "2026-12-19T18:30:26Z"
   }
 }

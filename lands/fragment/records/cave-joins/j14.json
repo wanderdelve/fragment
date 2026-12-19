@@ -1,0 +1,20 @@
+{
+  "id": "j14",
+  "ends": [
+    {
+      "net": "smugglers",
+      "at": [454.0, -60.0, 290.0]
+    },
+    {
+      "net": "linkstone",
+      "at": [482.0997, -72.0, 330.1424]
+    }
+  ],
+  "width": 12.0,
+  "height": 12.0,
+  "style": "arch",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T18:30:40Z"
+  }
+}

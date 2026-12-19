@@ -1,0 +1,24 @@
+{
+  "mouth": [-1515.0, 311.25, -1581.0],
+  "yaw": 0.0,
+  "width": 24.0,
+  "length": 64,
+  "style": "natural",
+  "slope": "level",
+  "net": "high-cave",
+  "id": "e2",
+  "carved": {
+    "mouth": [-1515.0, 311.25, -1581.0],
+    "yaw": 0.0,
+    "width": 24.0,
+    "length": 64,
+    "style": "natural",
+    "slope": "level",
+    "net": "high-cave",
+    "id": "e2"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T18:30:24Z"
+  }
+}
