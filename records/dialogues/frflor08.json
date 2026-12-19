@@ -1,0 +1,42 @@
+{
+  "id": "frflor08",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Oh, who did that to your sleeves? Never mind. Sit. We can save you.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to sew.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "I had a coat half made for a lady in the city. I still work on it. Somebody may want it.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "frdavy38",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I don't know these waters. Nobody does. But I've had three months to learn them.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to fish.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "If it's got two eyes, it's supper. More than that, put it back, and say sorry.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

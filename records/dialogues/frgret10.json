@@ -1,0 +1,42 @@
+{
+  "id": "frgret10",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Smell? What smell? Bring me a hide and I'll show you what it's good for.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to work leather.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "Everyone asks about the smell. Nobody asks how their boots stay dry.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "vpbh56xi",
+  "npc": "frtanner",
+  "at": [995.0, 14.5, 155.0],
+  "yaw": 79.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Avice Speight",
+  "lean": "feminine",
+  "dialogue": "fravic12",
+  "title": "Skinner",
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:skinning-knife"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:31Z"
+  }
+}

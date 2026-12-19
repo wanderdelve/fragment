@@ -1,0 +1,23 @@
+{
+  "id": "c9etmsdb",
+  "npc": "frtanner",
+  "at": [1010.2, 14.5, 172.9],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Greta Holloway",
+  "lean": "feminine",
+  "dialogue": "frgret10",
+  "title": "Tanner",
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:salt", "stock-items:coarse-thread", "stock-items:fine-thread", "stock-items:silken-thread", "stock-items:heavy-silken-thread", "stock-items:golden-thread"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:29Z"
+  }
+}

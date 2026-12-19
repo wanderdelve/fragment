@@ -1,0 +1,23 @@
+{
+  "id": "e5rvukow",
+  "npc": "frminers",
+  "at": [838.7, 19.75, 344.6],
+  "yaw": 90.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Obed Rudge",
+  "lean": "masculine",
+  "dialogue": "frobed17",
+  "title": "Engineer",
+  "trains": {
+    "profession": "engineering",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:spanner", "stock-items:smithing-hammer", "stock-items:coarse-thread", "stock-items:coal"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:37Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "j2ro5kgd",
+  "npc": "frlogger",
+  "at": [93.2, null, 51.0],
+  "yaw": 7.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Wynn Axtell",
+  "lean": "feminine",
+  "dialogue": "frwynn28",
+  "title": "Logger",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:52Z"
+  }
+}

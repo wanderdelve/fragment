@@ -1,0 +1,16 @@
+{
+  "id": "bari7j56",
+  "npc": "frapothe",
+  "at": [535.0, 21.25, 350.0],
+  "yaw": 202.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Toby Marsh",
+  "lean": "masculine",
+  "dialogue": "frtoby05",
+  "title": "Apothecary's apprentice",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:23Z"
+  }
+}

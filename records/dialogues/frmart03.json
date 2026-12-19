@@ -1,0 +1,16 @@
+{
+  "id": "frmart03",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Bread's done. I'm done. Ask me anything after a nap.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

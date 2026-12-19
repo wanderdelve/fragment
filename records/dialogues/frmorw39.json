@@ -1,0 +1,16 @@
+{
+  "id": "frmorw39",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I look for a sail most mornings. It's only habit.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

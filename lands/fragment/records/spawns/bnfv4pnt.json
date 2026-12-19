@@ -1,0 +1,19 @@
+{
+  "id": "bnfv4pnt",
+  "npc": "frtownfk",
+  "at": [744.0, null, 437.0],
+  "yaw": 227.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Posy Tindall",
+  "lean": "feminine",
+  "dialogue": "frposy24",
+  "title": "Food cart",
+  "vendor": {
+    "sells": ["stock-items:oat-cake", "stock-items:smoked-sausage", "stock-items:roast-fowl", "stock-items:hearty-meat-pie", "stock-items:well-water", "stock-items:berry-cordial"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:47Z"
+  }
+}

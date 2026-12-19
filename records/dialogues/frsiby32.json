@@ -1,0 +1,16 @@
+{
+  "id": "frsiby32",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sums are still sums. I hold on to that. I had to throw out the geography.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

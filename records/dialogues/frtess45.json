@@ -1,0 +1,16 @@
+{
+  "id": "frtess45",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I know four ways into the empty shop. The door's the boring one.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

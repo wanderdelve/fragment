@@ -1,0 +1,16 @@
+{
+  "id": "frdina44",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Did Everard quote you a price? Take a fifth off it. I'll tell him later.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

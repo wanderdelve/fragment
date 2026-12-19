@@ -1,0 +1,16 @@
+{
+  "id": "i7epj95h",
+  "npc": "frtanner",
+  "at": [1000.0, 14.5, 161.0],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Wilf Dunnock",
+  "lean": "masculine",
+  "dialogue": "frwilf11",
+  "title": "Tanner's apprentice",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:30Z"
+  }
+}

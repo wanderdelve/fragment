@@ -1,0 +1,16 @@
+{
+  "id": "frdobb35",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "This is my rock. He's from before.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

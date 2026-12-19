@@ -1,0 +1,16 @@
+{
+  "id": "frbarn30",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Is the door shut? Are there any on you? Have a candle.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

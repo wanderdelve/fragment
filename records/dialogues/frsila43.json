@@ -1,0 +1,16 @@
+{
+  "id": "frsila43",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You walk on the outsides of your feet. Stubborn. Loyal, though.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

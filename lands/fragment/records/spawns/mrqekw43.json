@@ -1,0 +1,16 @@
+{
+  "id": "mrqekw43",
+  "npc": "frfisher",
+  "at": [950.0, null, 585.4],
+  "yaw": 18.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Morwenna Pascoe",
+  "lean": "feminine",
+  "dialogue": "frmorw39",
+  "title": "Net-mender",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:07Z"
+  }
+}

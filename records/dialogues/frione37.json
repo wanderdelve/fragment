@@ -1,0 +1,16 @@
+{
+  "id": "frione37",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The clay by the cove fires purple! It shouldn't! Isn't it wonderful?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "0w1ykwt9",
+  "npc": "frgentry",
+  "at": [708.0, null, 478.0],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Cecily Fairbrass",
+  "lean": "feminine",
+  "dialogue": "frceci47",
+  "title": "Clerk",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:18Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wvdsha2i",
+  "npc": "frminers",
+  "at": [827.0, 19.75, 350.0],
+  "yaw": 270.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Marta Garrick",
+  "lean": "feminine",
+  "dialogue": "frmart16",
+  "title": "Miner",
+  "trains": {
+    "profession": "mining",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:mining-pick"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:36Z"
+  }
+}

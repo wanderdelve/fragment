@@ -1,0 +1,16 @@
+{
+  "id": "tyl6e7qn",
+  "npc": "frgentry",
+  "at": [757.0, null, 615.0],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Jerome Merriday",
+  "lean": "masculine",
+  "dialogue": "frjero48",
+  "title": "Travelling merchant",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:19Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hkdc9a5z",
+  "npc": "frfisher",
+  "at": [2404.0, null, 117.0],
+  "yaw": 282.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Davy Pascoe",
+  "lean": "masculine",
+  "dialogue": "frdavy38",
+  "title": "Fisherman",
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:fishing-pole", "stock-system:fishing/sturdy-fishing-pole", "stock-system:fishing/painted-spoon", "stock-system:fishing/feathered-spinner", "stock-system:fishing/glow-lure", "stock-system:fishing/deepwater-lure"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:06Z"
+  }
+}

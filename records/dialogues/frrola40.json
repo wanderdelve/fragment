@@ -1,0 +1,16 @@
+{
+  "id": "frrola40",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "They don't have names. Avice isn't to name them. That one isn't called Button.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

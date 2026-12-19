@@ -1,0 +1,16 @@
+{
+  "id": "ergoke2q",
+  "npc": "frelders",
+  "at": [346.0, 28.5, 129.0],
+  "yaw": 84.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Dorcas Tull",
+  "lean": "feminine",
+  "dialogue": "frdorc22",
+  "title": "Housekeeper",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:44Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "152brcmw",
+  "npc": "frgentry",
+  "at": [320.0, 28.5, 146.0],
+  "yaw": 211.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Lambert Goss",
+  "lean": "masculine",
+  "dialogue": "frlamb21",
+  "title": "Mayor",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:43Z"
+  }
+}

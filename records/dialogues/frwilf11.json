@@ -1,0 +1,16 @@
+{
+  "id": "frwilf11",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You're an adventurer? A real one? You haven't seen my boots, have you?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

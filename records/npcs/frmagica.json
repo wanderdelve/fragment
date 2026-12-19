@@ -1,0 +1,52 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.1],
+    "build": [0.3, 0.65],
+    "hair": ["short", "long", "bun", "braids", "ponytail"],
+    "beard": ["none", "none", "full", "goatee"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#8a8680", "#b8b4ac", "#d8d4cc"],
+      "primary": ["#3a3470"],
+      "secondary": ["#26244a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#3a3470"],
+          ["#9ad0e0"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#26244a"],
+          ["#9ad0e0"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Enchanter",
+  "id": "frmagica",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:12Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "frbess00",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sit, eat, and we'll talk about money after. You're new, aren't you? They're always hungry when they're new.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Make this inn my home.",
+          "do": "home"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "I keep a room made up for each one who hasn't come back. It's getting to be a lot of beds.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "frjero48",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I was here for one night. One! My bags are packed, if you hear of a road.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

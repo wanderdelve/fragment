@@ -1,0 +1,16 @@
+{
+  "id": "frgilt26",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "We cut as far as the edge of the trees and no further. You tell me what's in there, and then we'll see.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

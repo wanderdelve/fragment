@@ -1,0 +1,16 @@
+{
+  "id": "ii5yg77v",
+  "npc": "frhunter",
+  "at": [617.0, null, 441.0],
+  "yaw": 132.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Harl Wickett",
+  "lean": "masculine",
+  "dialogue": "frharl23",
+  "title": "Hunter",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:46Z"
+  }
+}

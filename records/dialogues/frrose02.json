@@ -1,0 +1,42 @@
+{
+  "id": "frrose02",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the oven. If it was swimming, flying or running this morning, I can make supper of it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to cook.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "I still cook as though a ship's due. There's no ship. There's barely a sea, come to that.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

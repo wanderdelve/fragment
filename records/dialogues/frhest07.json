@@ -1,0 +1,38 @@
+{
+  "id": "frhest07",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Hold still. Good. Now learn to do that yourself, because I won't be down there with you.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to treat wounds.",
+          "do": "train"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "I patch them up, and they go straight back into the mine. One day I'll hide the bandages.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

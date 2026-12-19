@@ -1,0 +1,20 @@
+{
+  "id": "8ml4hhuh",
+  "npc": "frapothe",
+  "at": [535.0, 21.25, 340.0],
+  "yaw": 338.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Hester Lovell",
+  "lean": "feminine",
+  "dialogue": "frhest07",
+  "title": "Healer",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Master"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:25Z"
+  }
+}

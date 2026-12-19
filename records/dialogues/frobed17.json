@@ -1,0 +1,24 @@
+{
+  "id": "frobed17",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I built the pumps that kept that mine dry. They're still running. I'd like to know what on.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to build.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

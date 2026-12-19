@@ -1,0 +1,16 @@
+{
+  "id": "frtomw41",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Dug half that mine, I did. There were galleries we sealed, and good reasons for it. I wonder if they're still sealed.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

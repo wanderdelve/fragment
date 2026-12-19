@@ -1,0 +1,16 @@
+{
+  "id": "frlinn09",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "This was a sail last month. Now it's most of a shirt.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

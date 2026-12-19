@@ -1,0 +1,16 @@
+{
+  "id": "gtxxbure",
+  "npc": "frgentry",
+  "at": [622.0, 19.25, 634.0],
+  "yaw": 11.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Dinah Quill",
+  "lean": "feminine",
+  "dialogue": "frdina44",
+  "title": "Bookkeeper",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:14Z"
+  }
+}

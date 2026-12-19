@@ -1,0 +1,15 @@
+{
+  "id": "yy3e3mb7",
+  "npc": "frchildr",
+  "at": [668.0, null, 438.0],
+  "yaw": 121.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Kit Barrow",
+  "lean": "feminine",
+  "dialogue": "frkitb33",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:59Z"
+  }
+}

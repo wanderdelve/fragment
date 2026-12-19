@@ -1,0 +1,34 @@
+{
+  "id": "frpier25",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I count the seed every night. It's the same number every night. I still count it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "If somebody could work out what's making that one patch grow so fast, we'd eat all winter.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

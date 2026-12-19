@@ -1,0 +1,20 @@
+{
+  "id": "frposy24",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Eggs! Boiled, pickled, scrambled, in a pie! There are other things, but please, the eggs.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

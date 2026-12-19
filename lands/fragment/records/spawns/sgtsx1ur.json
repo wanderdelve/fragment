@@ -1,0 +1,16 @@
+{
+  "id": "sgtsx1ur",
+  "npc": "frcrafts",
+  "at": [402.0, null, 565.2],
+  "yaw": 106.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Clemence Hurst",
+  "lean": "feminine",
+  "dialogue": "frclem29",
+  "title": "Beekeeper",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:54Z"
+  }
+}

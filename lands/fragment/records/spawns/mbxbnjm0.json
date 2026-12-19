@@ -1,0 +1,23 @@
+{
+  "id": "mbxbnjm0",
+  "npc": "frtailor",
+  "at": [538.3, 21.0, 407.1],
+  "yaw": 0.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Florian Latch",
+  "lean": "masculine",
+  "dialogue": "frflor08",
+  "title": "Tailor",
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:coarse-thread", "stock-items:fine-thread", "stock-items:silken-thread", "stock-items:heavy-silken-thread", "stock-items:golden-thread"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:27Z"
+  }
+}

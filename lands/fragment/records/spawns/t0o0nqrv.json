@@ -1,0 +1,26 @@
+{
+  "id": "t0o0nqrv",
+  "npc": "frtownfk",
+  "at": [760.3, 20.25, 292.9],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Bess Hartnell",
+  "lean": "feminine",
+  "dialogue": "frbess00",
+  "title": "Innkeeper",
+  "vendor": {
+    "sells": ["stock-items:oat-cake", "stock-items:smoked-sausage", "stock-items:roast-fowl", "stock-items:spiced-venison", "stock-items:cured-ham", "stock-items:pepper-steak", "stock-items:hearty-meat-pie", "stock-items:well-water", "stock-items:mint-tea", "stock-items:honeyed-milk", "stock-items:mountain-cider", "stock-items:berry-cordial", "stock-items:pear-nectar", "stock-items:glacier-water"]
+  },
+  "innkeeper": true,
+  "rest": [
+    [699.0, 235.0],
+    [791.0, 235.0],
+    [791.0, 297.0],
+    [699.0, 297.0]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:16Z"
+  }
+}

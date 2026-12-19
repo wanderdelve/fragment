@@ -1,0 +1,16 @@
+{
+  "id": "frrobi46",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "There's a ghost in there. It burned down ages ago, way before everything. I heard it cough.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "on7tcky0",
+  "npc": "frchildr",
+  "at": [687.9, null, 726.8],
+  "yaw": 170.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Nan Barrow",
+  "lean": "feminine",
+  "dialogue": "frnanb34",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:00Z"
+  }
+}

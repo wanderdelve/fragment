@@ -1,0 +1,16 @@
+{
+  "id": "frever18",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I had stock for a whole county. Now I'm the only shop in the world. I'm still working out the prices.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

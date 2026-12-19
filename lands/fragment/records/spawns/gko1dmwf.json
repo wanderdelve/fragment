@@ -1,0 +1,16 @@
+{
+  "id": "gko1dmwf",
+  "npc": "frtownfk",
+  "at": [745.0, 20.25, 270.0],
+  "yaw": 0.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Lottie Finch",
+  "lean": "feminine",
+  "dialogue": "frlott01",
+  "title": "Serving at the inn",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:18Z"
+  }
+}

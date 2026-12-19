@@ -1,0 +1,16 @@
+{
+  "id": "yqcpi7uj",
+  "npc": "frcrafts",
+  "at": [380.3, 24.0, 576.6],
+  "yaw": 124.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Barnaby Hurst",
+  "lean": "masculine",
+  "dialogue": "frbarn30",
+  "title": "Chandler",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:55Z"
+  }
+}

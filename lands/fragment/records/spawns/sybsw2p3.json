@@ -1,0 +1,16 @@
+{
+  "id": "sybsw2p3",
+  "npc": "frcrafts",
+  "at": [553.0, 21.0, 424.0],
+  "yaw": 323.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Linnet Shaw",
+  "lean": "feminine",
+  "dialogue": "frlinn09",
+  "title": "Weaver",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:28Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "b0kccnl3",
+  "npc": "frelders",
+  "at": [583.2, null, 736.3],
+  "yaw": 186.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Enid Tindall",
+  "lean": "feminine",
+  "dialogue": "frenid31",
+  "title": "Keeps the hens",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:56Z"
+  }
+}

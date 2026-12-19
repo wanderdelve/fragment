@@ -1,0 +1,38 @@
+{
+  "id": "frbett06",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You'll want to know which leaves heal and which ones bite. Some do both now.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me about herbs.",
+          "do": "train"
+        },
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "Half my plants came through different. I'm naming them again. Is 'sulkwort' too unkind?",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

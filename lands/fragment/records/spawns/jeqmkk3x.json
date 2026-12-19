@@ -1,0 +1,16 @@
+{
+  "id": "jeqmkk3x",
+  "npc": "frcrafts",
+  "at": [439.3, null, 194.4],
+  "yaw": 9.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Piers Loam",
+  "lean": "masculine",
+  "dialogue": "frpier25",
+  "title": "Gardener",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:48Z"
+  }
+}

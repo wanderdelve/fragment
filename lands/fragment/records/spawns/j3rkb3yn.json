@@ -1,0 +1,16 @@
+{
+  "id": "j3rkb3yn",
+  "npc": "frtownfk",
+  "at": [608.0, 21.25, 269.0],
+  "yaw": 60.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Owen Shaw",
+  "lean": "masculine",
+  "dialogue": "frowen20",
+  "title": "Guild clerk",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:42Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "frnatf15",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Don't play cards with Obed. That's free advice. The rest of it cost me plenty.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

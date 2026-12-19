@@ -1,0 +1,16 @@
+{
+  "id": "i07nmwmt",
+  "npc": "frelders",
+  "at": [1034.0, null, 648.0],
+  "yaw": 247.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Peg Whitlow",
+  "lean": "feminine",
+  "dialogue": "frpegw42",
+  "title": "Keeps the graveyard",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:11Z"
+  }
+}

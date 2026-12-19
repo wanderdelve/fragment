@@ -1,0 +1,34 @@
+{
+  "id": "frpegw42",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Fifty years I've heard Tom's stories. I'll tell you them properly some time.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "The newest graves are for adventurers. There's nobody in them. It seemed wrong not to.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

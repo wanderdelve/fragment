@@ -1,0 +1,15 @@
+{
+  "id": "vg2ps938",
+  "npc": "frchildr",
+  "at": [693.1, null, 725.7],
+  "yaw": 170.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Dob Barrow",
+  "lean": "masculine",
+  "dialogue": "frdobb35",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:01Z"
+  }
+}

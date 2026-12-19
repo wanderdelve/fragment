@@ -1,0 +1,16 @@
+{
+  "id": "frowen20",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "There's a form. There's always a form. This one has boxes to tick, so we're in luck.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

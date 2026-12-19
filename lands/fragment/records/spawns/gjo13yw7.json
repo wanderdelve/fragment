@@ -1,0 +1,16 @@
+{
+  "id": "gjo13yw7",
+  "npc": "frcrafts",
+  "at": [713.0, 20.25, 244.0],
+  "yaw": 66.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Martin Applin",
+  "lean": "masculine",
+  "dialogue": "frmart03",
+  "title": "Baker",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:20Z"
+  }
+}

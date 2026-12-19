@@ -1,0 +1,52 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.1],
+    "build": [0.55, 0.85],
+    "hair": ["short", "long", "bun", "braids", "ponytail"],
+    "beard": ["none", "none", "full", "goatee"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#2a1a12", "#4a2e1c", "#6b4526", "#8a5a2e", "#a8763e", "#7a2e1a", "#1a1614"],
+      "primary": ["#7a3426", "#3e5a3a"],
+      "secondary": ["#4a3c2c"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#7a3426", "#3e5a3a"],
+          ["#3a3028"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#4a3c2c"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Logger",
+  "id": "frlogger",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:12Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "akf60jxh",
+  "npc": "frelders",
+  "at": [946.3, null, 369.2],
+  "yaw": 11.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Tom Whitlow",
+  "lean": "masculine",
+  "dialogue": "frtomw41",
+  "title": "Retired miner",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:10Z"
+  }
+}

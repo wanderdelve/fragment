@@ -1,0 +1,24 @@
+{
+  "id": "fravic12",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Lovely day for it. Start at the belly, keep the blade shallow, and breathe through your mouth.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to skin.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

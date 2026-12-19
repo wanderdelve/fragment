@@ -1,0 +1,16 @@
+{
+  "id": "gxb9dms5",
+  "npc": "frcrafts",
+  "at": [968.8, null, 632.0],
+  "yaw": 159.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Ione Marl",
+  "lean": "feminine",
+  "dialogue": "frione37",
+  "title": "Potter",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:04Z"
+  }
+}

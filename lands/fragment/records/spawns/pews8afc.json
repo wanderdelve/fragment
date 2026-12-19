@@ -1,0 +1,16 @@
+{
+  "id": "pews8afc",
+  "npc": "frcrafts",
+  "at": [553.0, null, 617.0],
+  "yaw": 180.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Silas Combe",
+  "lean": "masculine",
+  "dialogue": "frsila43",
+  "title": "Cobbler",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:12Z"
+  }
+}

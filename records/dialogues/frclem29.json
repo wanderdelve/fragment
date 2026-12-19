@@ -1,0 +1,16 @@
+{
+  "id": "frclem29",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The bees knew. They all stayed in the day before. I should have stayed in too.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

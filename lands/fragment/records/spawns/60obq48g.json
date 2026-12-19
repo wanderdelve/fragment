@@ -1,0 +1,23 @@
+{
+  "id": "60obq48g",
+  "npc": "frmagica",
+  "at": [819.2, 19.5, 421.1],
+  "yaw": 0.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Ambrose Tarn",
+  "lean": "masculine",
+  "dialogue": "frambr13",
+  "title": "Enchanter",
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:enchanting-vellum", "stock-items:copper-rod", "stock-items:silver-rod", "stock-items:gold-rod", "stock-items:cobalt-rod", "stock-items:platinum-rod"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:32Z"
+  }
+}

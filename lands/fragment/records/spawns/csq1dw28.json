@@ -1,0 +1,16 @@
+{
+  "id": "csq1dw28",
+  "npc": "frtownfk",
+  "at": [696.7, 17.75, 751.7],
+  "yaw": 249.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Sibyl Barrow",
+  "lean": "feminine",
+  "dialogue": "frsiby32",
+  "title": "Schoolteacher",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:57Z"
+  }
+}

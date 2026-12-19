@@ -1,0 +1,34 @@
+{
+  "id": "frlamb21",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Welcome, welcome! Finest town in the world. The only one, I'm told, but still the finest.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's in the cellar?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "The cellar? There's nothing in the cellar. Wine. Have you seen the fountain? You should go and see the fountain.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

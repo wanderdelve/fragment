@@ -1,0 +1,23 @@
+{
+  "id": "bzgajwxg",
+  "npc": "frapothe",
+  "at": [558.8, 21.25, 330.1],
+  "yaw": 0.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Winifred Sedge",
+  "lean": "feminine",
+  "dialogue": "frwini04",
+  "title": "Apothecary",
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:glass-vial", "stock-items:leaded-vial", "stock-items:crystal-vial"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:22Z"
+  }
+}

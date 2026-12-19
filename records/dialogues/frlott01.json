@@ -1,0 +1,16 @@
+{
+  "id": "frlott01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Have you heard? The moon's a different size. Or it's the same size and we're smaller. I forget which.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

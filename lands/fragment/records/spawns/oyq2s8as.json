@@ -1,0 +1,23 @@
+{
+  "id": "oyq2s8as",
+  "npc": "frcrafts",
+  "at": [713.0, 20.25, 248.0],
+  "yaw": 114.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Rose Applin",
+  "lean": "feminine",
+  "dialogue": "frrose02",
+  "title": "Cook",
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Master"
+  },
+  "vendor": {
+    "sells": ["stock-items:flour", "stock-items:salt", "stock-items:mild-spices", "stock-items:hot-spices", "stock-items:cooking-oil"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:19Z"
+  }
+}

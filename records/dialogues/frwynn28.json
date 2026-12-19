@@ -1,0 +1,16 @@
+{
+  "id": "frwynn28",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Don't bet with Joss. It's unkind. He owes me a house.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

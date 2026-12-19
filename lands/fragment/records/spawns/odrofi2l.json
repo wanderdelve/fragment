@@ -1,0 +1,16 @@
+{
+  "id": "odrofi2l",
+  "npc": "frcrafts",
+  "at": [816.3, null, 722.3],
+  "yaw": 192.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Abel Frith",
+  "lean": "masculine",
+  "dialogue": "frabel36",
+  "title": "Carpenter",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:03Z"
+  }
+}

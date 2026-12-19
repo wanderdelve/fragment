@@ -1,0 +1,16 @@
+{
+  "id": "frkitb33",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I've got a map of the whole island. It's a copper to look. Two if you want to touch.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "giqarnm9",
+  "npc": "frcrafts",
+  "at": [1003.3, null, 403.8],
+  "yaw": 171.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Roland Speight",
+  "lean": "masculine",
+  "dialogue": "frrola40",
+  "title": "Herder",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:26:08Z"
+  }
+}

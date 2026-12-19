@@ -1,0 +1,34 @@
+{
+  "id": "frcons19",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Welcome to the Adventurer's Guild. Name? Good. I'll write it down.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How are things here?",
+          "next": "more"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "more": {
+      "text": "You came in a flash, across the stream. So did the others. Each of them went down the mine in the end. I've stopped reading the list back.",
+      "at": [320, 0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,8 +1,22 @@
 {
   "name": "Fragment",
   "id": "settings",
+  "professions": {
+    "alchemy": "stock-system:alchemy",
+    "blacksmithing": "stock-system:blacksmithing",
+    "cooking": "stock-system:cooking",
+    "enchanting": "stock-system:enchanting",
+    "engineering": "stock-system:engineering",
+    "first-aid": "stock-system:first-aid",
+    "fishing": "stock-system:fishing",
+    "herbalism": "stock-system:herbalism",
+    "leatherworking": "stock-system:leatherworking",
+    "mining": "stock-system:mining",
+    "skinning": "stock-system:skinning",
+    "tailoring": "stock-system:tailoring"
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T12:31:29Z"
+    "at": "2026-12-19T16:27:12Z"
   }
 }

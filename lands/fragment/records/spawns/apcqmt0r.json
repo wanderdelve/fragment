@@ -1,0 +1,16 @@
+{
+  "id": "apcqmt0r",
+  "npc": "frtownfk",
+  "at": [589.8, 21.25, 249.1],
+  "yaw": 0.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Constance Wray",
+  "lean": "feminine",
+  "dialogue": "frcons19",
+  "title": "Guildmaster",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:40Z"
+  }
+}

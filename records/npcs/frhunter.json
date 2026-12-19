@@ -1,0 +1,53 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.9, 6.1],
+    "build": [0.3, 0.65],
+    "hair": ["short"],
+    "beard": ["full"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "skin": ["#f0c8a8", "#e0b088", "#c88e64", "#a06a44", "#7a4a30"],
+      "hair": ["#2a1a12", "#4a2e1c", "#6b4526", "#8a5a2e", "#a8763e", "#7a2e1a", "#1a1614"],
+      "primary": ["#4a5236"],
+      "secondary": ["#3a3226"]
+    },
+    "armor": {
+      "chest": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a5236"],
+          ["#2a2418"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#3a3226"],
+          ["#2a2418"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#4a3424", "#3a2a1c"],
+          ["#2a1e14"]
+        ]
+      }
+    },
+    "weapon": "bow"
+  },
+  "reaction": "friendly",
+  "name": "Hunter",
+  "id": "frhunter",
+  "levels": [10, 10],
+  "says": ["Good day to you."],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:13Z"
+  }
+}

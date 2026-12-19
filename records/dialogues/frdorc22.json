@@ -1,0 +1,16 @@
+{
+  "id": "frdorc22",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Rats. That's what it is at night. RATS, I said, sir! Very large ones.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cvgk2vix",
+  "npc": "frlogger",
+  "at": [89.1, null, 50.4],
+  "yaw": 7.0,
+  "levels": 10,
+  "respawn": 300,
+  "name": "Joss Axtell",
+  "lean": "masculine",
+  "dialogue": "frjoss27",
+  "title": "Logger",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-19T16:25:51Z"
+  }
+}

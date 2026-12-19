@@ -1,0 +1,16 @@
+{
+  "id": "frjoss27",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I bet you a copper you go down the mine by nightfall.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

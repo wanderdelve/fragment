@@ -1,0 +1,16 @@
+{
+  "id": "frnanb34",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Where did you come from? What was it like? Why did you leave? Are you going to die in the mine?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}

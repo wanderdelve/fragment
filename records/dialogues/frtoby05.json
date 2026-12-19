@@ -1,0 +1,16 @@
+{
+  "id": "frtoby05",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I only tasted a little of it. My tongue's meant to be that colour.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  }
+}
