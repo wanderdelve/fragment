@@ -7,10 +7,28 @@
       "at": [0, 0],
       "choices": [
         {
+          "text": "Did you grow up in Last Light?",
+          "next": "line2"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
         }
       ]
+    },
+    "line2": {
+      "text": "Ironweald. I grew up in Ironweald. I've not moved house, mind. It's the rest of it that went.",
+      "at": [320.0, 160.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:17Z"
   }
 }

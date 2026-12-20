@@ -7,10 +7,28 @@
       "at": [0, 0],
       "choices": [
         {
+          "text": "Why is it called Last Light?",
+          "next": "line2"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
         }
       ]
+    },
+    "line2": {
+      "text": "It was Ironweald, when there was iron to sell and a weald to sell it to. Then one night every light on the horizon went out but ours. Nobody voted. We all just started saying it.",
+      "at": [320.0, 160.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:17Z"
   }
 }
