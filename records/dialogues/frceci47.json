@@ -17,7 +17,7 @@
       ]
     },
     "more": {
-      "text": "I have the keys, and every ledger balances. There's just nothing to count.",
+      "text": "I have the keys, and every ledger balances. They all say Ironweald on the front. It's only been a few weeks, and there's nothing new to write in them.",
       "at": [320, 0],
       "choices": [
         {
@@ -30,5 +30,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:40Z"
   }
 }

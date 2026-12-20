@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Welcome to the Adventurer's Guild. Name? Good. I'll write it down.",
+      "text": "Welcome to the Adventurer's Guild of Last Light. It was Ironweald last month, so never mind the letterhead. Name? Good. I'll write it down.",
       "at": [0, 0],
       "choices": [
         {
@@ -30,5 +30,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:40Z"
   }
 }

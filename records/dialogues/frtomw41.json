@@ -17,7 +17,7 @@
       ]
     },
     "line2": {
-      "text": "Ironweald. I grew up in Ironweald. I've not moved house, mind. It's the rest of it that went.",
+      "text": "Ironweald. I grew up in Ironweald. It's been Last Light for a few weeks, and I've been here seventy years. I'll get used to it.",
       "at": [320.0, 160.0],
       "choices": [
         {
@@ -29,6 +29,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T11:19:17Z"
+    "at": "2026-12-20T11:19:40Z"
   }
 }

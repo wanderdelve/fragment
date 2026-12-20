@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "I was here for one night. One! My bags are packed, if you hear of a road.",
+      "text": "I stopped in Ironweald for one night. One! Now they've changed the name, and I'm still here. My bags are packed, if you hear of a road.",
       "at": [0, 0],
       "choices": [
         {
@@ -12,5 +12,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:41Z"
   }
 }

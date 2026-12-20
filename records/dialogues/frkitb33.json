@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "I've got a map of the whole island. It's a copper to look. Two if you want to touch.",
+      "text": "I've got a map of the whole island. I've crossed out Ironweald and put Last Light and everything. It's a copper to look. Two if you want to touch.",
       "at": [0, 0],
       "choices": [
         {
@@ -12,5 +12,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:40Z"
   }
 }

@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "There's a form. There's always a form. This one has boxes to tick, so we're in luck.",
+      "text": "There's a form. There's always a form. They all still say Ironweald, so cross that out, write Last Light, and initial it there. And there.",
       "at": [0, 0],
       "choices": [
         {
@@ -12,5 +12,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:40Z"
   }
 }

@@ -17,7 +17,7 @@
       ]
     },
     "line2": {
-      "text": "It was Ironweald, when there was iron to sell and a weald to sell it to. Then one night every light on the horizon went out but ours. Nobody voted. We all just started saying it.",
+      "text": "It was Ironweald until a few weeks ago. The children had it right by the second morning. I still write the wrong one on the board.",
       "at": [320.0, 160.0],
       "choices": [
         {
@@ -29,6 +29,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T11:19:17Z"
+    "at": "2026-12-20T11:19:40Z"
   }
 }

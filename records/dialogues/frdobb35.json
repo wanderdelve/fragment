@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "This is my rock. He's from before.",
+      "text": "This is my rock. He's from before. He's from Ironweald.",
       "at": [0, 0],
       "choices": [
         {
@@ -12,5 +12,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T11:19:41Z"
   }
 }
