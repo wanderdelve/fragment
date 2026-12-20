@@ -118,7 +118,6 @@
 {"kind":"stock-objects:b0udjk58","at":[478.0,-247.75,90.0],"turn":180.0,"scale":2.174,"byHand":true}
 {"kind":"stock-objects:b1wj92ze","at":[526.0,-263.25,90.0],"turn":95.625,"scale":0.957,"byHand":true}
 {"kind":"stock-objects:b1eb29ho","at":[6.0,-189.5,94.0],"turn":0.0,"scale":1.84,"byHand":true}
-{"kind":"stock-objects:bcave001","at":[266.0,-124.25,94.0],"turn":180.0,"scale":1.038,"byHand":true}
 {"kind":"stock-objects:b04mcwn7","at":[290.0,-124.25,94.0],"turn":174.375,"scale":0.922,"byHand":true}
 {"kind":"stock-objects:bcave007","at":[362.0,-208.25,94.0],"turn":292.5,"scale":1.418,"byHand":true}
 {"kind":"stock-objects:b1yaunzy","at":[522.0,-257.75,94.0],"turn":219.375,"scale":1.599,"byHand":true}
@@ -355,7 +354,6 @@
 {"kind":"stock-objects:bvill016","at":[468.25,24.25,165.5],"turn":191.25,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1dh3ger","at":[6.0,-97.25,166.0],"turn":95.625,"scale":1.012,"byHand":true}
 {"kind":"stock-objects:bvill005","at":[170.0,-40.25,166.0],"turn":180.0,"scale":1.0,"byHand":true}
-{"kind":"stock-objects:bcave015","at":[178.0,-40.25,166.0],"turn":180.0,"scale":1.069,"byHand":true}
 {"kind":"stock-objects:b0gwkwft","at":[322.0,-156.75,166.0],"turn":315.0,"scale":1.369,"byHand":true}
 {"kind":"stock-objects:b1f512kl","at":[346.0,-181.25,166.0],"turn":315.0,"scale":1.007,"byHand":true}
 {"kind":"stock-objects:bhome011","at":[446.75,24.25,166.0],"turn":16.875,"scale":1.0,"byHand":true}
@@ -482,7 +480,6 @@
 {"kind":"stock-objects:b001devo","at":[757.0,20.25,237.75],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b18cratz","at":[782.0,20.25,237.75],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0dgpibe","at":[787.0,20.25,237.75],"turn":0.0,"scale":1.0,"byHand":true}
-{"kind":"stock-objects:bcave015","at":[242.0,-52.25,238.0],"turn":180.0,"scale":1.042,"byHand":true}
 {"kind":"stock-objects:bvill001","at":[278.0,-60.25,238.0],"turn":157.5,"scale":0.862,"byHand":true}
 {"kind":"stock-objects:bcave019","at":[342.0,-60.25,238.0],"turn":22.5,"scale":2.93,"byHand":true}
 {"kind":"stock-objects:bvill007","at":[710.25,20.25,238.0],"turn":0.0,"scale":1.0,"byHand":true}
