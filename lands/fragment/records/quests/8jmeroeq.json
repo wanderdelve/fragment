@@ -6,7 +6,7 @@
   "giver": "ergoke2q",
   "requiredLevel": 6,
   "text": {
-    "offer": "There's RATS in the cellar. That's all it is, at night. Rats, I say to the master, very large ones, and he says yes, Dorcas, RATS, and we both say it towards the cellar door. So you could go down and do eight of them. There really are some. And if you hear knocking, it's rats.",
+    "offer": "There's RATS in the cellar. That's all it is, at night. Rats, I say to the master, very large ones, and he says yes, Dorcas, RATS, and we both say it towards the cellar door. I keep it locked, on account of the rats. Say you'll do eight of them and I'll have it open for you. There really are some. And if you hear knocking, it's rats.",
     "summary": "Kill 8 giant rats in the cellar of the mayor's house.",
     "waiting": "It's rats. RATS.",
     "done": "Eight! Well. Who'd have thought there'd be actual rats. Mr Goss would like a word. Lambert Goss, the mayor, he's only in there. He's gone a funny colour."
@@ -43,8 +43,11 @@
       ]
     }
   ],
+  "flags": {
+    "accept": ["mayors-cellar"]
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:26Z"
+    "at": "2026-12-20T14:33:56Z"
   }
 }

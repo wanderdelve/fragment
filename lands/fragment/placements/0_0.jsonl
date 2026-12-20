@@ -248,6 +248,7 @@
 {"kind":"stock-objects:bhome011","at":[314.0,28.5,138.75],"turn":354.375,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:bhome011","at":[318.0,28.5,138.75],"turn":5.625,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:bhome011","at":[322.0,28.5,138.75],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:b19ghhup","at":[300.0,28.5,139.0],"turn":0.0,"scale":1.25,"byHand":true,"id":"objlwuwc","settings":{"label":"The cellar door, locked","present":{"unless":["mayors-cellar"]}}}
 {"kind":"stock-objects:b06pun0t","at":[340.0,28.5,139.25],"turn":180.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1qrrb3m","at":[362.5,43.5,139.25],"turn":270.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1wz6dux","at":[481.25,139.5],"turn":191.25,"scale":1.15,"byHand":true}
