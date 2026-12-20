@@ -1,0 +1,69 @@
+{
+  "id": "saqork0j",
+  "name": "Priced to Match",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "pvm96jd4",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "The kobolds who throw rocks about wear gems to do it. Raw ones, good ones, with teeth marks. I can't get gems. There's nowhere to get them from. Bring me five and I'll give you a fair price, and I will be the one who decides what's fair, because I'm the only shop.",
+    "summary": "Bring 5 raw charm gems, worn by kobold geomancers, to Everard Quill.",
+    "waiting": "Five. I've cleared a shelf.",
+    "done": "Oh, very nice. Very nice indeed. Dinah's looking at me. Very nice, and here's a bit extra."
+  },
+  "after": ["46gtshga"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:bearded-axe"
+      },
+      {
+        "item": "stock-items:yew-wand"
+      },
+      {
+        "item": "stock-items:stiletto"
+      },
+      {
+        "item": "stock-items:broadsword"
+      }
+    ],
+    "items": [
+      {
+        "item": "stock-items:small-health-potion",
+        "count": 3
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frgemraw",
+      "count": 5,
+      "text": "Raw charm gems",
+      "drops": [
+        {
+          "creature": "stock-creatures:kobold-geomancer",
+          "chance": 0.9
+        }
+      ],
+      "mapAreas": [
+        [
+          [-675.0, -1525.0],
+          [-495.0, -1525.0],
+          [-495.0, -1345.0],
+          [-675.0, -1345.0]
+        ],
+        [
+          [-535.0, -1295.0],
+          [-405.0, -1295.0],
+          [-405.0, -1165.0],
+          [-535.0, -1165.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:12Z"
+  }
+}

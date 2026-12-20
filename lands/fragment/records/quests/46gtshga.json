@@ -1,0 +1,48 @@
+{
+  "id": "46gtshga",
+  "name": "Somebody's in My Mine",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "wvdsha2i",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "I ran that mine for nineteen years and nobody went in it without a lamp and my say-so. Now there's something in the first gallery that has neither. Small, scaly, rude. Go just inside, clear eight of the little ones, and come out again. Just inside. Tom's camped at the mouth. Tell him when it's done.",
+    "summary": "Clear 8 kobold runts from the first rooms of the old mine, then speak with Tom Whitlow outside.",
+    "waiting": "Just inside, mind. No further.",
+    "done": "Eight? I could hear it from here. They scream like kettles. Everard Quill was asking what they wear round their necks, if you're by his shop. And my Peg, up at the graveyard, wants a word about somebody who went in before you."
+  },
+  "turnIn": "akf60jxh",
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-cuffs"
+      },
+      {
+        "item": "stock-items:hide-belt"
+      },
+      {
+        "item": "stock-items:ringmail-belt"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:kobold-runt",
+      "count": 8,
+      "text": "Kobold runts cleared out",
+      "mapAreas": [
+        [
+          [-690.0, -1310.0],
+          [-550.0, -1310.0],
+          [-550.0, -1170.0],
+          [-690.0, -1170.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:07Z"
+  }
+}

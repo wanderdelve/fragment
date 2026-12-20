@@ -1,0 +1,82 @@
+{
+  "id": "8gjxmaxa",
+  "name": "Good Reasons",
+  "level": 6,
+  "zone": "4j6yua1h",
+  "giver": "akf60jxh",
+  "requiredLevel": 5,
+  "text": {
+    "offer": "There's three galleries down there we shut, and we had good reasons. I'll not tell you them till I know. They're past the front rooms, and it's worse down there, so go careful. Look at each seal. If it's shut, leave it shut.",
+    "summary": "Check the three old seals, deeper in the old mine.",
+    "waiting": "Three seals. Timber, with rock behind.",
+    "done": "Two shut. Two's good. And the one that's broken... broken from which side? Oh. Oh dear."
+  },
+  "after": ["46gtshga"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-cuffs"
+      },
+      {
+        "item": "stock-items:tanned-bracers"
+      },
+      {
+        "item": "stock-items:chainmail-bracers"
+      },
+      {
+        "item": "stock-items:militia-vambraces"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objg6nje",
+      "time": 2,
+      "text": "The upper seal",
+      "doneText": "Shut. The rock's packed tight, and somebody has chalked GOOD on it.",
+      "mapAreas": [
+        [
+          [-830.0, -1320.0],
+          [-690.0, -1320.0],
+          [-690.0, -1180.0],
+          [-830.0, -1180.0]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "use": "objgb6wr",
+      "time": 2,
+      "text": "The lower seal",
+      "doneText": "Shut. You put your ear to it, and hear nothing at all, for longer than you'd like.",
+      "mapAreas": [
+        [
+          [-760.0, -1170.0],
+          [-620.0, -1170.0],
+          [-620.0, -1030.0],
+          [-760.0, -1030.0]
+        ]
+      ]
+    },
+    {
+      "id": "c",
+      "use": "obj1h04r",
+      "time": 2,
+      "text": "The last seal",
+      "doneText": "It's open. The rocks lie on this side of it. Whatever broke it was coming out.",
+      "mapAreas": [
+        [
+          [-798.2909, -1026.8079],
+          [-678.2909, -1026.8079],
+          [-678.2909, -906.8079],
+          [-798.2909, -906.8079]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:13Z"
+  }
+}

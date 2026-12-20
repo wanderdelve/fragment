@@ -1,0 +1,60 @@
+{
+  "id": "nzlj1pkc",
+  "name": "Where Greta Hid Them",
+  "level": 7,
+  "zone": "4j6yua1h",
+  "giver": "i7epj95h",
+  "requiredLevel": 6,
+  "text": {
+    "offer": "I know where my boots are. I told Greta a bear took them, but there aren't any bears. I went in the forest cave, on a dare, and something with a lot of legs came round the corner, and I ran right out of them. Please don't tell her. She made them.",
+    "summary": "Find Wilf's boots in the forest cave.",
+    "waiting": "They're brown. One of them's probably still running.",
+    "done": "My boots! They're laced together. I didn't lace them together. Did... did something LACE them?"
+  },
+  "objectPools": [
+    {
+      "id": "boots",
+      "type": "stock-objects:b18whcno",
+      "spots": [
+        {
+          "at": [-338, 922],
+          "y": -44.1,
+          "yaw": 4.59,
+          "scale": 1.4
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:small-health-potion",
+        "count": 3
+      },
+      {
+        "item": "stock-items:smoked-sausage",
+        "count": 5
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frwilfbt",
+      "count": 1,
+      "text": "Wilf's boots",
+      "drops": [
+        {
+          "pool": "boots",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:boots"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:23Z"
+  }
+}

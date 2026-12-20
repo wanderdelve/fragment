@@ -1,0 +1,64 @@
+{
+  "id": "bxl7bcmv",
+  "name": "Wanted: Trogs",
+  "level": 8,
+  "zone": "4j6yua1h",
+  "requiredLevel": 7,
+  "text": {
+    "offer": "WANTED, or rather, NOT WANTED. Trogs. They have come up from below as far as the old seals, and they throw things. Eight of the ones with clubs and four of the ones with rocks would be a start. Below the old mine, in the deeps. Do not go alone. (You will be alone. Sorry. C. Wray.)",
+    "summary": "Kill 8 trog bashers and 4 trog rockthrowers in the deeps, then see Constance Wray.",
+    "done": "All twelve? I'd put a line through it, but there's always more trogs. I'll put a line through twelve of them."
+  },
+  "giverObject": "objgr83n",
+  "turnIn": "apcqmt0r",
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-robe"
+      },
+      {
+        "item": "stock-items:tanned-jerkin"
+      },
+      {
+        "item": "stock-items:chainmail-hauberk"
+      },
+      {
+        "item": "stock-items:militia-breastplate"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:trog-basher",
+      "count": 8,
+      "text": "Trog bashers killed",
+      "mapAreas": [
+        [
+          [-1002.0, -732.0],
+          [-838.0, -732.0],
+          [-838.0, -568.0],
+          [-1002.0, -568.0]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "kill": "stock-creatures:trog-rockthrower",
+      "count": 4,
+      "text": "Trog rockthrowers killed",
+      "mapAreas": [
+        [
+          [-754.0, -584.0],
+          [-626.0, -584.0],
+          [-626.0, -456.0],
+          [-754.0, -456.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:25Z"
+  }
+}

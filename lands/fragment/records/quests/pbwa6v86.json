@@ -1,0 +1,56 @@
+{
+  "id": "pbwa6v86",
+  "name": "Wanted: Goblin Chief",
+  "level": 8,
+  "zone": "4j6yua1h",
+  "requiredLevel": 7,
+  "text": {
+    "offer": "WANTED. Chief Gristle, of the goblins in the mountain cave. For theft (medicine, a goat, one weathervane) and for shouting off the mountain at night. He's bigger than the others and stands at the back. See Constance Wray for the reward. Please also bring back the weathervane.",
+    "summary": "Kill Chief Gristle in the goblins' camp in the mountain cave, then see Constance Wray.",
+    "done": "Gristle! Good. I'll cross him off. No weathervane? No. Well, we don't get weather from anywhere now, either."
+  },
+  "giverObject": "objgr83n",
+  "turnIn": "apcqmt0r",
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:flanged-mace"
+      },
+      {
+        "item": "stock-items:bearded-axe"
+      },
+      {
+        "item": "stock-items:stiletto"
+      },
+      {
+        "item": "stock-items:claymore"
+      },
+      {
+        "item": "stock-items:heavy-crossbow"
+      },
+      {
+        "item": "stock-items:fowling-piece"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "goblin-chief",
+      "count": 1,
+      "text": "Chief Gristle killed",
+      "mapAreas": [
+        [
+          [-1422.0, -1152.0],
+          [-1258.0, -1152.0],
+          [-1258.0, -988.0],
+          [-1422.0, -988.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:19Z"
+  }
+}

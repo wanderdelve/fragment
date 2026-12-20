@@ -1,0 +1,66 @@
+{
+  "id": "ngo3sohw",
+  "name": "Louder",
+  "level": 8,
+  "zone": "4j6yua1h",
+  "giver": "60obq48g",
+  "requiredLevel": 7,
+  "text": {
+    "offer": "There's one rod in the deeps. I paid a very brave man to put it there, and he's since retired. The trogs have found it. They don't break it, they sit round it. I'd like them to stop, because they hum along. Drive eight of them off, and then strike it.",
+    "summary": "Drive off 8 trog bashers in the deeps, then strike Ambrose's tuning rod.",
+    "waiting": "They're flat. Every one of them. It's maddening.",
+    "done": "They were humming the same note? Before you struck it? Then they can hear it. I'm not the only one! I'd hoped for better company."
+  },
+  "after": ["jiv332ak"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-mantle"
+      },
+      {
+        "item": "stock-items:tanned-shoulderpads"
+      },
+      {
+        "item": "stock-items:chainmail-spaulders"
+      },
+      {
+        "item": "stock-items:militia-pauldrons"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:trog-basher",
+      "count": 8,
+      "text": "Trog bashers driven off",
+      "mapAreas": [
+        [
+          [-590.0, -400.0],
+          [-370.0, -400.0],
+          [-370.0, -180.0],
+          [-590.0, -180.0]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "use": "obj0cbds",
+      "time": 4,
+      "text": "The rod in the deeps",
+      "doneText": "The note comes up through your boots. All round you, in the dark, something has stopped humming to listen.",
+      "mapAreas": [
+        [
+          [-590.0, -400.0],
+          [-370.0, -400.0],
+          [-370.0, -180.0],
+          [-590.0, -180.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:21Z"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "uwmcuo0t",
+  "name": "Mine, Not Theirs",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "akf60jxh",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "They've got our picks! Forty good picks on a rack, and now every kobold in there's carrying one about like a walking stick. They don't even dig with them. Get me eight back. If one says T.W. on it, that's me.",
+    "summary": "Take back 8 miners' picks from the kobolds in the old mine.",
+    "waiting": "They've all got one. You can't miss.",
+    "done": "That one's mine. And that one. They're all mine, if I'm honest, I burned my name on the lot."
+  },
+  "after": ["46gtshga"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:iron-hatchet"
+      },
+      {
+        "item": "stock-items:iron-knuckles"
+      },
+      {
+        "item": "stock-items:iron-maul"
+      },
+      {
+        "item": "stock-items:ash-spear"
+      },
+      {
+        "item": "stock-items:hunting-bow"
+      },
+      {
+        "item": "stock-items:light-crossbow"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frpick01",
+      "count": 8,
+      "text": "Miners' picks",
+      "drops": [
+        {
+          "creature": "stock-creatures:kobold-runt",
+          "chance": 0.75
+        },
+        {
+          "creature": "stock-creatures:kobold-spearman",
+          "chance": 0.75
+        },
+        {
+          "creature": "stock-creatures:kobold-slinger",
+          "chance": 0.75
+        }
+      ],
+      "mapAreas": [
+        [
+          [-900.0, -1310.0],
+          [-640.0, -1310.0],
+          [-640.0, -1050.0],
+          [-900.0, -1050.0]
+        ],
+        [
+          [-790.0, -1480.0],
+          [-610.0, -1480.0],
+          [-610.0, -1300.0],
+          [-790.0, -1300.0]
+        ],
+        [
+          [-710.0, -1420.0],
+          [-530.0, -1420.0],
+          [-530.0, -1240.0],
+          [-710.0, -1240.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:08Z"
+  }
+}

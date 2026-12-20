@@ -1,0 +1,101 @@
+{
+  "id": "tl07wxpi",
+  "name": "Merely Hypothetical",
+  "level": 8,
+  "zone": "4j6yua1h",
+  "giver": "152brcmw",
+  "requiredLevel": 7,
+  "text": {
+    "offer": "Suppose there were a tunnel. I'm not saying there's a tunnel. But suppose there were, behind a bookcase, say, and suppose five crates of something had been left in it by somebody very sensible, who then heard a noise. If you were to bring them up, quietly, that person would be so grateful.",
+    "summary": "Bring up 5 hypothetical crates from the tunnel under the mayor's cellar.",
+    "waiting": "Have you seen the fountain? It's a lovely fountain. ...Have you got them?",
+    "done": "Crates? What crates? Put them behind the curtain. Thank you. Thank you. I've not slept since July."
+  },
+  "after": ["8jmeroeq"],
+  "objectPools": [
+    {
+      "id": "crate",
+      "type": "stock-objects:bvill003",
+      "spots": [
+        {
+          "at": [358, 274],
+          "y": -60.1,
+          "yaw": 4.98,
+          "scale": 0.9
+        },
+        {
+          "at": [174, 162],
+          "y": -40.1,
+          "yaw": 0.91,
+          "scale": 0.9
+        },
+        {
+          "at": [362, 302],
+          "y": -60.1,
+          "yaw": 4.92,
+          "scale": 0.9
+        },
+        {
+          "at": [426, 294],
+          "y": -60.1,
+          "yaw": 2.49,
+          "scale": 0.9
+        },
+        {
+          "at": [382, 314],
+          "y": -60.1,
+          "yaw": 4.42,
+          "scale": 0.9
+        },
+        {
+          "at": [154, 146],
+          "y": -40.1,
+          "yaw": 2.21,
+          "scale": 0.9
+        },
+        {
+          "at": [226, 166],
+          "y": -40.1,
+          "yaw": 4.67,
+          "scale": 0.9
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-shoes"
+      },
+      {
+        "item": "stock-items:tanned-boots"
+      },
+      {
+        "item": "stock-items:chainmail-boots"
+      },
+      {
+        "item": "stock-items:militia-sabatons"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frcrate1",
+      "count": 5,
+      "text": "Hypothetical crates",
+      "drops": [
+        {
+          "pool": "crate",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:crate"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:27Z"
+  }
+}

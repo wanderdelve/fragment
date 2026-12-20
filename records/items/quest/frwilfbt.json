@@ -1,0 +1,13 @@
+{
+  "id": "frwilfbt",
+  "name": "Wilf's Boots",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Laced together, as if they were meant to be carried.",
+  "stack": 1,
+  "icon": "boots",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:06Z"
+  }
+}

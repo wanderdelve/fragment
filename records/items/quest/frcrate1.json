@@ -1,0 +1,13 @@
+{
+  "id": "frcrate1",
+  "name": "Hypothetical Crate",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "It clinks, hypothetically.",
+  "stack": 20,
+  "icon": "wood-pile",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:06Z"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "hdji5d6x",
+  "name": "The Foreman",
+  "level": 6,
+  "zone": "4j6yua1h",
+  "giver": "e5rvukow",
+  "requiredLevel": 5,
+  "text": {
+    "offer": "Flowers and fish. They think my pumps are gods! There's a big one who runs the place. Stands on the balcony and shouts, Marta says, exactly like the last foreman. While he's there they'll never leave my pumps alone. See to him.",
+    "summary": "Kill Foreman Skitch in the balcony hall of the old mine.",
+    "waiting": "The balcony hall, past the pumps. Follow the shouting.",
+    "done": "It's gone quiet up there? Then I can hear them from here. Listen to that. Lovely even stroke."
+  },
+  "after": ["zagupj27"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:quarterstaff"
+      },
+      {
+        "item": "stock-items:battle-axe"
+      },
+      {
+        "item": "stock-items:war-maul"
+      },
+      {
+        "item": "stock-items:boar-spear"
+      },
+      {
+        "item": "stock-items:longbow"
+      },
+      {
+        "item": "stock-items:brass-knuckles"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "kobold-foreman",
+      "count": 1,
+      "text": "Foreman Skitch killed",
+      "mapAreas": [
+        [
+          [-675.0, -1525.0],
+          [-495.0, -1525.0],
+          [-495.0, -1345.0],
+          [-675.0, -1345.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:11Z"
+  }
+}

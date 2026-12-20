@@ -1,0 +1,13 @@
+{
+  "id": "frpackos",
+  "name": "Osric Penhallow's Pack",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "One spare shirt, one letter, not sent.",
+  "stack": 1,
+  "icon": "backpack",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:05Z"
+  }
+}

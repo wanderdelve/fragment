@@ -1,0 +1,13 @@
+{
+  "id": "frpick01",
+  "name": "Miner's Pick",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "The handle has T.W. burned into it. Most of them do.",
+  "stack": 20,
+  "icon": "war-pick",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:05Z"
+  }
+}

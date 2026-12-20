@@ -1,0 +1,51 @@
+{
+  "id": "3mdf4ur3",
+  "name": "The Last Name",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "i07nmwmt",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "The last one I liked. Corin. He sat just there, and had two bowls of soup. Tom says he's seen him, down in the deeps, where the coffins are. Walking. I don't want him walking. Would you see him to bed?",
+    "summary": "Lay Corin Ashdown to rest, in the deeps.",
+    "waiting": "Among the coffins, Tom said. Very far down.",
+    "done": "There now. All three. I've put you down for one as well, dear, next to Corin, but there's no hurry at all."
+  },
+  "after": ["ewphlqew"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-hood"
+      },
+      {
+        "item": "stock-items:tanned-cap"
+      },
+      {
+        "item": "stock-items:chainmail-coif"
+      },
+      {
+        "item": "stock-items:militia-helm"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "last-adventurer",
+      "count": 1,
+      "text": "Corin Ashdown laid to rest",
+      "mapAreas": [
+        [
+          [292.0, 122.0],
+          [408.0, 122.0],
+          [408.0, 238.0],
+          [292.0, 238.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:17Z"
+  }
+}

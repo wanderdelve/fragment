@@ -1,0 +1,13 @@
+{
+  "id": "froozgoo",
+  "name": "Pump Sludge",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "It is still trying to turn something.",
+  "stack": 20,
+  "icon": "chemical-drop",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:05Z"
+  }
+}

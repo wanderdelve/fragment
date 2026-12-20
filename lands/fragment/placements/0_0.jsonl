@@ -771,7 +771,7 @@
 {"kind":"stock-objects:b001devo","at":[374.0,-60.25,314.0],"turn":157.5,"scale":1.09,"byHand":true}
 {"kind":"stock-objects:b1w99haf","at":[406.0,-60.25,314.0],"turn":112.5,"scale":1.173,"byHand":true}
 {"kind":"stock-objects:b1t6la0t","at":[988.5,314.5],"turn":101.25,"scale":0.92,"byHand":true}
-{"kind":"stock-objects:b1n481un","at":[636.0,316.0],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:b1n481un","at":[636.0,316.0],"turn":0.0,"scale":1.0,"byHand":true,"id":"objgr83n","settings":{"label":"The Guild's board"}}
 {"kind":"stock-objects:b1f512kl","at":[90.0,-118.75,318.0],"turn":337.5,"scale":1.955,"byHand":true}
 {"kind":"stock-objects:b0h6ki4s","at":[102.0,-208.25,318.0],"turn":0.0,"scale":1.667,"byHand":true}
 {"kind":"stock-objects:bcave023","at":[198.0,-193.25,318.0],"turn":50.625,"scale":1.147,"byHand":true}
@@ -872,6 +872,7 @@
 {"kind":"stock-objects:bfarm015","at":[978.5,346.75],"turn":275.625,"scale":1.03,"byHand":true}
 {"kind":"stock-objects:b1t6la0t","at":[995.0,347.0],"turn":101.25,"scale":0.92,"byHand":true}
 {"kind":"stock-trees:b03605q3","at":[1507.0,347.0],"turn":241.875,"scale":0.87,"byHand":true}
+{"kind":"frtunrod","at":[503.0,-72.0,347.5],"turn":0.0,"scale":1.0,"byHand":true,"id":"obj6uzxm","settings":{"label":"Ambrose's tuning rod"}}
 {"kind":"stock-objects:bhome011","at":[952.5,17.25,348.75],"turn":286.875,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0042di0","at":[950.5,17.25,349.0],"turn":11.25,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0i1ucon","at":[950.5,17.25,349.0],"turn":281.25,"scale":1.0,"byHand":true}

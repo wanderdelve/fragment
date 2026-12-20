@@ -1,0 +1,13 @@
+{
+  "id": "frledger",
+  "name": "The Mayor's Real Ledger",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "You could read it. You were asked not to.",
+  "stack": 1,
+  "icon": "open-book",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:06Z"
+  }
+}

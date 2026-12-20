@@ -1,0 +1,57 @@
+{
+  "id": "qlf5hjoa",
+  "name": "What Knocks",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "152brcmw",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "It isn't rats. It's never been rats. It comes to the bottom of the stairs at night and it KNOCKS, three times, very politely, and I think it wants the crates back. I can't have it knocking. I'm the mayor. Would you answer it?",
+    "summary": "Kill the Knocker, in the tunnel under the mayor's cellar.",
+    "waiting": "Three knocks. Then a bit of a pause. Then three more.",
+    "done": "It's stopped? I keep listening for it. Now it's too quiet. I'll have to ask Dorcas to knock."
+  },
+  "after": ["gf3w3vke"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:clouded-orb"
+      },
+      {
+        "item": "stock-items:round-shield"
+      },
+      {
+        "item": "stock-items:steel-dagger"
+      },
+      {
+        "item": "stock-items:sabre"
+      },
+      {
+        "item": "stock-items:steel-greataxe"
+      },
+      {
+        "item": "stock-items:oak-staff"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "trog-chief",
+      "count": 1,
+      "text": "The Knocker killed",
+      "mapAreas": [
+        [
+          [140.0, 86.0],
+          [240.0, 86.0],
+          [240.0, 186.0],
+          [140.0, 186.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:29Z"
+  }
+}

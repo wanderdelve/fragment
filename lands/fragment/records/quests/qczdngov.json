@@ -1,0 +1,51 @@
+{
+  "id": "qczdngov",
+  "name": "Why We Sealed It",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "akf60jxh",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "Now I'll tell you. The lamps went out. Not one at a time, all of them, from the far end toward us. We called it the blackdamp, like the bad air, only bad air doesn't follow you. So we shut it in. It'll be in the first big hall past the broken seal. I'm sorry. I'd hoped you'd say three.",
+    "summary": "Go through the broken seal and destroy the Blackdamp.",
+    "waiting": "Mind your lamp. If it goes low, you're close.",
+    "done": "It's out? No, I mean it's gone? I'll light every lamp in the camp tonight. Let Marta shout about the oil."
+  },
+  "after": ["8gjxmaxa"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-robe"
+      },
+      {
+        "item": "stock-items:tanned-jerkin"
+      },
+      {
+        "item": "stock-items:chainmail-hauberk"
+      },
+      {
+        "item": "stock-items:militia-breastplate"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "blackdamp",
+      "count": 1,
+      "text": "The Blackdamp destroyed",
+      "mapAreas": [
+        [
+          [-710.0, -810.0],
+          [-490.0, -810.0],
+          [-490.0, -590.0],
+          [-710.0, -590.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:14Z"
+  }
+}

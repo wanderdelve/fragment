@@ -1,0 +1,65 @@
+{
+  "id": "b9gcii66",
+  "name": "Nobody in Them",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "i07nmwmt",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "There were three before you who didn't come back. I dug each of them a grave, because it seemed wrong not to, and I put nobody in it, because there was nobody. I've not even got names for the stones. The first went into the mine. They'd a pack with them. See if it's still there.",
+    "summary": "Find the first adventurer's pack, in the front rooms of the old mine.",
+    "waiting": "It'll be in the front rooms. They'd not been gone an hour.",
+    "done": "Osric Penhallow. And a letter he didn't send. I'll read it to him, and then I'll bury it."
+  },
+  "after": ["46gtshga"],
+  "objectPools": [
+    {
+      "id": "pack",
+      "type": "stock-objects:bband005",
+      "spots": [
+        {
+          "at": [-554, -1350],
+          "y": 47.46,
+          "yaw": 1.0,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-gloves"
+      },
+      {
+        "item": "stock-items:tanned-gloves"
+      },
+      {
+        "item": "stock-items:chainmail-gloves"
+      },
+      {
+        "item": "stock-items:militia-gauntlets"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frpackos",
+      "count": 1,
+      "text": "The first adventurer's pack",
+      "drops": [
+        {
+          "pool": "pack",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:pack"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:15Z"
+  }
+}

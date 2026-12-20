@@ -1,0 +1,13 @@
+{
+  "id": "frmedbox",
+  "name": "Medicine Box",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Labelled in Hester Lovell's writing: NOT FOR GOBLINS.",
+  "stack": 20,
+  "icon": "first-aid-kit",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:06Z"
+  }
+}

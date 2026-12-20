@@ -1,0 +1,64 @@
+{
+  "id": "zagupj27",
+  "name": "What They Run On",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "akf60jxh",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "You said something went back in the water? Yellow? I've seen them. They sit in the pump water and they push. I'm not joking. Obed won't believe me, so get him some. Six jars of it, and take it to him yourself, I'm not carrying that.",
+    "summary": "Collect pump sludge from 6 amber oozes by the pumps, and take it to Obed Rudge in town.",
+    "waiting": "Is it moving? It was moving in the jar when I tried.",
+    "done": "So that's my coal. All my life I've been shovelling coal, and I could have been feeding it fish."
+  },
+  "turnIn": "e5rvukow",
+  "after": ["f1083rlv"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:polished-orb"
+      },
+      {
+        "item": "stock-items:militia-shield"
+      },
+      {
+        "item": "stock-items:homespun-sash"
+      },
+      {
+        "item": "stock-items:tanned-belt"
+      },
+      {
+        "item": "stock-items:chainmail-belt"
+      },
+      {
+        "item": "stock-items:militia-girdle"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "froozgoo",
+      "count": 6,
+      "text": "Pump sludge",
+      "drops": [
+        {
+          "creature": "stock-creatures:amber-ooze",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [-535.0, -1295.0],
+          [-405.0, -1295.0],
+          [-405.0, -1165.0],
+          [-535.0, -1165.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:10Z"
+  }
+}

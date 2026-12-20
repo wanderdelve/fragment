@@ -1,0 +1,79 @@
+{
+  "id": "f1083rlv",
+  "name": "Still Running",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "akf60jxh",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "Obed's pumps are still going, in the far front room. Three months, no coal, no crew. He's beside himself. He sent this can of oil up and says would somebody please do all three, top and bottom, and tell him if they're warm.",
+    "summary": "Oil the three pumps in the old mine's front rooms.",
+    "waiting": "All three. He'll ask.",
+    "done": "Warm? All of them? I'll not tell him tonight. He'd want to go in."
+  },
+  "after": ["46gtshga"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:plank-buckler"
+      },
+      {
+        "item": "stock-items:old-blunderbuss"
+      },
+      {
+        "item": "stock-items:woodsmans-axe"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objst4py",
+      "time": 3,
+      "text": "The first pump",
+      "doneText": "It's warm. There's no fire under it, and the handle moves by itself.",
+      "mapAreas": [
+        [
+          [-535.0, -1295.0],
+          [-405.0, -1295.0],
+          [-405.0, -1165.0],
+          [-535.0, -1165.0]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "use": "objzpw2h",
+      "time": 3,
+      "text": "The second pump",
+      "doneText": "This one has flowers round it, and a fish. Somebody has been leaving it presents.",
+      "mapAreas": [
+        [
+          [-535.0, -1295.0],
+          [-405.0, -1295.0],
+          [-405.0, -1165.0],
+          [-535.0, -1165.0]
+        ]
+      ]
+    },
+    {
+      "id": "c",
+      "use": "objag4la",
+      "time": 3,
+      "text": "The third pump",
+      "doneText": "You oil it. It speeds up a little, as if it were pleased. Something golden slides back into the water.",
+      "mapAreas": [
+        [
+          [-535.0, -1295.0],
+          [-405.0, -1295.0],
+          [-405.0, -1165.0],
+          [-535.0, -1165.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:09Z"
+  }
+}

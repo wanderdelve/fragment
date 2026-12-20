@@ -1,0 +1,124 @@
+{
+  "id": "h5mu5pii",
+  "name": "Labelled Twice",
+  "level": 8,
+  "zone": "4j6yua1h",
+  "giver": "bzgajwxg",
+  "requiredLevel": 7,
+  "text": {
+    "offer": "The mushrooms at the bottom of the forest cave give off light. I labelled one GLOWS. By the evening it had stopped, so I labelled it DOESN'T, and it started again. I would like six more, from the very lowest rooms, and I'd like a word with them.",
+    "summary": "Gather 6 glowing mushrooms from the lowest rooms of the forest cave.",
+    "waiting": "The lowest rooms. The ones higher up behave themselves.",
+    "done": "Thank you. I've written the labels already. I have written them both ways."
+  },
+  "objectPools": [
+    {
+      "id": "shroom",
+      "type": "stock-objects:bcave007",
+      "spots": [
+        {
+          "at": [-478, 1038],
+          "y": -76.1,
+          "yaw": 3.51,
+          "scale": 1.2
+        },
+        {
+          "at": [-206, 838],
+          "y": -124.1,
+          "yaw": 4.57,
+          "scale": 1.2
+        },
+        {
+          "at": [-486, 730],
+          "y": -124.1,
+          "yaw": 3.06,
+          "scale": 1.2
+        },
+        {
+          "at": [-634, 734],
+          "y": -124.1,
+          "yaw": 2.41,
+          "scale": 1.2
+        },
+        {
+          "at": [-474, 1046],
+          "y": -100.1,
+          "yaw": 3.73,
+          "scale": 1.2
+        },
+        {
+          "at": [-510, 710],
+          "y": -124.1,
+          "yaw": 0.42,
+          "scale": 1.2
+        },
+        {
+          "at": [-266, 818],
+          "y": -44.1,
+          "yaw": 6.01,
+          "scale": 1.2
+        },
+        {
+          "at": [-458, 974],
+          "y": -100.1,
+          "yaw": 4.26,
+          "scale": 1.2
+        },
+        {
+          "at": [-246, 850],
+          "y": -124.1,
+          "yaw": 1.22,
+          "scale": 1.2
+        },
+        {
+          "at": [-506, 1022],
+          "y": -90.6,
+          "yaw": 0.62,
+          "scale": 1.2
+        },
+        {
+          "at": [-530, 762],
+          "y": -124.1,
+          "yaw": 3.0,
+          "scale": 1.2
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-sash"
+      },
+      {
+        "item": "stock-items:tanned-belt"
+      },
+      {
+        "item": "stock-items:chainmail-belt"
+      },
+      {
+        "item": "stock-items:militia-girdle"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frgloshr",
+      "count": 6,
+      "text": "Glowing mushrooms",
+      "drops": [
+        {
+          "pool": "shroom",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:shroom"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:24Z"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "u563pn04",
+  "name": "Wings",
+  "level": 6,
+  "zone": "4j6yua1h",
+  "giver": "c9etmsdb",
+  "requiredLevel": 5,
+  "text": {
+    "offer": "Hide keeps the wet out for years. Bat wing keeps it out for good. There's a cave high on the mountain's far side, over the sea, full of them. I'd like eight. They come off easily. You needn't look like that.",
+    "summary": "Bring 8 cave bat wings from the mountain cave to Greta Holloway.",
+    "waiting": "High up, on the far side. You'll hear them.",
+    "done": "Feel that! Not a drop would get through. It'll be a cloak by Friday, if we still have Fridays."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:travelers-cloak",
+        "count": 1
+      },
+      {
+        "item": "stock-items:small-health-potion",
+        "count": 2
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frbatwng",
+      "count": 8,
+      "text": "Cave bat wings",
+      "drops": [
+        {
+          "creature": "stock-creatures:cave-bat",
+          "chance": 0.85
+        }
+      ],
+      "mapAreas": [
+        [
+          [-1558.0, -1488.0],
+          [-1442.0, -1488.0],
+          [-1442.0, -1372.0],
+          [-1558.0, -1372.0]
+        ],
+        [
+          [-1510.0, -1420.0],
+          [-1290.0, -1420.0],
+          [-1290.0, -1200.0],
+          [-1510.0, -1200.0]
+        ],
+        [
+          [-1300.0, -1390.0],
+          [-1120.0, -1390.0],
+          [-1120.0, -1210.0],
+          [-1300.0, -1210.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:18Z"
+  }
+}

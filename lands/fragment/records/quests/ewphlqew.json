@@ -1,0 +1,65 @@
+{
+  "id": "ewphlqew",
+  "name": "The Second Grave",
+  "level": 7,
+  "zone": "4j6yua1h",
+  "giver": "i07nmwmt",
+  "requiredLevel": 6,
+  "text": {
+    "offer": "The second was a careful one. Took a lantern, and took oil, and told me when they'd be back. They went in at the forest cliff. I've left the lantern out of the grave, there's a place for it. It's spiders in there, so wrap up.",
+    "summary": "Find the second adventurer's lantern in the forest cave.",
+    "waiting": "In at the forest cliff, and down.",
+    "done": "Mabel Thrale. It's scratched on the bottom, look. And it still lights. I'll leave it lit."
+  },
+  "after": ["b9gcii66"],
+  "objectPools": [
+    {
+      "id": "lamp",
+      "type": "stock-objects:b12dnele",
+      "spots": [
+        {
+          "at": [-726, 882],
+          "y": -64.1,
+          "yaw": 5.83,
+          "scale": 1.3
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-trousers"
+      },
+      {
+        "item": "stock-items:tanned-leggings"
+      },
+      {
+        "item": "stock-items:chainmail-leggings"
+      },
+      {
+        "item": "stock-items:militia-legplates"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frlantmt",
+      "count": 1,
+      "text": "The second adventurer's lantern",
+      "drops": [
+        {
+          "pool": "lamp",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:lamp"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:16Z"
+  }
+}

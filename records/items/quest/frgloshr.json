@@ -1,0 +1,13 @@
+{
+  "id": "frgloshr",
+  "name": "Glowing Mushroom",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Bright enough to read the label by, once it has one.",
+  "stack": 20,
+  "icon": "mushroom-gills",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:06Z"
+  }
+}

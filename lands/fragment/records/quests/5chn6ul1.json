@@ -1,0 +1,47 @@
+{
+  "id": "5chn6ul1",
+  "name": "Everybody Knows",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "152brcmw",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "I've decided to tell them. The tunnel, the crates, the taxes that weren't quite paid to a county that isn't quite there. They trusted me, and they ought to know. Only I can't. I got as far as the fountain. Would you? Constance, and Bess, and poor Dorcas. Break it gently.",
+    "summary": "Break the news about the mayor to Constance, Bess and Dorcas.",
+    "waiting": "Were they very angry? Did Bess cry?",
+    "done": "They KNEW? All of them? For YEARS? Better than the last one. Well. Well! That's the nicest thing anybody's ever said about me."
+  },
+  "after": ["qlf5hjoa"],
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:lined-cloak",
+        "count": 1
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "apcqmt0r",
+      "text": "Break it to Constance Wray",
+      "doneText": "\"The tunnel? I've had it down under Assets since he was elected,\" says Constance. \"The last mayor sold the bridge. Twice. We had to buy it back from a man in a hat.\""
+    },
+    {
+      "id": "b",
+      "talk": "t0o0nqrv",
+      "text": "Break it to Bess Hartnell",
+      "doneText": "\"Bless him, has he been fretting?\" says Bess. \"Where does he think my brandy comes from? The last mayor taxed soup. SOUP, my love.\""
+    },
+    {
+      "id": "c",
+      "talk": "ergoke2q",
+      "text": "Break it to Dorcas Tull",
+      "doneText": "\"Who does he think dusts the crates?\" says Dorcas. \"The last one never said good morning. Not in eleven years. This one says it twice, in case I missed it.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:31Z"
+  }
+}

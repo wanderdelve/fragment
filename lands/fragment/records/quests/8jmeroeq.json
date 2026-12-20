@@ -1,0 +1,50 @@
+{
+  "id": "8jmeroeq",
+  "name": "Rats",
+  "level": 7,
+  "zone": "4j6yua1h",
+  "giver": "ergoke2q",
+  "requiredLevel": 6,
+  "text": {
+    "offer": "There's RATS in the cellar. That's all it is, at night. Rats, I say to the master, very large ones, and he says yes, Dorcas, RATS, and we both say it towards the cellar door. So you could go down and do eight of them. There really are some. And if you hear knocking, it's rats.",
+    "summary": "Kill 8 giant rats in the cellar of the mayor's house.",
+    "waiting": "It's rats. RATS.",
+    "done": "Eight! Well. Who'd have thought there'd be actual rats. Mr Goss would like a word. Lambert Goss, the mayor, he's only in there. He's gone a funny colour."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-gloves"
+      },
+      {
+        "item": "stock-items:tanned-gloves"
+      },
+      {
+        "item": "stock-items:chainmail-gloves"
+      },
+      {
+        "item": "stock-items:militia-gauntlets"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:giant-rat",
+      "count": 8,
+      "text": "Giant rats killed",
+      "mapAreas": [
+        [
+          [296, 118],
+          [334, 118],
+          [334, 154],
+          [296, 154]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:26Z"
+  }
+}

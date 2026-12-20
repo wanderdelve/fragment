@@ -1,0 +1,13 @@
+{
+  "id": "frbatwng",
+  "name": "Cave Bat Wing",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Greta says it is the best waterproofing there is. She would know.",
+  "stack": 20,
+  "icon": "cape",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:05Z"
+  }
+}

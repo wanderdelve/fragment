@@ -1,0 +1,65 @@
+{
+  "id": "gf3w3vke",
+  "name": "A Second Set of Books",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "152brcmw",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "There's a book. When I heard the noise I may have dropped it, at the far end, and I may have screamed. It has some sums in it. They're private sums. Please don't read it. If you do read it, please think well of me on the whole.",
+    "summary": "Find the mayor's real ledger at the far end of the tunnel.",
+    "waiting": "You haven't read it? You'd tell me if you'd read it?",
+    "done": "Oh, thank goodness. You did read it. I can see you did. It's all there, you know. Every copper, and where it went. Mostly the roof of the school."
+  },
+  "after": ["tl07wxpi"],
+  "objectPools": [
+    {
+      "id": "ledger",
+      "type": "stock-objects:b1atjlmi",
+      "spots": [
+        {
+          "at": [346, 254],
+          "y": -60.1,
+          "yaw": 3.99,
+          "scale": 1.5
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-trousers"
+      },
+      {
+        "item": "stock-items:tanned-leggings"
+      },
+      {
+        "item": "stock-items:chainmail-leggings"
+      },
+      {
+        "item": "stock-items:militia-legplates"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frledger",
+      "count": 1,
+      "text": "The mayor's real ledger",
+      "drops": [
+        {
+          "pool": "ledger",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:ledger"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:28Z"
+  }
+}

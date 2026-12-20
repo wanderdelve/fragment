@@ -1,0 +1,13 @@
+{
+  "id": "frgemraw",
+  "name": "Raw Charm Gem",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Chewed at one corner.",
+  "stack": 20,
+  "icon": "emerald",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:05Z"
+  }
+}

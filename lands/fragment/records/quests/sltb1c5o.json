@@ -1,0 +1,52 @@
+{
+  "id": "sltb1c5o",
+  "name": "The Hum",
+  "level": 9,
+  "zone": "4j6yua1h",
+  "giver": "60obq48g",
+  "requiredLevel": 8,
+  "text": {
+    "offer": "I've worked it out. There's a ledge, at the far end of the tunnel nobody will admit is under the mayor's house. I put the last rod there myself. I got as far as the edge, and I closed my eyes. Go and strike it, and then look down, and tell me. Don't go any nearer than the edge. It's a very long way down.",
+    "summary": "Strike the last tuning rod, on the ledge past the smugglers' tunnel, and look down.",
+    "waiting": "Past the tunnel. Mind the edge. Please mind the edge.",
+    "done": "A light? A great round light, and it was singing. And it didn't mind you looking? Sit down. Tell me again, slowly. I want to write down every word."
+  },
+  "after": ["ngo3sohw"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-cuffs"
+      },
+      {
+        "item": "stock-items:tanned-bracers"
+      },
+      {
+        "item": "stock-items:chainmail-bracers"
+      },
+      {
+        "item": "stock-items:militia-vambraces"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "obj6uzxm",
+      "time": 4,
+      "text": "The rod on the ledge",
+      "doneText": "You don't need to strike it. It's already singing. Far below, in a cave as big as the town, hangs a ball of light, and as you look at it, you're quite sure it's looking back.",
+      "mapAreas": [
+        [
+          [453, 298],
+          [553, 298],
+          [553, 398],
+          [453, 398]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:22Z"
+  }
+}
