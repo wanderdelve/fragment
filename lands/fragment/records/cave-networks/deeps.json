@@ -1,9 +1,11 @@
 {
   "slug": "deeps",
-  "box": [-1272, -316, -932, 604, 48, 600],
+  "box": [-1272, -316, -936, 604, 52, 600],
   "roughed": true,
+  "theme": "stock-grounds:smooth",
+  "score": "stock-music:underground-lake",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T18:30:38Z"
+    "at": "2026-12-20T11:24:40Z"
   }
 }

@@ -2,8 +2,10 @@
   "slug": "forest-cave",
   "box": [-776, -124, 472, 436, 64, 1440],
   "roughed": true,
+  "theme": "stock-grounds:earth",
+  "score": "stock-music:spider-tunnels",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T18:31:24Z"
+    "at": "2026-12-20T11:24:40Z"
   }
 }

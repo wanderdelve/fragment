@@ -2,8 +2,10 @@
   "slug": "high-cave",
   "box": [-1616, -44, -1592, -1008, 340, -824],
   "roughed": true,
+  "theme": "stock-grounds:jagged",
+  "score": "stock-music:stone-halls",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T18:30:24Z"
+    "at": "2026-12-20T11:24:40Z"
   }
 }

@@ -2,8 +2,10 @@
   "slug": "linkstone",
   "box": [340, -332, 292, 932, 0, 604],
   "roughed": true,
+  "theme": "stock-grounds:carved",
+  "score": "stock-music:crystal-caverns",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T18:30:38Z"
+    "at": "2026-12-20T11:24:40Z"
   }
 }

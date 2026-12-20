@@ -2,8 +2,11 @@
   "slug": "old-mine",
   "box": [-1052, -20, -1532, -420, 152, -852],
   "roughed": true,
+  "theme": "stock-grounds:mined",
+  "hewn": true,
+  "score": "stock-music:old-mine",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T18:30:34Z"
+    "at": "2026-12-20T11:24:40Z"
   }
 }
