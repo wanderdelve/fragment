@@ -1,0 +1,13 @@
+{
+  "id": "frnamebd",
+  "name": "Name Board",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "It reads PATIENT MARGARET, as far as the cut.",
+  "stack": 1,
+  "icon": "rock",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:03Z"
+  }
+}

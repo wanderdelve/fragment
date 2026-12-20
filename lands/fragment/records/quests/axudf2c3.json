@@ -1,0 +1,62 @@
+{
+  "id": "axudf2c3",
+  "name": "Wednesday's Turn",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "odrofi2l",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "There's a rota for the beacon, and Wednesday's me. I measured the ladder on that tower myself, and now I can't stop thinking about the ninth rung. Would you go? It's on the north head of the cove. Put the oil on the logs, put the logs on the fire. If there's anyone out there, they'll want to see it's kept up.",
+    "summary": "Take the lamp oil to the Beacon, on the north head of the cove, and feed the fire.",
+    "waiting": "It has to be before dark. I measured how long it takes to get dark.",
+    "done": "Was it burning well? Nobody's ever come, you know. We don't say that. We say Thursday's Morwenna."
+  },
+  "objectPools": [
+    {
+      "id": "logs",
+      "type": "stock-objects:bmill002",
+      "spots": [
+        {
+          "at": [2432, -311],
+          "yaw": 0.0,
+          "scale": 0.9
+        }
+      ]
+    }
+  ],
+  "given": [
+    {
+      "item": "frlampol",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:patched-cloak"
+      },
+      {
+        "item": "stock-items:wool-cloak"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "act": [
+        {
+          "item": "frlampol",
+          "pool": "logs",
+          "time": 3
+        }
+      ],
+      "count": 1,
+      "text": "Feed the beacon's fire",
+      "mapAreas": ["pool:logs"],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:11Z"
+  }
+}

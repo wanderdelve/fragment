@@ -1,0 +1,13 @@
+{
+  "id": "frboneps",
+  "name": "Piece of Enormous Bone",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Light for its size, and it was never from anything in these waters.",
+  "stack": 1,
+  "icon": "bird-claw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:04Z"
+  }
+}

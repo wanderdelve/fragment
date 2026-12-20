@@ -1,0 +1,13 @@
+{
+  "id": "frsheaf1",
+  "name": "Wheat Sheaf",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Cut a little early. Everything is, this year.",
+  "stack": 20,
+  "icon": "high-grass",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:03Z"
+  }
+}

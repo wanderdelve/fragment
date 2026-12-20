@@ -1,0 +1,71 @@
+{
+  "id": "je4pu2qm",
+  "name": "It's Only Habit",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "mrqekw43",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "I look for a sail every morning. It's only habit. Then there was one. On the sand, past the stream's mouth, and it hadn't come in on any tide. It's half a ship. It's cut like cheese. Davy says leave it. I want to know her name. There'll be a board, off the stern.",
+    "summary": "Find the name board of the Half Ship, on the north beach, and take it to Morwenna Pascoe.",
+    "waiting": "Her name. That's all. Somebody ought to have it written down.",
+    "done": "The Patient Margaret. She was due in on the Tuesday. I mended a net for her mate. Put it there, by the door. No, facing out, so she can see the water."
+  },
+  "objectPools": [
+    {
+      "id": "board",
+      "type": "frnamebo",
+      "spots": [
+        {
+          "at": [2586, -606],
+          "yaw": 0.0,
+          "scale": 1.2
+        },
+        {
+          "at": [2578, -672],
+          "yaw": 1.7,
+          "scale": 1.2
+        },
+        {
+          "at": [2560, -640],
+          "yaw": 3.4,
+          "scale": 1.2
+        }
+      ],
+      "show": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-hood"
+      },
+      {
+        "item": "stock-items:hide-cap"
+      },
+      {
+        "item": "stock-items:ringmail-coif"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "bring": "frnamebd",
+      "count": 1,
+      "text": "The name board",
+      "drops": [
+        {
+          "pool": "board",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:board"],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:13Z"
+  }
+}

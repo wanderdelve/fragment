@@ -1,0 +1,91 @@
+{
+  "id": "uhg69g8b",
+  "name": "Bigger Than a Cow",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "vpbh56xi",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "You'll like this. There's something dead on the north shore, right under the mountain, and it's bigger than a cow. It's bigger than the inn! Bones, mostly. There are vultures on it, and they've no business being choosy. Shoo them off for good, four of them, and bring me a bit of it. I want to know where its knees went.",
+    "summary": "Kill 4 vultures at the Ribs, on the north shore, and bring a piece of the bone to Avice Speight.",
+    "waiting": "Any bit will do. Not a small bit.",
+    "done": "Oh, feel how light that is! It never walked on this. And it never swam here, either, because Davy would have said. So where was it going? Roland says I'm not to keep it. I'm keeping it."
+  },
+  "objectPools": [
+    {
+      "id": "bone",
+      "type": "stock-objects:b04wcic6",
+      "spots": [
+        {
+          "at": [-95, -2446],
+          "yaw": 0.0,
+          "scale": 1.8
+        },
+        {
+          "at": [-38, -2440],
+          "yaw": 1.7,
+          "scale": 1.8
+        },
+        {
+          "at": [40, -2440],
+          "yaw": 3.4,
+          "scale": 1.8
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-trousers"
+      },
+      {
+        "item": "stock-items:tanned-leggings"
+      },
+      {
+        "item": "stock-items:chainmail-leggings"
+      },
+      {
+        "item": "stock-items:militia-legplates"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "kill": "stock-creatures:vulture",
+      "count": 4,
+      "text": "Vultures killed",
+      "mapAreas": [
+        [
+          [32.6, -2416.0],
+          [-1.3, -2349.4],
+          [-60.0, -2327.7],
+          [-124.5, -2347.6],
+          [-144.4, -2416.0],
+          [-128.4, -2474.5],
+          [-60.0, -2503.7],
+          [-0.8, -2481.1]
+        ]
+      ],
+      "id": "a"
+    },
+    {
+      "bring": "frboneps",
+      "count": 1,
+      "text": "Piece of enormous bone",
+      "drops": [
+        {
+          "pool": "bone",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:bone"],
+      "id": "b"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:14Z"
+  }
+}

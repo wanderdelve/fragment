@@ -1,0 +1,13 @@
+{
+  "id": "frapple1",
+  "name": "Orchard Apple",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Salt on the skin, and very sweet under it.",
+  "stack": 20,
+  "icon": "root-tip",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:04Z"
+  }
+}

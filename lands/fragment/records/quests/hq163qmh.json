@@ -1,0 +1,71 @@
+{
+  "id": "hq163qmh",
+  "name": "Somebody's Watching",
+  "level": 6,
+  "zone": "4j6yua1h",
+  "giver": "apcqmt0r",
+  "requiredLevel": 5,
+  "text": {
+    "offer": "There's a light on the mountain, high up on the seaward side, and it goes out whenever anyone on the island lights another. That's a lookout, and it's looking at us. Goblins, I expect. They've been very well informed about our medicine. Go up and pull it down. All of it. I'd like one night without being counted.",
+    "summary": "Pull down the goblins' lookout by the high cave, and kill 4 of the goblins there.",
+    "waiting": "It's still up. I can feel it taking notes.",
+    "done": "No light last night! They'll have a chief behind this. They always do. There's a bill about him on our board. Do read it. Slowly. Nobody reads it slowly."
+  },
+  "flags": {
+    "finish": ["goblins-lookout-down"]
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-hood"
+      },
+      {
+        "item": "stock-items:tanned-cap"
+      },
+      {
+        "item": "stock-items:chainmail-coif"
+      },
+      {
+        "item": "stock-items:militia-helm"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "use": "objbc4wx",
+      "time": 4,
+      "text": "The lookout post",
+      "doneText": "Two good kicks and the legs go. There's a tally scratched on the rail: one mark for every chimney in Last Light.",
+      "id": "a"
+    },
+    {
+      "use": "objzguw9",
+      "time": 3,
+      "text": "The totem",
+      "doneText": "It comes up out of the ground quite easily, and looks surprised.",
+      "id": "b"
+    },
+    {
+      "kill": "stock-creatures:goblin",
+      "count": 4,
+      "text": "Goblins killed",
+      "mapAreas": [
+        [
+          [-1512.8, -1550.0],
+          [-1527.0, -1511.0],
+          [-1570.0, -1489.9],
+          [-1615.0, -1508.1],
+          [-1626.5, -1550.0],
+          [-1609.7, -1594.6],
+          [-1570.0, -1606.8],
+          [-1524.0, -1589.1]
+        ]
+      ],
+      "id": "c"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:18Z"
+  }
+}

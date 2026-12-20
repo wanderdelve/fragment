@@ -65,11 +65,11 @@
 {"kind":"stock-objects:bgobl013","at":[-1522.0,311.75,-1550.0],"turn":315.0,"scale":0.972,"byHand":true}
 {"kind":"stock-objects:b1eb29ho","at":[-1486.0,316.75,-1550.0],"turn":22.5,"scale":1.221,"byHand":true}
 {"kind":"stock-objects:b1ev1gvm","at":[-1446.0,306.25,-1550.0],"turn":236.25,"scale":1.473,"byHand":true}
-{"kind":"stock-objects:bband010","at":[-1590.0,-1540.0],"turn":337.5,"scale":1.2,"byHand":true}
+{"kind":"stock-objects:bband010","at":[-1590.0,-1540.0],"turn":337.5,"scale":1.2,"byHand":true,"id":"objbc4wx","settings":{"label":"The goblins' lookout post","present":{"unless":["goblins-lookout-down"]}}}
 {"kind":"stock-objects:b1ev1gvm","at":[-1522.0,325.25,-1538.0],"turn":309.375,"scale":1.174,"byHand":true}
 {"kind":"stock-objects:b056c415","at":[-1514.0,305.0,-1538.0],"turn":202.5,"scale":0.87,"byHand":true}
 {"kind":"stock-objects:b1dh3ger","at":[-1410.0,297.5,-1534.0],"turn":292.5,"scale":1.545,"byHand":true}
-{"kind":"stock-objects:b11yezx6","at":[-1610.0,-1530.0],"turn":78.75,"scale":1.3,"byHand":true}
+{"kind":"stock-objects:b11yezx6","at":[-1610.0,-1530.0],"turn":78.75,"scale":1.3,"byHand":true,"id":"objzguw9","settings":{"label":"The goblins' totem","present":{"unless":["goblins-lookout-down"]}}}
 {"kind":"stock-objects:b0si17q3","at":[-961.25,-1530.0],"turn":39.375,"scale":0.94}
 {"kind":"stock-objects:bcave019","at":[-738.0,87.75,-1530.0],"turn":90.0,"scale":2.465,"byHand":true}
 {"kind":"stock-objects:bcave012","at":[-734.0,87.75,-1530.0],"turn":337.5,"scale":1.01,"byHand":true}

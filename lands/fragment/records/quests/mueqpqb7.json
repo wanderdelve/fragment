@@ -1,0 +1,64 @@
+{
+  "id": "mueqpqb7",
+  "name": "They've Had Two",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "giqarnm9",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "I had seven sheep. It's five, and it wasn't the fence. I followed the marks across the stream and past the hill, all the way to the west slopes, and there's a den under some rocks. I'm a herder. I turned round. You might not need to. Six of them. Avice doesn't know which two. Don't say.",
+    "summary": "Kill 6 wolves at the Wolves' Den, on the west slopes.",
+    "waiting": "Past the Spring, and south. You'll see the bones first.",
+    "done": "Thank you. I'll sit up with the rest of them tonight anyway. I've told Avice that Duchess is at the back."
+  },
+  "after": ["dgwe4j3e"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:round-shield"
+      },
+      {
+        "item": "stock-items:steel-dagger"
+      },
+      {
+        "item": "stock-items:sabre"
+      },
+      {
+        "item": "stock-items:hunting-bow"
+      },
+      {
+        "item": "stock-items:woodsmans-axe"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "kill": "stock-creatures:wolf",
+      "count": 6,
+      "text": "Wolves killed on the west slopes",
+      "mapAreas": [
+        [
+          [-1225.9, 420.0],
+          [-1243.7, 473.2],
+          [-1300.0, 498.5],
+          [-1352.7, 475.0],
+          [-1376.9, 420.0],
+          [-1354.6, 371.3],
+          [-1300.0, 337.5],
+          [-1251.6, 367.1]
+        ],
+        [
+          [-1650.0, 150.0],
+          [-950.0, 150.0],
+          [-950.0, 650.0],
+          [-1650.0, 650.0]
+        ]
+      ],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:16Z"
+  }
+}

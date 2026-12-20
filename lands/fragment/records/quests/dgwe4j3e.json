@@ -1,0 +1,75 @@
+{
+  "id": "dgwe4j3e",
+  "name": "Don't Name Them",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "giqarnm9",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Three sheep over the fence. I've told Avice not to name them, because of what sheep are for, so I can only tell you what they're called. Gerald, Duchess and Mrs. Pennyfold. They'll be somewhere in the east meadow. Have a word with them. They know the way home. They just like to be asked.",
+    "summary": "Find Gerald, Duchess and Mrs. Pennyfold in the east meadow, and send them back to the Sheepfold.",
+    "waiting": "The fold's down the side trail, past the long field. They won't be in it. That's the trouble.",
+    "done": "All three. Good. Was Gerald eating the wheat? He was, wasn't he. Don't tell Piers. Don't tell Martin, either."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-gloves"
+      },
+      {
+        "item": "stock-items:hide-gloves"
+      },
+      {
+        "item": "stock-items:ringmail-gloves"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "talk": "1ewp9p92",
+      "text": "Ask Gerald to go home",
+      "doneText": "Gerald looks at you, then at the wheat, then at you. He leaves as though it was his own idea.",
+      "mapAreas": [
+        [
+          [1338, 416],
+          [1458, 416],
+          [1458, 536],
+          [1338, 536]
+        ]
+      ],
+      "id": "a"
+    },
+    {
+      "talk": "49ztlff5",
+      "text": "Ask Duchess to go home",
+      "doneText": "Duchess makes you wait. Then she turns towards the fold, and doesn't look back to see if you're impressed.",
+      "mapAreas": [
+        [
+          [1470, 710],
+          [1590, 710],
+          [1590, 830],
+          [1470, 830]
+        ]
+      ],
+      "id": "b"
+    },
+    {
+      "talk": "oce1tfrx",
+      "text": "Ask Mrs. Pennyfold to go home",
+      "doneText": "Mrs. Pennyfold has been staring at the sea. She seems glad that somebody came.",
+      "mapAreas": [
+        [
+          [2130, 550],
+          [2250, 550],
+          [2250, 670],
+          [2130, 670]
+        ]
+      ],
+      "id": "c"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:11Z"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "uca8gkfw",
+  "name": "The Third Row",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "oyq2s8as",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "There's an orchard at the south end of the island that wasn't ever ours. It comes out of the trees in nice straight rows, and walks into the sea. The apples are perfectly good. Try the third row, they're the sweetest. Eight. And mind the spiders. They've gone down there for the shade.",
+    "summary": "Gather 8 apples from the Drowned Orchard, on the south shore, and take them to Rose Applin at the inn.",
+    "waiting": "I've made the pastry, so now it's a race.",
+    "done": "Taste that. Somebody looked after those trees for years. I keep thinking they'll turn up and want paying. I'd pay them."
+  },
+  "objectPools": [
+    {
+      "id": "apples",
+      "type": "frapples",
+      "spots": [
+        {
+          "at": [-164, 2282],
+          "yaw": 0.0,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2317],
+          "yaw": 1.7,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2341],
+          "yaw": 3.4,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2354],
+          "yaw": 5.1,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2389],
+          "yaw": 0.6,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2413],
+          "yaw": 2.3,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2426],
+          "yaw": 4.0,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2461],
+          "yaw": 5.7,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2485],
+          "yaw": 1.2,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2498],
+          "yaw": 2.9,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2533],
+          "yaw": 4.6,
+          "scale": 1.3
+        },
+        {
+          "at": [-146, 2557],
+          "yaw": 0.1,
+          "scale": 1.3
+        },
+        {
+          "at": [-164, 2570],
+          "yaw": 1.8,
+          "scale": 1.3
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-shoes"
+      },
+      {
+        "item": "stock-items:tanned-boots"
+      },
+      {
+        "item": "stock-items:chainmail-boots"
+      },
+      {
+        "item": "stock-items:militia-sabatons"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "bring": "frapple1",
+      "count": 8,
+      "text": "Orchard apples",
+      "drops": [
+        {
+          "pool": "apples",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:apples"],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:15Z"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "mirpp93o",
+  "name": "Thirty-One Miles",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "pvm96jd4",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "I placed an order three months ago. Buttons, lamp wicks, two dozen good files. It's coming by the county road, and the carter's never been this late. Yes, I know what happened to the county. I paid in advance. Follow the road north until you find my cart, or somebody who'll apologise.",
+    "summary": "Follow the Cut Road north-east to the sea, and bring back 5 of Everard Quill's parcels.",
+    "waiting": "Thirty-one miles to the coast, the sign says. It can't have got far.",
+    "done": "It came as far as it could, then. Both wheels on the near side of the line. I should like to think the carter jumped the right way. No charge for these. No. I mean it."
+  },
+  "objectPools": [
+    {
+      "id": "parcel",
+      "type": "stock-objects:bvill003",
+      "spots": [
+        {
+          "at": [1768, -1800],
+          "yaw": 0.0,
+          "scale": 0.55
+        },
+        {
+          "at": [1752, -1812],
+          "yaw": 1.7,
+          "scale": 0.55
+        },
+        {
+          "at": [1790, -1772],
+          "yaw": 3.4,
+          "scale": 0.55
+        },
+        {
+          "at": [1746, -1770],
+          "yaw": 5.1,
+          "scale": 0.55
+        },
+        {
+          "at": [1800, -1796],
+          "yaw": 0.6,
+          "scale": 0.55
+        },
+        {
+          "at": [1772, -1828],
+          "yaw": 2.3,
+          "scale": 0.55
+        },
+        {
+          "at": [1724, -1790],
+          "yaw": 4.0,
+          "scale": 0.55
+        },
+        {
+          "at": [1812, -1760],
+          "yaw": 5.7,
+          "scale": 0.55
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:plank-buckler"
+      },
+      {
+        "item": "stock-items:old-blunderbuss"
+      },
+      {
+        "item": "stock-items:clouded-orb"
+      },
+      {
+        "item": "stock-items:iron-mace"
+      },
+      {
+        "item": "stock-items:oak-staff"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "bring": "frparcel",
+      "count": 5,
+      "text": "Rain-soaked parcels",
+      "drops": [
+        {
+          "pool": "parcel",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:parcel"],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:12Z"
+  }
+}

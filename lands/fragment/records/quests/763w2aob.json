@@ -1,0 +1,106 @@
+{
+  "id": "763w2aob",
+  "name": "Bread First",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "gjo13yw7",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Everybody wants bread, and nobody wants to talk about flour. I've eleven days of it. Piers has one good field, east of town, along the trail to the cove, and some of it's ready. Six sheaves. I'd go, but if I stop moving I fall asleep.",
+    "summary": "Gather 6 wheat sheaves from the Long Field, east of town, for Martin Applin at the inn.",
+    "waiting": "Is it six? I can't start with five. I've tried starting with five.",
+    "done": "Twelve days! You've no idea. Well, thirteen, if I make the rolls smaller. Nobody tell Rose."
+  },
+  "objectPools": [
+    {
+      "id": "sheaf",
+      "type": "stock-objects:bfarm018",
+      "spots": [
+        {
+          "at": [1219, 394],
+          "yaw": 0.0,
+          "scale": 0.9
+        },
+        {
+          "at": [1219, 436],
+          "yaw": 1.7,
+          "scale": 0.9
+        },
+        {
+          "at": [1226, 486],
+          "yaw": 3.4,
+          "scale": 0.9
+        },
+        {
+          "at": [1262, 484],
+          "yaw": 5.1,
+          "scale": 0.9
+        },
+        {
+          "at": [1308, 486],
+          "yaw": 0.6,
+          "scale": 0.9
+        },
+        {
+          "at": [1352, 484],
+          "yaw": 2.3,
+          "scale": 0.9
+        },
+        {
+          "at": [1383, 448],
+          "yaw": 4.0,
+          "scale": 0.9
+        },
+        {
+          "at": [1383, 404],
+          "yaw": 5.7,
+          "scale": 0.9
+        },
+        {
+          "at": [1300, 427],
+          "yaw": 1.2,
+          "scale": 0.9
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-cuffs"
+      },
+      {
+        "item": "stock-items:hide-belt"
+      },
+      {
+        "item": "stock-items:ringmail-belt"
+      }
+    ],
+    "items": [
+      {
+        "item": "stock-items:oat-cake",
+        "count": 5
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "bring": "frsheaf1",
+      "count": 6,
+      "text": "Wheat sheaves",
+      "drops": [
+        {
+          "pool": "sheaf",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:sheaf"],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:09Z"
+  }
+}

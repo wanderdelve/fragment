@@ -1,0 +1,13 @@
+{
+  "id": "frparcel",
+  "name": "Rain-soaked Parcel",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Addressed to E. Quill, Ironweald. Paid for in full.",
+  "stack": 20,
+  "icon": "rock",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:03Z"
+  }
+}

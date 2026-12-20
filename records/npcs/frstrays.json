@@ -1,0 +1,16 @@
+{
+  "creatureType": "critter",
+  "look": {
+    "body": "sheep"
+  },
+  "reaction": "friendly",
+  "name": "Sheep",
+  "id": "frstrays",
+  "levels": [1, 1],
+  "says": ["Baa."],
+  "notes": "One of Roland Speight's three strays. Talking to it sends it home.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:04Z"
+  }
+}

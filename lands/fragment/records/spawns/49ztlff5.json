@@ -1,0 +1,13 @@
+{
+  "id": "49ztlff5",
+  "npc": "frstrays",
+  "at": [1530.0, null, 770.0],
+  "yaw": 90.0,
+  "levels": 1,
+  "respawn": 300.0,
+  "name": "Duchess",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T19:35:05Z"
+  }
+}

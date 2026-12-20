@@ -1,0 +1,65 @@
+{
+  "palette": [
+    {
+      "color": "#b3261e"
+    },
+    {
+      "color": "#d8a02c"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.5, 0.5, 0.5],
+      "at": [0, 0.225, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.45, 0.45, 0.45],
+      "at": [0.55, 0.2025, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.5, 0.5],
+      "at": [-0.4, 0.225, 0.5],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.45, 0.45, 0.45],
+      "at": [0.1, 0.2025, -0.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.42, 0.42],
+      "at": [-0.7, 0.189, -0.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.48, 0.48, 0.48],
+      "at": [0.6, 0.216, -0.45],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  },
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.48,
+  "walkThrough": true,
+  "blocksSight": false
+}
