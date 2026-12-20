@@ -1,0 +1,13 @@
+{
+  "id": "frtorn01",
+  "name": "Torn Wolf Hide",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Ripped by something with two long claws.",
+  "stack": 20,
+  "icon": "animal-hide",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

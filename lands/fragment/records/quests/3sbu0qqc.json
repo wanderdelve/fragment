@@ -1,0 +1,65 @@
+{
+  "id": "3sbu0qqc",
+  "name": "Quietly, Please",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "60obq48g",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "There's a hum beneath this island. I've put three rods in the ground, to the north-east, to the west by the spring, and to the south in the wood. Strike each one, and listen. I'd go myself, but I'd only hear what I wanted to.",
+    "summary": "Strike Ambrose's three tuning rods, and listen.",
+    "waiting": "All three, please. One note isn't a chord.",
+    "done": "Lower each time you came nearer the town? Yes. Yes! Then it isn't my ears. It's underneath us."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objlh0ve",
+      "time": 3,
+      "text": "The western rod, by the spring",
+      "doneText": "It rings. Then, once it has stopped, something very far down rings back.",
+      "mapAreas": [
+        [
+          [-995.25, -318.5],
+          [-855.25, -318.5],
+          [-855.25, -178.5],
+          [-995.25, -178.5]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "use": "objgrwze",
+      "time": 3,
+      "text": "The southern rod, in the near wood",
+      "doneText": "The note is lower here. You feel it in your teeth before you hear it.",
+      "mapAreas": [
+        [
+          [338.75, 1208.5],
+          [478.75, 1208.5],
+          [478.75, 1348.5],
+          [338.75, 1348.5]
+        ]
+      ]
+    },
+    {
+      "id": "c",
+      "use": "obj5bof4",
+      "time": 3,
+      "text": "The north-eastern rod",
+      "doneText": "A clear, thin note, and under it, only just there, another.",
+      "mapAreas": [
+        [
+          [1377.25, -1049.5],
+          [1517.25, -1049.5],
+          [1517.25, -909.5],
+          [1377.25, -909.5]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:34Z"
+  }
+}

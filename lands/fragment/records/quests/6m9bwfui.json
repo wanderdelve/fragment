@@ -1,0 +1,48 @@
+{
+  "id": "6m9bwfui",
+  "name": "Not From Here",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "I went and looked. South, past the wolves, where the trees get big. They stand on two legs. They've got teeth like a saw and they hunt together. I haven't got a word for them. Nobody here has. Six. Be careful.",
+    "summary": "Kill 6 red raptors in the far wood.",
+    "waiting": "Go in quiet. They hear well.",
+    "done": "Then they can be killed. I wasn't sure. There's a bigger one, though. There's always a bigger one."
+  },
+  "after": ["4iw07ezt"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-robe"
+      },
+      {
+        "item": "stock-items:hide-jerkin"
+      },
+      {
+        "item": "stock-items:ringmail-vest"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:red-raptor",
+      "count": 6,
+      "text": "Red raptors killed",
+      "mapAreas": [
+        [
+          [100.0, 1550.0],
+          [1000.0, 1550.0],
+          [950.0, 2050.0],
+          [150.0, 2100.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:31Z"
+  }
+}

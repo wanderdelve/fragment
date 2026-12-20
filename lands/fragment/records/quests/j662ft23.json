@@ -1,0 +1,88 @@
+{
+  "id": "j662ft23",
+  "name": "Nets",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "hkdc9a5z",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "The new tides take my nets and leave them wherever they fancy. There's six of them somewhere along the sand. Morwenna mends them, so take them straight to her. She sits out by the house, at the east end of town.",
+    "summary": "Gather 6 tangled nets from the beach, and take them to Morwenna Pascoe in town.",
+    "waiting": "Has the sea finished with them?",
+    "done": "Oh, these are dreadful. No, give them here, I like a dreadful one."
+  },
+  "turnIn": "mrqekw43",
+  "objectPools": [
+    {
+      "id": "nets",
+      "type": "stock-objects:b178bwrc",
+      "spots": [
+        {
+          "at": [2541.0, 464.9],
+          "yaw": 0.0,
+          "scale": 0.8
+        },
+        {
+          "at": [2714.9, 359.6],
+          "yaw": 1.7,
+          "scale": 0.8
+        },
+        {
+          "at": [2778.9, 376.2],
+          "yaw": 3.4,
+          "scale": 0.8
+        },
+        {
+          "at": [2481.2, 305.5],
+          "yaw": 5.1,
+          "scale": 0.8
+        },
+        {
+          "at": [2849.1, 489.3],
+          "yaw": 0.6,
+          "scale": 0.8
+        },
+        {
+          "at": [2555.3, -590.6],
+          "yaw": 2.3,
+          "scale": 0.8
+        },
+        {
+          "at": [2695.4, -498.3],
+          "yaw": 4.0,
+          "scale": 0.8
+        },
+        {
+          "at": [2764.4, -398.3],
+          "yaw": 5.7,
+          "scale": 0.8
+        },
+        {
+          "at": [2781.4, -322.7],
+          "yaw": 1.2,
+          "scale": 0.8
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frnet001",
+      "count": 6,
+      "text": "Tangled nets",
+      "drops": [
+        {
+          "pool": "nets",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:nets"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:25Z"
+  }
+}

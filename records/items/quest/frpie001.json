@@ -1,0 +1,13 @@
+{
+  "id": "frpie001",
+  "name": "Hot Pie for Davy",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Egg. They are all egg.",
+  "stack": 1,
+  "icon": "meat",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

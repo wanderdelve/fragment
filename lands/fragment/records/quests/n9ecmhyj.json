@@ -1,0 +1,117 @@
+{
+  "id": "n9ecmhyj",
+  "name": "Sulkwort",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "5f5flb9s",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "You'll have seen it on the way to the hill, the little pale one that turns its back on you. I've called it sulkwort. Piers says that's unkind. I'd like eight, and do say sorry when you pick them. I think it helps.",
+    "summary": "Gather 8 sulkwort from the open wood north of the forest cliff.",
+    "waiting": "Did you say sorry?",
+    "done": "They're sulking beautifully. I'll tell Piers the name stays."
+  },
+  "objectPools": [
+    {
+      "id": "sulk",
+      "type": "stock-objects:bwood004",
+      "spots": [
+        {
+          "at": [-420.2, 945.8],
+          "yaw": 0.0,
+          "scale": 1
+        },
+        {
+          "at": [-453.6, 1063.9],
+          "yaw": 1.7,
+          "scale": 1
+        },
+        {
+          "at": [-140.2, 907.0],
+          "yaw": 3.4,
+          "scale": 1
+        },
+        {
+          "at": [-123.2, 1030.6],
+          "yaw": 5.1,
+          "scale": 1
+        },
+        {
+          "at": [-295.3, 992.7],
+          "yaw": 0.6,
+          "scale": 1
+        },
+        {
+          "at": [-279.7, 893.3],
+          "yaw": 2.3,
+          "scale": 1
+        },
+        {
+          "at": [-116.6, 1075.5],
+          "yaw": 4.0,
+          "scale": 1
+        },
+        {
+          "at": [-508.4, 855.5],
+          "yaw": 5.7,
+          "scale": 1
+        },
+        {
+          "at": [-324.1, 1061.4],
+          "yaw": 1.2,
+          "scale": 1
+        },
+        {
+          "at": [-447.2, 987.9],
+          "yaw": 2.9,
+          "scale": 1
+        },
+        {
+          "at": [-369.4, 1050.7],
+          "yaw": 4.6,
+          "scale": 1
+        },
+        {
+          "at": [-181.3, 1063.0],
+          "yaw": 0.1,
+          "scale": 1
+        },
+        {
+          "at": [-277.2, 824.7],
+          "yaw": 1.8,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:patched-cloak"
+      },
+      {
+        "item": "stock-items:wool-cloak"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frsulk01",
+      "count": 8,
+      "text": "Sulkwort",
+      "drops": [
+        {
+          "pool": "sulk",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:sulk"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:32Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "rq6t8p2x",
+  "name": "Too Many Eyes",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "hkdc9a5z",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "I'd fished one sea for twenty years. Then I got this one. There's crabs on the south beach, and most of them are just crabs. Bring me eight claws. If it had more than two eyes, put it back and come away quickly.",
+    "summary": "Bring 8 crab claws to Davy Pascoe.",
+    "waiting": "Two eyes or fewer, remember.",
+    "done": "All good ones. You'd be surprised how long that took me to learn."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-gloves"
+      },
+      {
+        "item": "stock-items:hide-gloves"
+      },
+      {
+        "item": "stock-items:ringmail-gloves"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frclaw01",
+      "count": 8,
+      "text": "Crab claws",
+      "drops": [
+        {
+          "creature": "stock-creatures:sand-crab",
+          "chance": 0.8
+        }
+      ],
+      "mapAreas": [
+        [
+          [2540.0, 230.0],
+          [2780.0, 320.0],
+          [2830.0, 450.0],
+          [2690.0, 650.0],
+          [2540.0, 600.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:24Z"
+  }
+}

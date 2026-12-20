@@ -1,0 +1,13 @@
+{
+  "id": "frbohide",
+  "name": "Muddy Boar Hide",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Thick, and full of parsnip.",
+  "stack": 20,
+  "icon": "animal-hide",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

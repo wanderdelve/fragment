@@ -1,0 +1,46 @@
+{
+  "id": "7ckya0t8",
+  "name": "A Map With Holes In It",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "yy3e3mb7",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "It's a copper to look at my map. It's the best map in the world, because it's the only one. But there's three bits I'm not allowed to go to. You're allowed anywhere. Go and look at them for me, and I'll pay you. Just this once.",
+    "summary": "Look at the spring, the burned house and the edge of the wood for Kit.",
+    "waiting": "Did you look properly? Mum can tell when people haven't looked properly.",
+    "done": "The spring's not a circle? I drew it as a circle. Everybody draws it as a circle!"
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:cloth-pouch",
+        "count": 1
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "reach": "3olsasek",
+      "text": "The spring, west up the stream",
+      "mapAreas": ["3olsasek"]
+    },
+    {
+      "id": "b",
+      "reach": "370u2j9r",
+      "text": "The burned house",
+      "mapAreas": ["370u2j9r"]
+    },
+    {
+      "id": "c",
+      "reach": "yaxt9nky",
+      "text": "The edge of the wood",
+      "mapAreas": ["yaxt9nky"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:22Z"
+  }
+}

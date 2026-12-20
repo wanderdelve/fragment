@@ -1,0 +1,13 @@
+{
+  "id": "frclay01",
+  "name": "Wrong-coloured Clay",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Grey in the hand. It fires blue, or green, or once a sort of plaid.",
+  "stack": 20,
+  "icon": "rock",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:18Z"
+  }
+}

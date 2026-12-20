@@ -1,0 +1,65 @@
+{
+  "id": "2uw91usn",
+  "name": "Wrong Tracks",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Three sets of tracks. South, where the wood starts. I know every foot on this island, and I don't know those. Look at them. Tell me what you see. Don't follow them.",
+    "summary": "Look at the three sets of strange tracks at the edge of the wood.",
+    "waiting": "South. Where the trees start.",
+    "done": "Two toes. That's what I counted. I hoped I'd counted wrong."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "obj528x4",
+      "time": 2,
+      "text": "The western tracks",
+      "doneText": "Two long toes and a heel, as long as your forearm. It was walking.",
+      "mapAreas": [
+        [
+          [107.0, 847.75],
+          [247.0, 847.75],
+          [247.0, 987.75],
+          [107.0, 987.75]
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "use": "obj1n7vv",
+      "time": 2,
+      "text": "The middle tracks",
+      "doneText": "The same feet, wider apart. It was running. A wolf's tracks run ahead of it.",
+      "mapAreas": [
+        [
+          [661.25, 855.75],
+          [801.25, 855.75],
+          [801.25, 995.75],
+          [661.25, 995.75]
+        ]
+      ]
+    },
+    {
+      "id": "c",
+      "use": "objxb23q",
+      "time": 2,
+      "text": "The eastern tracks",
+      "doneText": "The same again, but smaller, and beside the larger ones. There's more than one.",
+      "mapAreas": [
+        [
+          [865.75, 823.5],
+          [1005.75, 823.5],
+          [1005.75, 963.5],
+          [865.75, 963.5]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:27Z"
+  }
+}

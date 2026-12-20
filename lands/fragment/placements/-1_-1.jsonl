@@ -59,10 +59,19 @@
 {"kind":"stock-objects:b0sieon8","at":[-1057.25,-1115.25],"turn":247.5,"scale":0.86}
 {"kind":"stock-objects:b18lfagf","at":[-2024.0,-1089.5],"turn":84.375,"scale":1.75}
 {"kind":"stock-trees:b0vic5r0","at":[-1230.0,-1080.0],"turn":112.5,"scale":1.1,"byHand":true}
+{"kind":"stock-objects:b1n481un","at":[-581.0,-1060.0],"turn":61.875,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0fghv4d","at":[-803.5,-1053.75],"turn":67.5,"scale":1.9}
+{"kind":"stock-objects:bcave015","at":[-578.0,-1048.0],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1lr1abv","at":[-1762.25,-1043.25],"turn":61.875,"scale":1.02}
+{"kind":"stock-objects:bvill001","at":[-590.0,-1043.0],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:b1tt4x37","at":[-563.0,-1040.0],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:bvill005","at":[-596.0,-1038.0],"turn":22.5,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1npunih","at":[-2497.5,-1037.0],"turn":84.375,"scale":0.99}
+{"kind":"stock-objects:b0rxq9cd","at":[-555.0,-1036.0],"turn":67.5,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:b0rxq9cd","at":[-566.0,-1031.0],"turn":168.75,"scale":1.0,"byHand":true}
 {"kind":"stock-trees:b1fnqglw","at":[-708.75,-1030.5],"turn":331.875,"scale":0.8}
+{"kind":"stock-objects:b1pkm4im","at":[-584.0,-1022.0],"turn":39.375,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:bmill005","at":[-545.0,-1022.0],"turn":118.125,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0lclwrn","at":[-1477.5,-1008.0],"turn":118.125,"scale":1.15}
 {"kind":"stock-objects:b0uhdzih","at":[-572.5,-982.25],"turn":292.5,"scale":0.9}
 {"kind":"stock-objects:b1gx395i","at":[-1514.0,-968.25],"turn":129.375,"scale":1.0}
@@ -105,7 +114,7 @@
 {"kind":"stock-objects:b0628uo6","at":[-842.0,-286.0],"turn":247.5,"scale":0.6,"byHand":true}
 {"kind":"stock-objects:b1jj4gs3","at":[-257.0,-272.0],"turn":270.0,"scale":1.05}
 {"kind":"stock-objects:b185amm8","at":[-1422.75,-252.25],"turn":0.0,"scale":1.04}
-{"kind":"frtunrod","at":[-925.25,-248.5],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"frtunrod","at":[-925.25,-248.5],"turn":0.0,"scale":1.0,"byHand":true,"id":"objlh0ve","settings":{"label":"Ambrose's tuning rod"}}
 {"kind":"stock-trees:b0tklucp","at":[-803.0,-248.0],"turn":348.75,"scale":0.65,"byHand":true}
 {"kind":"stock-trees:b0a28cql","at":[-980.0,-232.0],"turn":264.375,"scale":0.96}
 {"kind":"stock-objects:b0tcdhq5","at":[-1406.0,-228.5],"turn":151.875,"scale":1.07}

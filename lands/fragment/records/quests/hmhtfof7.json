@@ -1,0 +1,59 @@
+{
+  "id": "hmhtfof7",
+  "name": "Something Different for Supper",
+  "level": 5,
+  "zone": "4j6yua1h",
+  "giver": "oyq2s8as",
+  "requiredLevel": 4,
+  "text": {
+    "offer": "Harl says those things in the wood have feathers on their elbows. If it's got feathers, it's poultry, and if it's poultry, I can roast it. Six haunches, please. I've told everybody it's chicken.",
+    "summary": "Bring 6 raptor haunches to Rose Applin at the inn.",
+    "waiting": "The oven's hot and I've promised people.",
+    "done": "Look at the size of it. I'll want a bigger dish. I'll want a bigger oven."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:homespun-mantle"
+      },
+      {
+        "item": "stock-items:tanned-shoulderpads"
+      },
+      {
+        "item": "stock-items:chainmail-spaulders"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frhaunch",
+      "count": 6,
+      "text": "Raptor haunches",
+      "drops": [
+        {
+          "creature": "stock-creatures:red-raptor",
+          "chance": 0.85
+        }
+      ],
+      "mapAreas": [
+        [
+          [100.0, 1550.0],
+          [1000.0, 1550.0],
+          [950.0, 2050.0],
+          [150.0, 2100.0]
+        ],
+        [
+          [-1000.0, 1250.0],
+          [-540.0, 1250.0],
+          [-520.0, 1700.0],
+          [-950.0, 1750.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:35Z"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "sn9pm234",
+  "name": "Forty Ways",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "bnfv4pnt",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "The hens have stopped using the hen house. They lay wherever they like now, all over the south end of town, and Mum won't have them told off. Eight eggs would see me through lunch. Look in the grass!",
+    "summary": "Find 8 stray eggs around the south end of town.",
+    "waiting": "They're in the grass. They're always in the grass.",
+    "done": "Eight! That's a pie, a scramble and something I haven't invented yet."
+  },
+  "objectPools": [
+    {
+      "id": "eggs",
+      "type": "stock-objects:b02kmfwa",
+      "spots": [
+        {
+          "at": [626.2, 762.0],
+          "yaw": 0.0,
+          "scale": 1
+        },
+        {
+          "at": [862.1, 743.1],
+          "yaw": 1.7,
+          "scale": 1
+        },
+        {
+          "at": [714.9, 808.6],
+          "yaw": 3.4,
+          "scale": 1
+        },
+        {
+          "at": [445.3, 811.9],
+          "yaw": 5.1,
+          "scale": 1
+        },
+        {
+          "at": [891.1, 843.0],
+          "yaw": 0.6,
+          "scale": 1
+        },
+        {
+          "at": [727.0, 773.1],
+          "yaw": 2.3,
+          "scale": 1
+        },
+        {
+          "at": [478.7, 653.0],
+          "yaw": 4.0,
+          "scale": 1
+        },
+        {
+          "at": [664.2, 661.9],
+          "yaw": 5.7,
+          "scale": 1
+        },
+        {
+          "at": [495.1, 698.4],
+          "yaw": 1.2,
+          "scale": 1
+        },
+        {
+          "at": [415.0, 742.8],
+          "yaw": 2.9,
+          "scale": 1
+        },
+        {
+          "at": [620.3, 818.5],
+          "yaw": 4.6,
+          "scale": 1
+        },
+        {
+          "at": [628.7, 705.6],
+          "yaw": 0.1,
+          "scale": 1
+        },
+        {
+          "at": [820.1, 791.6],
+          "yaw": 1.8,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:smoked-sausage",
+        "count": 3
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "freggs01",
+      "count": 8,
+      "text": "Stray eggs",
+      "drops": [
+        {
+          "pool": "eggs",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:eggs"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:19Z"
+  }
+}

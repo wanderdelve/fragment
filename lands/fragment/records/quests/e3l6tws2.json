@@ -1,0 +1,49 @@
+{
+  "id": "e3l6tws2",
+  "name": "Pigs in the Parsnips",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "jeqmkk3x",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "I plant a row, and by morning there's a boar asleep in it. They come in from the meadow west of here. Eight fewer would do. I counted the parsnips last night and I'd rather not say the number.",
+    "summary": "Drive off 8 boars in the meadow west of town.",
+    "waiting": "How many is that? I keep count, you see.",
+    "done": "Eight. I'll sleep tonight. Well, I'll count, and then I'll sleep."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-sash"
+      },
+      {
+        "item": "stock-items:hide-bracers"
+      },
+      {
+        "item": "stock-items:ringmail-bracers"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:boar",
+      "count": 8,
+      "text": "Boars driven off",
+      "mapAreas": [
+        [
+          [-300.0, 200.0],
+          [40.0, 200.0],
+          [230.0, 270.0],
+          [290.0, 420.0],
+          [150.0, 500.0],
+          [-300.0, 480.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:20Z"
+  }
+}

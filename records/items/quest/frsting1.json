@@ -1,0 +1,13 @@
+{
+  "id": "frsting1",
+  "name": "Hornet Sting",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Barnaby would rather not see it.",
+  "stack": 20,
+  "icon": "root-tip",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

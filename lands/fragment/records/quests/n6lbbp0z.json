@@ -1,0 +1,38 @@
+{
+  "id": "n6lbbp0z",
+  "name": "One Question Too Many",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "on7tcky0",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "Why has the mayor got two books for his sums? One's on his desk and one's under it. I asked Mum, and she said to go and play. You're a grown-up. Ask Bess, and Dorcas, and Mum again. They have to tell you.",
+    "summary": "Ask Bess, Dorcas and Sibyl why the mayor has two sets of books.",
+    "waiting": "Did they say? They have to say.",
+    "done": "They ALL said to go and play? That means it's good."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "t0o0nqrv",
+      "text": "Ask Bess at the inn",
+      "doneText": "\"Two books? Well, he's a very careful man.\" Bess gives you a bun, and looks at the ceiling until you take it."
+    },
+    {
+      "id": "b",
+      "talk": "ergoke2q",
+      "text": "Ask Dorcas at the mayor's house",
+      "doneText": "\"One's for best,\" says Dorcas, dusting something that was already clean. She's trying not to smile."
+    },
+    {
+      "id": "c",
+      "talk": "csq1dw28",
+      "text": "Ask Sibyl Barrow",
+      "doneText": "\"He's a dear man, and it's a lovely day, so go and play,\" says Sibyl. \"Both of you.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:31Z"
+  }
+}

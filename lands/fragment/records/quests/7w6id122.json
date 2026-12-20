@@ -1,0 +1,87 @@
+{
+  "id": "7w6id122",
+  "name": "The Wrong Colours",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "gxb9dms5",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "There's a clay down by the cove that wasn't there before. It's grey, it's dull, and it comes out of the kiln blue! Or green! Once, sort of plaid. I need six lumps. I need sixty, but six.",
+    "summary": "Dig 6 lumps of wrong-coloured clay from the bank near the cove.",
+    "waiting": "Is it grey? It's meant to be grey. That's the trick of it.",
+    "done": "Oh, look at it. Horrible. It's going to be beautiful."
+  },
+  "objectPools": [
+    {
+      "id": "clay",
+      "type": "stock-objects:b01i0d6z",
+      "spots": [
+        {
+          "at": [2088.6, 196.8],
+          "yaw": 0.0,
+          "scale": 0.35
+        },
+        {
+          "at": [2011.3, 211.5],
+          "yaw": 1.7,
+          "scale": 0.35
+        },
+        {
+          "at": [1970.8, 208.1],
+          "yaw": 3.4,
+          "scale": 0.35
+        },
+        {
+          "at": [2217.8, 87.3],
+          "yaw": 5.1,
+          "scale": 0.35
+        },
+        {
+          "at": [2157.1, 149.6],
+          "yaw": 0.6,
+          "scale": 0.35
+        },
+        {
+          "at": [2098.0, 259.3],
+          "yaw": 2.3,
+          "scale": 0.35
+        },
+        {
+          "at": [2351.1, 140.6],
+          "yaw": 4.0,
+          "scale": 0.35
+        },
+        {
+          "at": [1995.3, 126.1],
+          "yaw": 5.7,
+          "scale": 0.35
+        },
+        {
+          "at": [2357.8, 227.7],
+          "yaw": 1.2,
+          "scale": 0.35
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frclay01",
+      "count": 6,
+      "text": "Wrong-coloured clay",
+      "drops": [
+        {
+          "pool": "clay",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:clay"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:29Z"
+  }
+}

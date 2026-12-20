@@ -1,0 +1,13 @@
+{
+  "id": "frhaunch",
+  "name": "Raptor Haunch",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "It does look a bit like a very large chicken.",
+  "stack": 20,
+  "icon": "meat",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:18Z"
+  }
+}

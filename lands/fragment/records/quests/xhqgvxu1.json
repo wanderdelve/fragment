@@ -1,0 +1,59 @@
+{
+  "id": "xhqgvxu1",
+  "name": "The Bees Knew",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "sgtsx1ur",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "My bees went quiet the day before it all happened. Now there are hornets in the field south-west of the hives, as big as your hand, and the bees won't come out at all. Nor will Barnaby. Bring me eight stings, so I can show them both it's safe.",
+    "summary": "Bring 8 hornet stings to Clemence Hurst.",
+    "waiting": "Barnaby's still under the table, so I'd say not yet.",
+    "done": "There. I'll show the bees first. They take it better."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:walking-staff"
+      },
+      {
+        "item": "stock-items:worn-shortsword"
+      },
+      {
+        "item": "stock-items:worn-greatsword"
+      },
+      {
+        "item": "stock-items:worn-cudgel"
+      },
+      {
+        "item": "stock-items:worn-dagger"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frsting1",
+      "count": 8,
+      "text": "Hornet stings",
+      "drops": [
+        {
+          "creature": "stock-creatures:hornet",
+          "chance": 0.8
+        }
+      ],
+      "mapAreas": [
+        [
+          [-150.0, 560.0],
+          [220.0, 560.0],
+          [215.0, 860.0],
+          [-150.0, 860.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:23Z"
+  }
+}

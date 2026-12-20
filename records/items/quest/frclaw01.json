@@ -1,0 +1,13 @@
+{
+  "id": "frclaw01",
+  "name": "Crab Claw",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "From a crab with two eyes. Probably.",
+  "stack": 20,
+  "icon": "bird-claw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

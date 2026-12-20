@@ -1,0 +1,13 @@
+{
+  "id": "frsulk01",
+  "name": "Sulkwort",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "It turned away when it was picked.",
+  "stack": 20,
+  "icon": "leaf-swirl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:18Z"
+  }
+}

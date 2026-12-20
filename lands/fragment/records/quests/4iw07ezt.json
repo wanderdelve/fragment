@@ -1,0 +1,54 @@
+{
+  "id": "4iw07ezt",
+  "name": "What They Run From",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "The wolves came north. Wolves don't give up good ground. Something's marking them. Bring me hides off the ones with wounds on them. Five. I want to see the claw.",
+    "summary": "Bring 5 torn wolf hides to Harl Wickett.",
+    "waiting": "Wounded ones. You'll see it.",
+    "done": "Two cuts, side by side. Deep. That's no wolf, and it's no bear. It's further south than I thought."
+  },
+  "after": ["2uw91usn"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-trousers"
+      },
+      {
+        "item": "stock-items:hide-leggings"
+      },
+      {
+        "item": "stock-items:ringmail-leggings"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frtorn01",
+      "count": 5,
+      "text": "Torn wolf hides",
+      "drops": [
+        {
+          "creature": "stock-creatures:wolf",
+          "chance": 0.65
+        }
+      ],
+      "mapAreas": [
+        [
+          [-50.0, 950.0],
+          [1000.0, 950.0],
+          [1000.0, 1380.0],
+          [-50.0, 1380.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:28Z"
+  }
+}

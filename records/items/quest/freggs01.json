@@ -1,0 +1,13 @@
+{
+  "id": "freggs01",
+  "name": "Stray Egg",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Still warm. The hen looked proud of the hiding place.",
+  "stack": 20,
+  "icon": "stone-sphere",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

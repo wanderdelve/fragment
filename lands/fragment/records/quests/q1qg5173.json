@@ -1,0 +1,56 @@
+{
+  "id": "q1qg5173",
+  "name": "Past the Edge",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "zgrpfsqn",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "I've a crew who can fell anything, and a wood I won't send them into. There's wolves right up at the edge of it, bold as you like, and wolves aren't bold. Thin them out. Eight. Then we'll talk about trees.",
+    "summary": "Kill 8 wolves in the near wood, south of town.",
+    "waiting": "I can still hear them from here.",
+    "done": "Quieter. Good. We'll cut the near side. Only the near side."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:ash-staff"
+      },
+      {
+        "item": "stock-items:birch-wand"
+      },
+      {
+        "item": "stock-items:iron-dagger"
+      },
+      {
+        "item": "stock-items:iron-shortsword"
+      },
+      {
+        "item": "stock-items:iron-greatsword"
+      },
+      {
+        "item": "stock-items:iron-mace"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-creatures:wolf",
+      "count": 8,
+      "text": "Wolves killed",
+      "mapAreas": [
+        [
+          [-50.0, 950.0],
+          [1000.0, 950.0],
+          [1000.0, 1380.0],
+          [-50.0, 1380.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:27Z"
+  }
+}

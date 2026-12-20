@@ -1,0 +1,32 @@
+{
+  "id": "026qfuxr",
+  "name": "Lunch for Davy",
+  "level": 2,
+  "zone": "4j6yua1h",
+  "giver": "t0o0nqrv",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Davy Pascoe's down at the dock, and he'll forget to eat until somebody makes him. This is hot now and it's a long trail, so don't dawdle. Follow the stream east until you run out of island.",
+    "summary": "Carry the hot pie down the trail to Davy Pascoe at the dock.",
+    "done": "Bess sent that? It's egg, isn't it. It's always egg. Thank you."
+  },
+  "turnIn": "hkdc9a5z",
+  "given": [
+    {
+      "item": "frpie001",
+      "count": 1
+    }
+  ],
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frpie001",
+      "count": 1,
+      "text": "Hot pie for Davy"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:24Z"
+  }
+}

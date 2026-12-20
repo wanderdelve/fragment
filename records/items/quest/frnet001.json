@@ -1,0 +1,13 @@
+{
+  "id": "frnet001",
+  "name": "Tangled Net",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "The sea had it for a while, and gave it back worse.",
+  "stack": 20,
+  "icon": "spider-web",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:17Z"
+  }
+}

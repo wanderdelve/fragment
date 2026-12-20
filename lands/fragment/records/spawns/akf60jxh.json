@@ -1,8 +1,8 @@
 {
   "id": "akf60jxh",
   "npc": "freldedw",
-  "at": [946.3, null, 369.2],
-  "yaw": 11.0,
+  "at": [-569.0, null, -1047.0],
+  "yaw": 60.0,
   "levels": 10,
   "respawn": 300,
   "name": "Tom Whitlow",
@@ -11,6 +11,6 @@
   "title": "Retired miner",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T23:36:51Z"
+    "at": "2026-12-20T01:58:36Z"
   }
 }

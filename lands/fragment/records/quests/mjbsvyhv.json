@@ -1,0 +1,100 @@
+{
+  "id": "mjbsvyhv",
+  "name": "Two of Them Objected",
+  "level": 3,
+  "zone": "4j6yua1h",
+  "giver": "bzgajwxg",
+  "requiredLevel": 2,
+  "text": {
+    "offer": "The seaweed's different. I have labelled eleven kinds, and there are more on the north beach, past the mouth of the stream. Six samples, please. There are snakes lying in it. The snakes are banded red and yellow, so consider them labelled.",
+    "summary": "Gather 6 samples of seaweed from the north beach.",
+    "waiting": "Six. Separately, if they're arguing.",
+    "done": "Twelve, thirteen, fourteen. This one's warm. Put it down, please. Slowly."
+  },
+  "objectPools": [
+    {
+      "id": "weed",
+      "type": "stock-objects:clutter/seaweed-1",
+      "spots": [
+        {
+          "at": [2571.0, -652.3],
+          "yaw": 0.0,
+          "scale": 2
+        },
+        {
+          "at": [2491.4, -303.9],
+          "yaw": 1.7,
+          "scale": 2
+        },
+        {
+          "at": [2643.8, -418.0],
+          "yaw": 3.4,
+          "scale": 2
+        },
+        {
+          "at": [2634.6, -574.4],
+          "yaw": 5.1,
+          "scale": 2
+        },
+        {
+          "at": [2700.7, -476.0],
+          "yaw": 0.6,
+          "scale": 2
+        },
+        {
+          "at": [2719.0, -432.6],
+          "yaw": 2.3,
+          "scale": 2
+        },
+        {
+          "at": [2487.4, -693.6],
+          "yaw": 4.0,
+          "scale": 2
+        },
+        {
+          "at": [2452.0, -370.0],
+          "yaw": 5.7,
+          "scale": 2
+        },
+        {
+          "at": [2476.3, -428.3],
+          "yaw": 1.2,
+          "scale": 2
+        },
+        {
+          "at": [2684.9, -270.2],
+          "yaw": 2.9,
+          "scale": 2
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:small-health-potion",
+        "count": 3
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frweed01",
+      "count": 6,
+      "text": "Unlabelled seaweed",
+      "drops": [
+        {
+          "pool": "weed",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:weed"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:29Z"
+  }
+}

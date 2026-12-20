@@ -1,0 +1,28 @@
+{
+  "id": "4afxh13i",
+  "name": "The List",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "apcqmt0r",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "I write down everybody who arrives. Name, what you were doing at the time, next of kin if they're reachable, which they won't be. Take this slip across to Bess Hartnell at the inn. She feeds everybody once, and most people twice.",
+    "summary": "Speak with Bess Hartnell at the inn.",
+    "done": "Constance's handwriting! Then you're official. Eat that. Then eat the other one."
+  },
+  "turnIn": "t0o0nqrv",
+  "after": ["6dx9vumi"],
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-items:oat-cake",
+        "count": 5
+      }
+    ]
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:19Z"
+  }
+}

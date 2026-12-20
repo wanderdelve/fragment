@@ -1,0 +1,53 @@
+{
+  "id": "wxs4oquv",
+  "name": "Most of a Shirt",
+  "level": 4,
+  "zone": "4j6yua1h",
+  "giver": "sybsw2p3",
+  "requiredLevel": 3,
+  "text": {
+    "offer": "I've run out of sails. There are spiders in the west wood, and it's lovely strong thread, if you don't think about it. Could you bring me eight bundles? I'll wash them. I'll wash them twice.",
+    "summary": "Bring 8 bundles of wood spider silk to Linnet Shaw.",
+    "waiting": "I'm down to one sail, and it's a small one.",
+    "done": "Oh, that's finer than the sails! Don't tell Florian what it is. He's already measured somebody for it."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-items:linen-hood"
+      },
+      {
+        "item": "stock-items:hide-cap"
+      },
+      {
+        "item": "stock-items:ringmail-coif"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frsilk01",
+      "count": 8,
+      "text": "Wood spider silk",
+      "drops": [
+        {
+          "creature": "stock-creatures:cave-spider",
+          "chance": 0.8
+        }
+      ],
+      "mapAreas": [
+        [
+          [-1700.0, 850.0],
+          [-900.0, 850.0],
+          [-900.0, 1300.0],
+          [-1650.0, 1350.0]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:33Z"
+  }
+}

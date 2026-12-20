@@ -1,0 +1,13 @@
+{
+  "id": "frsilk01",
+  "name": "Wood Spider Silk",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Good, strong thread, if you don't think about it.",
+  "stack": 20,
+  "icon": "sewing-string",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:18Z"
+  }
+}
