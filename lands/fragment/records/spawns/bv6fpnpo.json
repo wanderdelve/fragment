@@ -1,0 +1,12 @@
+{
+  "id": "bv6fpnpo",
+  "creature": "stock-creatures:sheep",
+  "at": [1766.0, null, 587.0],
+  "yaw": 42.0,
+  "levels": 1,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:19:43Z"
+  }
+}

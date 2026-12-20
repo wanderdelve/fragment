@@ -1,0 +1,11 @@
+{
+  "id": "ecrms5sf",
+  "profession": "herbalism",
+  "at": [-1995.3, -57.3],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ehyrs4no",
+  "creature": "stock-creatures:stag",
+  "at": [-1893.6, null, 249.2],
+  "yaw": 346.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "k9pdrqrm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

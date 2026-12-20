@@ -1,0 +1,11 @@
+{
+  "id": "rcsg6skm",
+  "profession": "mining",
+  "at": [-2072.8, -95.3],
+  "nodes": ["copper-vein", "tin-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:27Z"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "crab",
+    "coloration": "sand",
+    "scale": 1.5
+  },
+  "reaction": "hostile",
+  "name": "Old Saltback",
+  "id": "old-saltback",
+  "family": "crabs",
+  "skinnable": false,
+  "rare": true,
+  "variants": 1,
+  "levels": [5, 5],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-creatures:beast/bite", "stock-creatures:beast/hide"],
+  "tags": ["melee"],
+  "health": 1.4,
+  "damage": 1.2,
+  "armor": 1.1,
+  "notes": "Lives in: the beach south-east of the woods, alone.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:22Z"
+  }
+}

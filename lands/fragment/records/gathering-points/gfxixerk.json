@@ -1,0 +1,11 @@
+{
+  "id": "gfxixerk",
+  "profession": "herbalism",
+  "at": [-1272.8, -1973.8],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cyd3vyqs",
+  "creature": "stock-creatures:boar",
+  "at": [-2171.4, null, 288.9],
+  "yaw": 16.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "k9pdrqrm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

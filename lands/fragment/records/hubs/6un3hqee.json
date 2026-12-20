@@ -1,0 +1,11 @@
+{
+  "id": "6un3hqee",
+  "name": "The Mine Camp",
+  "at": [-560.0, -980.0],
+  "type": "outpost",
+  "levels": [3, 7],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:25Z"
+  }
+}

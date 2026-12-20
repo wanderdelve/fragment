@@ -1,0 +1,14 @@
+{
+  "id": "585argpv",
+  "creature": "stock-creatures:wolf",
+  "at": [-1353.6, null, 426.0],
+  "yaw": 99.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 12.0,
+  "spawnArea": "iqn554rg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

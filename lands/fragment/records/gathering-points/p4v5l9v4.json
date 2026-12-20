@@ -1,0 +1,11 @@
+{
+  "id": "p4v5l9v4",
+  "profession": "mining",
+  "at": [-1703.6, 115.5],
+  "nodes": ["copper-vein", "tin-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:27Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ngm7ovm3",
+  "name": "North foothills bears",
+  "points": [
+    [-900.0, -2150.0],
+    [-350.0, -2250.0],
+    [-60.0, -2050.0],
+    [-200.0, -1800.0],
+    [-650.0, -1950.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:black-bear",
+      "density": 4.0,
+      "levels": [5, 6],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:22Z"
+  }
+}

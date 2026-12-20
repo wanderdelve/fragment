@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "wolf",
+    "scale": 1.3
+  },
+  "reaction": "hostile",
+  "name": "Grey Meg",
+  "id": "grey-meg",
+  "family": "wolves",
+  "skinnable": true,
+  "rare": true,
+  "variants": 1,
+  "levels": [6, 6],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-creatures:beast/bite", "stock-creatures:beast/rend"],
+  "tags": ["melee"],
+  "health": 1.4,
+  "damage": 1.2,
+  "armor": 1.1,
+  "notes": "Lives in: the far west plain. The pack left her behind, or she left it.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:23Z"
+  }
+}

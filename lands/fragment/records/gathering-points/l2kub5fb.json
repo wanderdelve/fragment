@@ -1,0 +1,11 @@
+{
+  "id": "l2kub5fb",
+  "profession": "herbalism",
+  "at": [32.7, -1455.9],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

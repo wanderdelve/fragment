@@ -1,0 +1,13 @@
+{
+  "id": "1ge9ntw1",
+  "creature": "grey-meg",
+  "at": [-2180.0, null, 560.0],
+  "yaw": 0.0,
+  "levels": 6,
+  "respawn": 3600,
+  "wander": 60,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:23Z"
+  }
+}

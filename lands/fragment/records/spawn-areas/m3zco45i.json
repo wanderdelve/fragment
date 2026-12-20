@@ -1,0 +1,23 @@
+{
+  "id": "m3zco45i",
+  "name": "North shore crabs",
+  "points": [
+    [700.0, -2080.0],
+    [1500.0, -1900.0],
+    [1480.0, -2020.0],
+    [700.0, -2200.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:sand-crab",
+      "density": 8.0,
+      "levels": [3, 4],
+      "respawn": 180.0,
+      "wander": 20.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:22Z"
+  }
+}

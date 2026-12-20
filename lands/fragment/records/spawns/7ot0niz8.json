@@ -1,0 +1,14 @@
+{
+  "id": "7ot0niz8",
+  "creature": "stock-creatures:goblin",
+  "at": [-1539.9, null, -1520.2],
+  "yaw": 234.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 8.0,
+  "spawnArea": "01ij7nqj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:20Z"
+  }
+}

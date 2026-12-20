@@ -1,0 +1,14 @@
+{
+  "id": "3eaxo9sj",
+  "creature": "stock-creatures:sand-crab",
+  "at": [1357.3, null, 1923.9],
+  "yaw": 287.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "bg5rcrtc",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

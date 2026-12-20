@@ -1,0 +1,29 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "stag",
+    "coloration": "white",
+    "scale": 1.2
+  },
+  "reaction": "hostile",
+  "name": "The Pale Stag",
+  "id": "the-pale-stag",
+  "family": "deer",
+  "skinnable": true,
+  "rare": true,
+  "variants": 1,
+  "levels": [4, 4],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-creatures:beast/bite"],
+  "tags": ["melee"],
+  "health": 1.4,
+  "damage": 1.2,
+  "armor": 1.1,
+  "notes": "Lives in: the north plain. Nobody has got close.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:23Z"
+  }
+}

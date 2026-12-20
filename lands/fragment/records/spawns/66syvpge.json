@@ -1,0 +1,14 @@
+{
+  "id": "66syvpge",
+  "creature": "stock-creatures:wolf",
+  "at": [-1325.7, null, 463.3],
+  "yaw": 4.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 12.0,
+  "spawnArea": "iqn554rg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "h027sefv",
+  "creature": "the-pale-stag",
+  "at": [1900.0, null, -1330.0],
+  "yaw": 0.0,
+  "levels": 4,
+  "respawn": 3600,
+  "wander": 60,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:24Z"
+  }
+}

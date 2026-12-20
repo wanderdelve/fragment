@@ -1,0 +1,11 @@
+{
+  "id": "lqcxpgp4",
+  "profession": "herbalism",
+  "at": [-324.1, -432.2],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "481l1z7o",
+  "creature": "old-saltback",
+  "at": [1690.0, null, 1740.0],
+  "yaw": 0.0,
+  "levels": 5,
+  "respawn": 3600,
+  "wander": 60,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:23Z"
+  }
+}

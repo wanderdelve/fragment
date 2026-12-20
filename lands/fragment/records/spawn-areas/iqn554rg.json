@@ -1,0 +1,34 @@
+{
+  "id": "iqn554rg",
+  "name": "Wolves at the den",
+  "points": [
+    [-1225.9, 420.0],
+    [-1243.7, 473.2],
+    [-1300.0, 498.5],
+    [-1352.7, 475.0],
+    [-1376.9, 420.0],
+    [-1354.6, 371.3],
+    [-1300.0, 337.5],
+    [-1251.6, 367.1]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:wolf",
+      "density": 60.0,
+      "levels": [5, 5],
+      "respawn": 180.0,
+      "wander": 12.0
+    },
+    {
+      "creature": "stock-creatures:wolf-pup",
+      "density": 45.0,
+      "levels": [4, 4],
+      "respawn": 180.0,
+      "wander": 10.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

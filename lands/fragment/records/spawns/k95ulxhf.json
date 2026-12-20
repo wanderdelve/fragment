@@ -1,0 +1,14 @@
+{
+  "id": "k95ulxhf",
+  "creature": "stock-creatures:vulture",
+  "at": [-11.8, null, -2427.0],
+  "yaw": 47.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "j2lajwdc",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:22Z"
+  }
+}

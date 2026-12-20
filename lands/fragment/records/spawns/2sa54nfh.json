@@ -1,0 +1,14 @@
+{
+  "id": "2sa54nfh",
+  "creature": "stock-creatures:wolf-pup",
+  "at": [-1288.4, null, 370.1],
+  "yaw": 199.0,
+  "levels": [4, 4],
+  "respawn": 180.0,
+  "wander": 10.0,
+  "spawnArea": "iqn554rg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

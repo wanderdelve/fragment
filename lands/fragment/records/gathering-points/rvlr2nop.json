@@ -1,0 +1,11 @@
+{
+  "id": "rvlr2nop",
+  "profession": "herbalism",
+  "at": [-1728.7, -1793.0],
+  "nodes": ["sage", "yarrow", "blackthorn"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

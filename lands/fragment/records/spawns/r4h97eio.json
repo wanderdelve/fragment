@@ -1,0 +1,12 @@
+{
+  "id": "r4h97eio",
+  "creature": "stock-creatures:sheep",
+  "at": [1754.0, null, 597.0],
+  "yaw": 141.0,
+  "levels": 1,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:19:44Z"
+  }
+}

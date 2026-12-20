@@ -1,0 +1,11 @@
+{
+  "id": "9jwxd42m",
+  "name": "Last Light",
+  "at": [680.0, 400.0],
+  "type": "town",
+  "levels": [1, 10],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:25Z"
+  }
+}

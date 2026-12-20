@@ -1,0 +1,25 @@
+{
+  "id": "bg5rcrtc",
+  "name": "South shore crabs",
+  "points": [
+    [1900.0, 1400.0],
+    [2150.0, 1250.0],
+    [1700.0, 1820.0],
+    [1250.0, 2080.0],
+    [1180.0, 1960.0],
+    [1600.0, 1650.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:sand-crab",
+      "density": 6.0,
+      "levels": [4, 5],
+      "respawn": 180.0,
+      "wander": 20.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:21Z"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "em38esea",
+  "profession": "herbalism",
+  "at": [2126.6, 113.6],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:26Z"
+  }
+}

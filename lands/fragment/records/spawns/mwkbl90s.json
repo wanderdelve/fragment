@@ -1,0 +1,14 @@
+{
+  "id": "mwkbl90s",
+  "creature": "stock-creatures:black-bear",
+  "at": [-591.3, null, -2053.6],
+  "yaw": 276.0,
+  "levels": [5, 6],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "ngm7ovm3",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T16:22:22Z"
+  }
+}
