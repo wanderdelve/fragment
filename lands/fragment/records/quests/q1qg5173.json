@@ -6,10 +6,10 @@
   "giver": "zgrpfsqn",
   "requiredLevel": 2,
   "text": {
-    "offer": "I've a crew who can fell anything, and a wood I won't send them into. There's wolves right up at the edge of it, bold as you like, and wolves aren't bold. Thin them out. Eight. Then we'll talk about trees.",
-    "summary": "Kill 8 wolves in the near wood, south of town.",
+    "offer": "I've a crew who can fell anything, and a clearing I can't send them into. The Cutting, south-east, just inside the trees. We left the saws, the crane and a perfectly good kettle. There's wolves walking about in it, bold as you like, and wolves aren't bold. Thin them out. Eight. Then we'll talk about trees.",
+    "summary": "Kill 8 wolves in the near wood, around the loggers' clearing south of town.",
     "waiting": "I can still hear them from here.",
-    "done": "Quieter. Good. We'll cut the near side. Only the near side."
+    "done": "Quieter. Good. We'll go back to the Cutting. No further in than the Cutting. Was the kettle all right?"
   },
   "rewards": {
     "choice": [
@@ -51,6 +51,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:27Z"
+    "at": "2026-12-20T19:35:05Z"
   }
 }

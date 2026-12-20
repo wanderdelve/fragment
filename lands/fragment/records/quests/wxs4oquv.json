@@ -6,8 +6,8 @@
   "giver": "sybsw2p3",
   "requiredLevel": 3,
   "text": {
-    "offer": "I've run out of sails. There are spiders in the west wood, and it's lovely strong thread, if you don't think about it. Could you bring me eight bundles? I'll wash them. I'll wash them twice.",
-    "summary": "Bring 8 bundles of wood spider silk to Linnet Shaw.",
+    "offer": "I've run out of sails. There are spiders in the west wood, and it's lovely strong thread, if you don't think about it. There's a hollow there where they hang it between the dead trees, all ready. Could you bring me eight bundles? I'll wash them. I'll wash them twice.",
+    "summary": "Bring 8 bundles of wood spider silk from Silk Hollow, or the west wood round it, to Linnet Shaw.",
     "waiting": "I'm down to one sail, and it's a small one.",
     "done": "Oh, that's finer than the sails! Don't tell Florian what it is. He's already measured somebody for it."
   },
@@ -48,6 +48,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:33Z"
+    "at": "2026-12-20T19:35:06Z"
   }
 }

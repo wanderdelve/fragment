@@ -6,7 +6,7 @@
   "giver": "60obq48g",
   "requiredLevel": 3,
   "text": {
-    "offer": "There's a hum beneath this island. I've put three rods in the ground, to the north-east, to the west by the spring, and to the south in the wood. Strike each one, and listen. I'd go myself, but I'd only hear what I wanted to.",
+    "offer": "There's a hum beneath this island. I've put three rods in the ground: one west by the spring, one south in the wood, and one north-east, in the middle of the Listening Stones. Nobody remembers those stones being there before. Strike each one, and listen. I'd go myself, but I'd only hear what I wanted to.",
     "summary": "Strike Ambrose's three tuning rods, and listen.",
     "waiting": "All three, please. One note isn't a chord.",
     "done": "Lower each time you came nearer the town? Yes. Yes! Then it isn't my ears. It's underneath us."
@@ -46,20 +46,20 @@
       "id": "c",
       "use": "obj5bof4",
       "time": 3,
-      "text": "The north-eastern rod",
-      "doneText": "A clear, thin note, and under it, only just there, another.",
+      "text": "The north-eastern rod, in the Listening Stones",
+      "doneText": "A clear, thin note. Every stone in the ring gives it back a little lower than the last.",
       "mapAreas": [
         [
-          [1377.25, -1049.5],
-          [1517.25, -1049.5],
-          [1517.25, -909.5],
-          [1377.25, -909.5]
+          [1420, -1140],
+          [1540, -1140],
+          [1540, -1020],
+          [1420, -1020]
         ]
       ]
     }
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:34Z"
+    "at": "2026-12-20T19:35:06Z"
   }
 }

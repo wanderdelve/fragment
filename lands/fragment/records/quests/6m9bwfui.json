@@ -6,10 +6,10 @@
   "giver": "ii5yg77v",
   "requiredLevel": 3,
   "text": {
-    "offer": "I went and looked. South, past the wolves, where the trees get big. They stand on two legs. They've got teeth like a saw and they hunt together. I haven't got a word for them. Nobody here has. Six. Be careful.",
-    "summary": "Kill 6 red raptors in the far wood.",
+    "offer": "I went and looked. South, past the wolves, where the trees get big. They stand on two legs. They've got teeth like a saw and they hunt together. I haven't got a word for them. Nobody here has. Six. And they've made nests. Go close enough to see if there's eggs. Be careful.",
+    "summary": "Kill 6 red raptors in the far wood, and look at their three nests.",
     "waiting": "Go in quiet. They hear well.",
-    "done": "Then they can be killed. I wasn't sure. There's a bigger one, though. There's always a bigger one."
+    "done": "Eggs. Then they aren't passing through. They can be killed, though. I wasn't sure. There's a bigger one. There's always a bigger one."
   },
   "after": ["4iw07ezt"],
   "rewards": {
@@ -39,10 +39,28 @@
           [150.0, 2100.0]
         ]
       ]
+    },
+    {
+      "reach": "rwz3026a",
+      "text": "The western nest",
+      "mapAreas": ["rwz3026a"],
+      "id": "b"
+    },
+    {
+      "reach": "tfh7itbx",
+      "text": "The middle nest",
+      "mapAreas": ["tfh7itbx"],
+      "id": "c"
+    },
+    {
+      "reach": "0b9e2hte",
+      "text": "The eastern nest",
+      "mapAreas": ["0b9e2hte"],
+      "id": "d"
     }
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:31Z"
+    "at": "2026-12-20T19:35:08Z"
   }
 }
