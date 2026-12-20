@@ -1,0 +1,14 @@
+{
+  "id": "5gcmzthm",
+  "creature": "stock-creatures:stag",
+  "at": [1505.1, null, -1255.8],
+  "yaw": 163.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "86cz4zez",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

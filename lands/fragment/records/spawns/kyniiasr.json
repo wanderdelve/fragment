@@ -1,0 +1,14 @@
+{
+  "id": "kyniiasr",
+  "creature": "stock-creatures:cave-spider",
+  "at": [-1285.7, null, 1264.3],
+  "yaw": 356.0,
+  "levels": [4, 4],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "sdpkwymi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

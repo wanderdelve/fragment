@@ -1,0 +1,23 @@
+{
+  "id": "ey11dw4z",
+  "name": "Hornets by the hives",
+  "points": [
+    [-150.0, 560.0],
+    [220.0, 560.0],
+    [215.0, 860.0],
+    [-150.0, 860.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:hornet",
+      "density": 28.0,
+      "levels": [2, 2],
+      "respawn": 180.0,
+      "wander": 20.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

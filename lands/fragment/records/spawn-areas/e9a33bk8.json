@@ -1,0 +1,23 @@
+{
+  "id": "e9a33bk8",
+  "name": "Far wood raptors",
+  "points": [
+    [100.0, 1550.0],
+    [1000.0, 1550.0],
+    [950.0, 2050.0],
+    [150.0, 2100.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:red-raptor",
+      "density": 10.0,
+      "levels": [4, 4],
+      "respawn": 180.0,
+      "wander": 25.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

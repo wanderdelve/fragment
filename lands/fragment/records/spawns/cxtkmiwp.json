@@ -1,0 +1,14 @@
+{
+  "id": "cxtkmiwp",
+  "creature": "stock-creatures:boar",
+  "at": [2012.7, null, -631.2],
+  "yaw": 38.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 25.0,
+  "spawnArea": "86cz4zez",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

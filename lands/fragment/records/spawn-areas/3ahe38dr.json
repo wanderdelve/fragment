@@ -1,0 +1,30 @@
+{
+  "id": "3ahe38dr",
+  "name": "North plain, west",
+  "points": [
+    [-50.0, -1500.0],
+    [600.0, -1700.0],
+    [600.0, -800.0],
+    [100.0, -700.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:stag",
+      "density": 3.0,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 30.0
+    },
+    {
+      "creature": "stock-creatures:boar",
+      "density": 4.0,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 25.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

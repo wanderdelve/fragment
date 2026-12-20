@@ -1,0 +1,14 @@
+{
+  "id": "kmitcs04",
+  "creature": "stock-creatures:stag",
+  "at": [1295.2, null, 1425.8],
+  "yaw": 291.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "ekthzvnd",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

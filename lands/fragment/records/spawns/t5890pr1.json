@@ -1,0 +1,14 @@
+{
+  "id": "t5890pr1",
+  "creature": "stock-creatures:boar",
+  "at": [22.9, null, 246.1],
+  "yaw": 128.0,
+  "levels": [1, 1],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "6o7yv8ob",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

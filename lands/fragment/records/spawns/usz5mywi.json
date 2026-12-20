@@ -1,0 +1,14 @@
+{
+  "id": "usz5mywi",
+  "creature": "stock-creatures:hornet",
+  "at": [100.9, null, 613.2],
+  "yaw": 9.0,
+  "levels": [2, 2],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "ey11dw4z",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

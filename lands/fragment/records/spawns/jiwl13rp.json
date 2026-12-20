@@ -1,0 +1,14 @@
+{
+  "id": "jiwl13rp",
+  "creature": "stock-creatures:cave-spider",
+  "at": [-331.4, null, 2168.0],
+  "yaw": 328.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "xegpnnaj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:16Z"
+  }
+}

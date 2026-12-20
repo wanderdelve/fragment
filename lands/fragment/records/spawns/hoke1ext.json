@@ -1,0 +1,14 @@
+{
+  "id": "hoke1ext",
+  "creature": "stock-creatures:boar",
+  "at": [69.2, null, -1444.5],
+  "yaw": 188.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 25.0,
+  "spawnArea": "3ahe38dr",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

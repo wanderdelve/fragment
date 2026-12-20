@@ -1,0 +1,14 @@
+{
+  "id": "xm7uyeqm",
+  "creature": "stock-creatures:stag",
+  "at": [239.6, null, -1308.2],
+  "yaw": 19.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "3ahe38dr",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

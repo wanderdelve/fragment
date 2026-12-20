@@ -1,0 +1,30 @@
+{
+  "id": "ekthzvnd",
+  "name": "Southeast wood",
+  "points": [
+    [1200.0, 1000.0],
+    [1950.0, 950.0],
+    [1700.0, 1550.0],
+    [1200.0, 1800.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:wolf",
+      "density": 5.0,
+      "levels": [4, 5],
+      "respawn": 180.0,
+      "wander": 30.0
+    },
+    {
+      "creature": "stock-creatures:stag",
+      "density": 2.0,
+      "levels": [3, 4],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

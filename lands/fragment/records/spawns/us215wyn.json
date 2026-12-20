@@ -1,0 +1,12 @@
+{
+  "id": "us215wyn",
+  "creature": "old-two-toes",
+  "at": [-606.0, null, 1326.0],
+  "yaw": 90.0,
+  "levels": 6,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:16Z"
+  }
+}

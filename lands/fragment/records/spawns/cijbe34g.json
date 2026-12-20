@@ -1,0 +1,14 @@
+{
+  "id": "cijbe34g",
+  "creature": "stock-creatures:wolf",
+  "at": [806.6, null, 1177.7],
+  "yaw": 239.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 25.0,
+  "spawnArea": "i5vby4fg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

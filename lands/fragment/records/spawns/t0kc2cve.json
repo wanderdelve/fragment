@@ -1,0 +1,14 @@
+{
+  "id": "t0kc2cve",
+  "creature": "stock-creatures:wolf",
+  "at": [1485.5, null, 1311.6],
+  "yaw": 117.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "ekthzvnd",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

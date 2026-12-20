@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "raptor",
+    "coloration": "red",
+    "scale": 1.45
+  },
+  "reaction": "hostile",
+  "name": "Old Two-Toes",
+  "id": "old-two-toes",
+  "family": "raptors",
+  "skinnable": true,
+  "variants": 1,
+  "levels": [6, 6],
+  "attack": {
+    "speed": 1.8
+  },
+  "abilities": ["stock-creatures:beast/bite", "stock-creatures:beast/rend"],
+  "tags": ["melee"],
+  "health": 1.9,
+  "damage": 1.2,
+  "armor": 1,
+  "notes": "Lives in: her nest above the forest cliff. The end of Wrong tracks.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "l269emja",
+  "creature": "stock-creatures:cave-spider",
+  "at": [-465.5, null, 2268.6],
+  "yaw": 67.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "xegpnnaj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:16Z"
+  }
+}

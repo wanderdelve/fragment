@@ -1,0 +1,14 @@
+{
+  "id": "fspx1jfk",
+  "creature": "stock-creatures:coral-snake",
+  "at": [2571.6, null, -406.1],
+  "yaw": 29.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "bi89bhl6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

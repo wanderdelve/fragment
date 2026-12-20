@@ -1,0 +1,24 @@
+{
+  "id": "casdg9nb",
+  "name": "South beach crabs",
+  "points": [
+    [2540.0, 230.0],
+    [2780.0, 320.0],
+    [2830.0, 450.0],
+    [2690.0, 650.0],
+    [2540.0, 600.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:sand-crab",
+      "density": 34.0,
+      "levels": [2, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

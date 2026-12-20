@@ -1,0 +1,14 @@
+{
+  "id": "t82piv6z",
+  "creature": "stock-creatures:coral-snake",
+  "at": [2652.4, null, -325.2],
+  "yaw": 283.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "bi89bhl6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

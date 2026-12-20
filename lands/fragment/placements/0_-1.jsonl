@@ -34,6 +34,7 @@
 {"kind":"stock-objects:b0r4dioe","at":[513.5,-1156.25],"turn":315.0,"scale":0.81}
 {"kind":"stock-objects:b0owgp4m","at":[2249.5,-1118.5],"turn":281.25,"scale":1.17}
 {"kind":"stock-objects:b1jj4gs3","at":[2126.75,-1067.5],"turn":213.75,"scale":1.08}
+{"kind":"frtunrod","at":[1447.25,-979.5],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1n4zasq","at":[565.0,-945.75],"turn":73.125,"scale":0.82}
 {"kind":"stock-objects:b0r4dioe","at":[1163.0,-902.5],"turn":90.0,"scale":0.98}
 {"kind":"stock-trees:b09s8r1m","at":[297.75,-898.5],"turn":39.375,"scale":1.12}
@@ -71,6 +72,7 @@
 {"kind":"stock-objects:b1j94v34","at":[686.0,-236.5],"turn":16.875,"scale":0.95}
 {"kind":"stock-objects:b1neywhp","at":[2348.5,-231.25],"turn":354.375,"scale":0.93}
 {"kind":"stock-trees:b0u4l1qn","at":[1582.0,-214.0],"turn":73.125,"scale":0.61,"byHand":true}
+{"kind":"stock-objects:b1n481un","at":[662.0,-212.0],"turn":202.5,"scale":1.0,"byHand":true}
 {"kind":"stock-trees:b0u4l1qn","at":[1894.0,-189.0],"turn":202.5,"scale":0.74,"byHand":true}
 {"kind":"stock-objects:b0mt8cr7","at":[212.75,-162.5],"turn":253.125,"scale":1.03}
 {"kind":"stock-objects:b0rocq2c","at":[498.25,-161.0],"turn":298.125,"scale":1.17}

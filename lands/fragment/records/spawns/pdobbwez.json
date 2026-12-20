@@ -1,0 +1,14 @@
+{
+  "id": "pdobbwez",
+  "creature": "stock-creatures:red-raptor",
+  "at": [-816.3, null, 1458.2],
+  "yaw": 58.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "00aw650f",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

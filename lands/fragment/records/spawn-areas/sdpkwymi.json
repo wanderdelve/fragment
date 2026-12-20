@@ -1,0 +1,23 @@
+{
+  "id": "sdpkwymi",
+  "name": "West wood spiders",
+  "points": [
+    [-1700.0, 850.0],
+    [-900.0, 850.0],
+    [-900.0, 1300.0],
+    [-1650.0, 1350.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:cave-spider",
+      "density": 10.0,
+      "levels": [4, 4],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

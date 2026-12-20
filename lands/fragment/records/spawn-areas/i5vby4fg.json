@@ -1,0 +1,37 @@
+{
+  "id": "i5vby4fg",
+  "name": "Near wood wolves",
+  "points": [
+    [-50.0, 950.0],
+    [1000.0, 950.0],
+    [1000.0, 1380.0],
+    [-50.0, 1380.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:wolf",
+      "density": 8.0,
+      "levels": [3, 3],
+      "respawn": 180.0,
+      "wander": 25.0
+    },
+    {
+      "creature": "stock-creatures:wolf-pup",
+      "density": 3.0,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 20.0
+    },
+    {
+      "creature": "stock-creatures:stag",
+      "density": 3.0,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 25.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

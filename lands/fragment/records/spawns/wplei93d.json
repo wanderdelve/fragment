@@ -1,0 +1,14 @@
+{
+  "id": "wplei93d",
+  "creature": "stock-creatures:stag",
+  "at": [1751.9, null, 1197.4],
+  "yaw": 153.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 30.0,
+  "spawnArea": "ekthzvnd",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:15Z"
+  }
+}

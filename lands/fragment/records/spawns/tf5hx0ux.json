@@ -1,0 +1,14 @@
+{
+  "id": "tf5hx0ux",
+  "creature": "stock-creatures:cave-spider",
+  "at": [-297.8, null, 2000.3],
+  "yaw": 129.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "xegpnnaj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:16Z"
+  }
+}

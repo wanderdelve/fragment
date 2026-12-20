@@ -1,0 +1,14 @@
+{
+  "id": "44md2jiq",
+  "creature": "stock-creatures:red-raptor",
+  "at": [-644.8, null, 1531.7],
+  "yaw": 330.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "00aw650f",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:14Z"
+  }
+}

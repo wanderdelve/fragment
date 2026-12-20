@@ -1,0 +1,14 @@
+{
+  "id": "o4hbfs6i",
+  "creature": "stock-creatures:boar",
+  "at": [225.8, null, 412.2],
+  "yaw": 216.0,
+  "levels": [1, 1],
+  "respawn": 180.0,
+  "wander": 20.0,
+  "spawnArea": "6o7yv8ob",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}

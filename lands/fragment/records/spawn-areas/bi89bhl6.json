@@ -1,0 +1,24 @@
+{
+  "id": "bi89bhl6",
+  "name": "North beach snakes",
+  "points": [
+    [2560.0, -250.0],
+    [2790.0, -290.0],
+    [2700.0, -560.0],
+    [2580.0, -780.0],
+    [2420.0, -740.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-creatures:coral-snake",
+      "density": 30.0,
+      "levels": [3, 3],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T01:58:13Z"
+  }
+}
