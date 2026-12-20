@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "format": 1,
   "dependencies": [
     {
@@ -33,10 +33,6 @@
       "version": "0.2.1"
     },
     {
-      "slug": "stock-objects",
-      "version": "0.3.1"
-    },
-    {
       "slug": "stock-sounds",
       "version": "0.1.1"
     },
@@ -47,6 +43,10 @@
     {
       "slug": "stock-trees",
       "version": "0.2.1"
+    },
+    {
+      "slug": "stock-objects",
+      "version": "0.3.1"
     }
   ]
 }
