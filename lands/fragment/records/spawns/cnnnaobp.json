@@ -1,0 +1,9 @@
+{
+  "id": "cnnnaobp",
+  "creature": "stock-creatures:skeleton-warrior",
+  "at": [182, -119.9, 122],
+  "yaw": 89,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

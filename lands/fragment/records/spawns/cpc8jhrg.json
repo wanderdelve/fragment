@@ -1,0 +1,9 @@
+{
+  "id": "cpc8jhrg",
+  "creature": "stock-creatures:amber-ooze",
+  "at": [-430, 40.1, -1242],
+  "yaw": 112,
+  "levels": [5, 5],
+  "respawn": 180,
+  "wander": 12
+}

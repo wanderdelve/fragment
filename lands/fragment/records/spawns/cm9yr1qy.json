@@ -1,0 +1,9 @@
+{
+  "id": "cm9yr1qy",
+  "creature": "stock-creatures:kobold-spearman",
+  "at": [-694, 96.1, -1398],
+  "yaw": 75,
+  "levels": [4, 4],
+  "respawn": 180,
+  "wander": 12
+}

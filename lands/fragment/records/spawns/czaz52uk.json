@@ -1,0 +1,9 @@
+{
+  "id": "czaz52uk",
+  "creature": "stock-creatures:kobold-geomancer",
+  "at": [-502, 48.1, -1398],
+  "yaw": 331,
+  "levels": [5, 5],
+  "respawn": 180,
+  "wander": 12
+}

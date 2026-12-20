@@ -1,0 +1,9 @@
+{
+  "id": "c4jyzgfl",
+  "creature": "stock-creatures:goblin",
+  "at": [-1158, 132.1, -1066],
+  "yaw": 283,
+  "levels": [7, 8],
+  "respawn": 180,
+  "wander": 12
+}

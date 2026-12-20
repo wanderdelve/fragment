@@ -1,0 +1,42 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold",
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.3
+  },
+  "reaction": "hostile",
+  "name": "Foreman Skitch",
+  "id": "kobold-foreman",
+  "family": "kobolds",
+  "variants": 1,
+  "levels": [6, 6],
+  "attack": {
+    "speed": 2.6
+  },
+  "abilities": ["stock-creatures:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.9,
+  "damage": 1.1,
+  "armor": 1.2,
+  "notes": "Lives in: the balcony hall of the old mine. The end of The pumps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:01Z"
+  }
+}

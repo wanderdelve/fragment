@@ -1,0 +1,9 @@
+{
+  "id": "cilbt8wo",
+  "creature": "stock-creatures:trog-rockthrower",
+  "at": [-634, -47.9, -398],
+  "yaw": 134,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

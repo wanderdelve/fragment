@@ -1,0 +1,9 @@
+{
+  "id": "cpgbpsyn",
+  "creature": "stock-creatures:giant-rat",
+  "at": [206, -44.7, 126],
+  "yaw": 246,
+  "levels": [7, 7],
+  "respawn": 180,
+  "wander": 12
+}

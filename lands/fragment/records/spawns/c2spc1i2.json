@@ -1,0 +1,9 @@
+{
+  "id": "c2spc1i2",
+  "creature": "stock-creatures:kobold-slinger",
+  "at": [-746, 40.1, -1030],
+  "yaw": 275,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 12
+}

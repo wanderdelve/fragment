@@ -1,0 +1,9 @@
+{
+  "id": "cku31goq",
+  "creature": "stock-creatures:kobold-runt",
+  "at": [-618, 44.1, -1338],
+  "yaw": 179,
+  "levels": [4, 4],
+  "respawn": 180,
+  "wander": 12
+}

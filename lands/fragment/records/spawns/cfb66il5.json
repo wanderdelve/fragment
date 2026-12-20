@@ -1,0 +1,9 @@
+{
+  "id": "cfb66il5",
+  "creature": "stock-creatures:kobold-skulker",
+  "at": [-594, 48.1, -1390],
+  "yaw": 3,
+  "levels": [5, 6],
+  "respawn": 180,
+  "wander": 12
+}

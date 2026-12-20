@@ -1,0 +1,9 @@
+{
+  "id": "czd5rvz8",
+  "creature": "stock-creatures:trog-basher",
+  "at": [338, -59.9, 258],
+  "yaw": 330,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

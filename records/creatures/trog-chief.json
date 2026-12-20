@@ -1,0 +1,42 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "trog",
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.2
+  },
+  "reaction": "hostile",
+  "name": "The Knocker",
+  "id": "trog-chief",
+  "family": "trogs",
+  "variants": 1,
+  "levels": [9, 9],
+  "attack": {
+    "speed": 2.8
+  },
+  "abilities": ["stock-creatures:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 2.0,
+  "damage": 1.15,
+  "armor": 1.1,
+  "notes": "Lives in: the smugglers' tunnel, under the mayor's cellar door.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:02Z"
+  }
+}

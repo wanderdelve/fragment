@@ -1,0 +1,9 @@
+{
+  "id": "cujsu19s",
+  "creature": "stock-creatures:cave-bat",
+  "at": [-1174, 29.3, -1294],
+  "yaw": 153,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 25
+}

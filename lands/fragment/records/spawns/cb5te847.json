@@ -1,0 +1,9 @@
+{
+  "id": "cb5te847",
+  "creature": "stock-creatures:cave-bat",
+  "at": [-1402, 180.1, -1298],
+  "yaw": 51,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 25
+}

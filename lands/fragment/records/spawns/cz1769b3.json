@@ -1,0 +1,9 @@
+{
+  "id": "cz1769b3",
+  "creature": "blackdamp",
+  "at": [-602, -47.9, -702],
+  "yaw": 300,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 0
+}

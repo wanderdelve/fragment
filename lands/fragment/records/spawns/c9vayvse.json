@@ -1,0 +1,9 @@
+{
+  "id": "c9vayvse",
+  "creature": "stock-creatures:skeleton-warrior",
+  "at": [174, -206.7, 330],
+  "yaw": 55,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

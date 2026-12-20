@@ -1,0 +1,9 @@
+{
+  "id": "cswz016f",
+  "creature": "stock-creatures:kobold-geomancer",
+  "at": [-594, 48.1, -1446],
+  "yaw": 7,
+  "levels": [5, 5],
+  "respawn": 180,
+  "wander": 12
+}

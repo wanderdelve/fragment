@@ -1,0 +1,9 @@
+{
+  "id": "cw3lne5p",
+  "creature": "stock-creatures:cave-spider",
+  "at": [-590, -63.9, 866],
+  "yaw": 267,
+  "levels": [6, 8],
+  "respawn": 180,
+  "wander": 12
+}

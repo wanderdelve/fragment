@@ -1,0 +1,48 @@
+{
+  "creatureType": "undead",
+  "look": {
+    "body": "skeleton",
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.1
+  },
+  "reaction": "hostile",
+  "name": "Corin Ashdown",
+  "id": "last-adventurer",
+  "family": "skeletons",
+  "variants": 1,
+  "levels": [9, 9],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-creatures:undead/touch"],
+  "tags": ["melee"],
+  "health": 2.0,
+  "damage": 1.15,
+  "armor": 1.3,
+  "notes": "Lives in: the deeps, among the coffins. The last of the adventurers before you.",
+  "resists": {
+    "shadow": 25,
+    "holy": -25
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:02Z"
+  }
+}

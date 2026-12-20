@@ -1,0 +1,9 @@
+{
+  "id": "csjxywc0",
+  "creature": "stock-creatures:trog-rockthrower",
+  "at": [-554, -47.9, -438],
+  "yaw": 56,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

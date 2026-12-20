@@ -1,0 +1,13 @@
+{
+  "id": "coleaoiz",
+  "creature": "kobold-foreman",
+  "at": [-586.0, 48.1, -1478.0],
+  "yaw": 30.0,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:02Z"
+  }
+}

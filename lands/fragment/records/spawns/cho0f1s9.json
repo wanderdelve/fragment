@@ -1,0 +1,9 @@
+{
+  "id": "cho0f1s9",
+  "creature": "goblin-chief",
+  "at": [-1342, 112.1, -1098],
+  "yaw": 0,
+  "levels": [8, 8],
+  "respawn": 300,
+  "wander": 0
+}

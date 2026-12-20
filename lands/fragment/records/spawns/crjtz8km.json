@@ -1,0 +1,9 @@
+{
+  "id": "crjtz8km",
+  "creature": "stock-creatures:skeleton-archer",
+  "at": [266, -203.9, -94],
+  "yaw": 137,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

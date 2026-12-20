@@ -1,0 +1,27 @@
+{
+  "creatureType": "aberration",
+  "look": {
+    "body": "slime",
+    "coloration": "tar",
+    "scale": 1.7
+  },
+  "reaction": "hostile",
+  "name": "The Blackdamp",
+  "id": "blackdamp",
+  "family": "slimes",
+  "variants": 1,
+  "levels": [9, 9],
+  "attack": {
+    "speed": 2.0
+  },
+  "abilities": ["stock-creatures:aberration/lash"],
+  "tags": ["melee"],
+  "health": 2.1,
+  "damage": 1.15,
+  "armor": 0.8,
+  "notes": "Lives in: the first hall past the broken seal. It puts out lamps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:02Z"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "cipss58a",
+  "creature": "stock-creatures:skeleton-warrior",
+  "at": [-306, -43.9, -146],
+  "yaw": 218,
+  "levels": [9, 9],
+  "respawn": 180,
+  "wander": 12
+}

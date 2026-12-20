@@ -1,0 +1,9 @@
+{
+  "id": "c9kag372",
+  "creature": "trog-chief",
+  "at": [170, -39.9, 130],
+  "yaw": 90,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 0
+}

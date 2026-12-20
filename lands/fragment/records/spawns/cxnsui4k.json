@@ -1,0 +1,9 @@
+{
+  "id": "cxnsui4k",
+  "creature": "stock-creatures:amber-ooze",
+  "at": [46, -39.9, -206],
+  "yaw": 291,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

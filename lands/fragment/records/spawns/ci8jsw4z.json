@@ -1,0 +1,9 @@
+{
+  "id": "ci8jsw4z",
+  "creature": "stock-creatures:giant-rat",
+  "at": [-906, -7.9, -1058],
+  "yaw": 161,
+  "levels": [6, 6],
+  "respawn": 180,
+  "wander": 12
+}

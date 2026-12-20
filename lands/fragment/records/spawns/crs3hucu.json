@@ -1,0 +1,9 @@
+{
+  "id": "crs3hucu",
+  "creature": "stock-creatures:skeleton-warrior",
+  "at": [230, -121.1, -134],
+  "yaw": 290,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

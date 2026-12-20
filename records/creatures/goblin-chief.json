@@ -1,0 +1,44 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "goblin",
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.35
+  },
+  "reaction": "hostile",
+  "name": "Chief Gristle",
+  "id": "goblin-chief",
+  "family": "goblins",
+  "variants": 1,
+  "levels": [8, 8],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-creatures:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 2.0,
+  "damage": 1.15,
+  "armor": 1.3,
+  "notes": "Lives in: the goblins' camp, in the mountain cave.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-20T13:43:01Z"
+  }
+}

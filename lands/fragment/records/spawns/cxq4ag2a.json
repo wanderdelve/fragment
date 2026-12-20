@@ -1,0 +1,9 @@
+{
+  "id": "cxq4ag2a",
+  "creature": "stock-creatures:skeleton-archer",
+  "at": [126, -112.7, -150],
+  "yaw": 19,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}

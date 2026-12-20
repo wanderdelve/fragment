@@ -1,0 +1,9 @@
+{
+  "id": "crid4nu8",
+  "creature": "last-adventurer",
+  "at": [350, -207.9, 186],
+  "yaw": 0,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 0
+}

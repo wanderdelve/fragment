@@ -1,0 +1,9 @@
+{
+  "id": "cb4ro81y",
+  "creature": "stock-creatures:goblin-firecaller",
+  "at": [-1254, 128.1, -1146],
+  "yaw": 336,
+  "levels": [8, 8],
+  "respawn": 180,
+  "wander": 12
+}

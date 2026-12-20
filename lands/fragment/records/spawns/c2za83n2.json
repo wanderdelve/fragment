@@ -1,0 +1,9 @@
+{
+  "id": "c2za83n2",
+  "creature": "stock-creatures:skeleton-mage",
+  "at": [154, -119.9, -210],
+  "yaw": 161,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 12
+}
