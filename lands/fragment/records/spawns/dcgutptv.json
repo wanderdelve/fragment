@@ -1,6 +1,6 @@
 {
   "id": "dcgutptv",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [115.1, null, 301.5],
   "yaw": 345.0,
   "levels": [1, 1],

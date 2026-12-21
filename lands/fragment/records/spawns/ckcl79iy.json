@@ -1,6 +1,6 @@
 {
   "id": "ckcl79iy",
-  "creature": "stock-creatures:trog-basher",
+  "creature": "stock-gameplay:trog-basher",
   "at": [-678, -195.9, -334],
   "yaw": 299,
   "levels": [8, 9],

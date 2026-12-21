@@ -1,6 +1,6 @@
 {
   "id": "cxtkmiwp",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [2012.7, null, -631.2],
   "yaw": 38.0,
   "levels": [3, 4],

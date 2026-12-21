@@ -14,29 +14,29 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:ash-staff"
+        "item": "stock-gameplay:ash-staff"
       },
       {
-        "item": "stock-items:birch-wand"
+        "item": "stock-gameplay:birch-wand"
       },
       {
-        "item": "stock-items:iron-dagger"
+        "item": "stock-gameplay:iron-dagger"
       },
       {
-        "item": "stock-items:iron-shortsword"
+        "item": "stock-gameplay:iron-shortsword"
       },
       {
-        "item": "stock-items:iron-greatsword"
+        "item": "stock-gameplay:iron-greatsword"
       },
       {
-        "item": "stock-items:iron-mace"
+        "item": "stock-gameplay:iron-mace"
       }
     ]
   },
   "objectives": [
     {
       "id": "a",
-      "kill": "stock-creatures:wolf",
+      "kill": "stock-gameplay:wolf",
       "count": 8,
       "text": "Wolves killed",
       "mapAreas": [

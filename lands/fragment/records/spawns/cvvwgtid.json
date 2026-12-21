@@ -1,6 +1,6 @@
 {
   "id": "cvvwgtid",
-  "creature": "stock-creatures:cave-bat",
+  "creature": "stock-gameplay:cave-bat",
   "at": [-1290, -35.9, -1142],
   "yaw": 249,
   "levels": [6, 7],

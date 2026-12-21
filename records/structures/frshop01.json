@@ -457,7 +457,7 @@
   "name": "Jettied shop",
   "id": "frshop01",
   "tags": ["shop", "town", "two-story"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:04Z"

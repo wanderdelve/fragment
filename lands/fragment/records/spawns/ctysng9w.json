@@ -1,6 +1,6 @@
 {
   "id": "ctysng9w",
-  "creature": "stock-creatures:skeleton-warrior",
+  "creature": "stock-gameplay:skeleton-warrior",
   "at": [2, -199.9, 278],
   "yaw": 82,
   "levels": [8, 9],

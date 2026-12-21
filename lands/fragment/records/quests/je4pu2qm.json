@@ -38,13 +38,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-hood"
+        "item": "stock-gameplay:linen-hood"
       },
       {
-        "item": "stock-items:hide-cap"
+        "item": "stock-gameplay:hide-cap"
       },
       {
-        "item": "stock-items:ringmail-coif"
+        "item": "stock-gameplay:ringmail-coif"
       }
     ]
   },

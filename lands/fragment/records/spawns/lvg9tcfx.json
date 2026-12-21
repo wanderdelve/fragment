@@ -1,6 +1,6 @@
 {
   "id": "lvg9tcfx",
-  "creature": "stock-creatures:red-raptor",
+  "creature": "stock-gameplay:red-raptor",
   "at": [545.2, null, 1779.3],
   "yaw": 161.0,
   "levels": [4, 4],

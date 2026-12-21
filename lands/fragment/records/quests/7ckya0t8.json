@@ -14,7 +14,7 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:cloth-pouch",
+        "item": "stock-gameplay:cloth-pouch",
         "count": 1
       }
     ]

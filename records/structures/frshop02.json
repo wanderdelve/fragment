@@ -199,7 +199,7 @@
     {
       "id": "upper",
       "name": "home",
-      "theme": "stock-structures:timber",
+      "theme": "stock-objects:timber",
       "y": 15,
       "thickness": 1,
       "height": 13,
@@ -448,7 +448,7 @@
   "name": "Broad shop",
   "id": "frshop02",
   "tags": ["shop", "town", "two-story"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:04Z"

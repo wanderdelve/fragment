@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:salt", "stock-items:coarse-thread", "stock-items:fine-thread", "stock-items:silken-thread", "stock-items:heavy-silken-thread", "stock-items:golden-thread"]
+    "sells": ["stock-gameplay:salt", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:golden-thread"]
   },
   "$written": {
     "build": "unknown",

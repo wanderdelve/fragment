@@ -1,6 +1,6 @@
 {
   "id": "ttoivsbb",
-  "creature": "stock-creatures:coral-snake",
+  "creature": "stock-gameplay:coral-snake",
   "at": [2692.9, null, -426.3],
   "yaw": 152.0,
   "levels": [3, 3],

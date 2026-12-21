@@ -10,7 +10,7 @@
   "dialogue": "frbess00",
   "title": "Innkeeper",
   "vendor": {
-    "sells": ["stock-items:oat-cake", "stock-items:smoked-sausage", "stock-items:roast-fowl", "stock-items:spiced-venison", "stock-items:cured-ham", "stock-items:pepper-steak", "stock-items:hearty-meat-pie", "stock-items:well-water", "stock-items:mint-tea", "stock-items:honeyed-milk", "stock-items:mountain-cider", "stock-items:berry-cordial", "stock-items:pear-nectar", "stock-items:glacier-water"]
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:cured-ham", "stock-gameplay:pepper-steak", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar", "stock-gameplay:glacier-water"]
   },
   "innkeeper": true,
   "rest": [

@@ -1,6 +1,6 @@
 {
   "id": "cfx2rvjb",
-  "creature": "stock-creatures:kobold-spearman",
+  "creature": "stock-gameplay:kobold-spearman",
   "at": [-710, -19.9, -1114],
   "yaw": 249,
   "levels": [6, 7],

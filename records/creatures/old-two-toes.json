@@ -15,7 +15,7 @@
   "attack": {
     "speed": 1.8
   },
-  "abilities": ["stock-creatures:beast/bite", "stock-creatures:beast/rend"],
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
   "tags": ["melee"],
   "health": 1.9,
   "damage": 1.2,

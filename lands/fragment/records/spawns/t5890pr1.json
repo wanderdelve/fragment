@@ -1,6 +1,6 @@
 {
   "id": "t5890pr1",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [22.9, null, 246.1],
   "yaw": 128.0,
   "levels": [1, 1],

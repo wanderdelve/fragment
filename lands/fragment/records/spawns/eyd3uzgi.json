@@ -1,6 +1,6 @@
 {
   "id": "eyd3uzgi",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [1585.9, null, 438.4],
   "yaw": 260.0,
   "levels": [2, 2],

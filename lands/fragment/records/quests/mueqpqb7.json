@@ -15,25 +15,25 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:round-shield"
+        "item": "stock-gameplay:round-shield"
       },
       {
-        "item": "stock-items:steel-dagger"
+        "item": "stock-gameplay:steel-dagger"
       },
       {
-        "item": "stock-items:sabre"
+        "item": "stock-gameplay:sabre"
       },
       {
-        "item": "stock-items:hunting-bow"
+        "item": "stock-gameplay:hunting-bow"
       },
       {
-        "item": "stock-items:woodsmans-axe"
+        "item": "stock-gameplay:woodsmans-axe"
       }
     ]
   },
   "objectives": [
     {
-      "kill": "stock-creatures:wolf",
+      "kill": "stock-gameplay:wolf",
       "count": 6,
       "text": "Wolves killed on the west slopes",
       "mapAreas": [

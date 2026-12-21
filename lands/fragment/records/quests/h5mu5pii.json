@@ -88,16 +88,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-sash"
+        "item": "stock-gameplay:homespun-sash"
       },
       {
-        "item": "stock-items:tanned-belt"
+        "item": "stock-gameplay:tanned-belt"
       },
       {
-        "item": "stock-items:chainmail-belt"
+        "item": "stock-gameplay:chainmail-belt"
       },
       {
-        "item": "stock-items:militia-girdle"
+        "item": "stock-gameplay:militia-girdle"
       }
     ]
   },

@@ -2,40 +2,40 @@
   "name": "Fragment",
   "id": "settings",
   "professions": {
-    "alchemy": "stock-system:alchemy",
-    "blacksmithing": "stock-system:blacksmithing",
-    "cooking": "stock-system:cooking",
-    "enchanting": "stock-system:enchanting",
-    "engineering": "stock-system:engineering",
-    "first-aid": "stock-system:first-aid",
-    "fishing": "stock-system:fishing",
-    "herbalism": "stock-system:herbalism",
-    "leatherworking": "stock-system:leatherworking",
-    "mining": "stock-system:mining",
-    "skinning": "stock-system:skinning",
-    "tailoring": "stock-system:tailoring"
+    "alchemy": "stock-gameplay:alchemy",
+    "blacksmithing": "stock-gameplay:blacksmithing",
+    "cooking": "stock-gameplay:cooking",
+    "enchanting": "stock-gameplay:enchanting",
+    "engineering": "stock-gameplay:engineering",
+    "first-aid": "stock-gameplay:first-aid",
+    "fishing": "stock-gameplay:fishing",
+    "herbalism": "stock-gameplay:herbalism",
+    "leatherworking": "stock-gameplay:leatherworking",
+    "mining": "stock-gameplay:mining",
+    "skinning": "stock-gameplay:skinning",
+    "tailoring": "stock-gameplay:tailoring"
   },
-  "classes": ["stock-system:warrior", "stock-system:paladin", "stock-system:druid", "stock-system:mage"],
+  "classes": ["stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"],
   "levelCap": 60,
   "origins": [
     {
-      "origin": "stock-system:human",
+      "origin": "stock-gameplay:human",
       "arrivals": ["xz6piwt3"]
     },
     {
-      "origin": "stock-system:dwarf",
+      "origin": "stock-gameplay:dwarf",
       "arrivals": ["xz6piwt3"]
     },
     {
-      "origin": "stock-system:elf",
+      "origin": "stock-gameplay:elf",
       "arrivals": ["xz6piwt3"]
     },
     {
-      "origin": "stock-system:halfling",
+      "origin": "stock-gameplay:halfling",
       "arrivals": ["xz6piwt3"]
     },
     {
-      "origin": "stock-system:gnome",
+      "origin": "stock-gameplay:gnome",
       "arrivals": ["xz6piwt3"]
     }
   ],

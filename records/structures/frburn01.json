@@ -320,7 +320,7 @@
   "name": "Burned house",
   "id": "frburn01",
   "tags": ["ruin", "burned", "house", "farm"],
-  "theme": "stock-structures:burned",
+  "theme": "stock-objects:burned",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:06Z"

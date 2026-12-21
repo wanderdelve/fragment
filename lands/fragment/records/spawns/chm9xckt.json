@@ -1,6 +1,6 @@
 {
   "id": "chm9xckt",
-  "creature": "stock-creatures:kobold-skulker",
+  "creature": "stock-gameplay:kobold-skulker",
   "at": [-618, 48.1, -1478],
   "yaw": 192,
   "levels": [5, 6],

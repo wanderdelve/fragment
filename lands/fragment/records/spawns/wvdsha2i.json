@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:mining-pick"]
+    "sells": ["stock-gameplay:mining-pick"]
   },
   "$written": {
     "build": "unknown",

@@ -1,6 +1,6 @@
 {
   "id": "v701k1f6",
-  "creature": "stock-creatures:wolf-pup",
+  "creature": "stock-gameplay:wolf-pup",
   "at": [871.7, null, 1047.6],
   "yaw": 335.0,
   "levels": [2, 3],

@@ -1,6 +1,6 @@
 {
   "id": "rmnbg0na",
-  "creature": "stock-creatures:goblin",
+  "creature": "stock-gameplay:goblin",
   "at": [-1594.6, null, -1556.7],
   "yaw": 91.0,
   "levels": [6, 6],

@@ -1,6 +1,6 @@
 {
   "id": "xvy154mi",
-  "creature": "stock-creatures:red-raptor",
+  "creature": "stock-gameplay:red-raptor",
   "at": [680.1, null, 1644.4],
   "yaw": 19.0,
   "levels": [4, 4],

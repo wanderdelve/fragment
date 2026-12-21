@@ -1,6 +1,6 @@
 {
   "id": "2qw41qgz",
-  "creature": "stock-creatures:sand-crab",
+  "creature": "stock-gameplay:sand-crab",
   "at": [2614.9, null, 587.7],
   "yaw": 230.0,
   "levels": [2, 2],

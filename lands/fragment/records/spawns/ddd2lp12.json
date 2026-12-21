@@ -1,6 +1,6 @@
 {
   "id": "ddd2lp12",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [2129.8, null, -1138.7],
   "yaw": 104.0,
   "levels": [3, 4],

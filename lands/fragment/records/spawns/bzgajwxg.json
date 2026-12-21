@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:glass-vial", "stock-items:leaded-vial", "stock-items:crystal-vial"]
+    "sells": ["stock-gameplay:glass-vial", "stock-gameplay:leaded-vial", "stock-gameplay:crystal-vial"]
   },
   "$written": {
     "build": "unknown",

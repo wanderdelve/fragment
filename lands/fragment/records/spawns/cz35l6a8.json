@@ -1,6 +1,6 @@
 {
   "id": "cz35l6a8",
-  "creature": "stock-creatures:kobold-runt",
+  "creature": "stock-gameplay:kobold-runt",
   "at": [-626, 104.1, -1282],
   "yaw": 118,
   "levels": [3, 3],

@@ -2,28 +2,28 @@
   "name": "Fragment",
   "biomePicks": {
     "cold": {
-      "flat": "stock-biomes:taiga",
-      "steep": "stock-biomes:rocky",
-      "high": "stock-biomes:glacier"
+      "flat": "stock-objects:taiga",
+      "steep": "stock-objects:rocky",
+      "high": "stock-objects:glacier"
     },
     "temperate": {
-      "flat": "stock-biomes:plains",
-      "steep": "stock-biomes:rocky",
-      "wet": "stock-biomes:swamp",
-      "shore": "stock-biomes:sandy-beach",
-      "high": "stock-biomes:highlands"
+      "flat": "stock-objects:plains",
+      "steep": "stock-objects:rocky",
+      "wet": "stock-objects:swamp",
+      "shore": "stock-objects:sandy-beach",
+      "high": "stock-objects:highlands"
     },
     "hot": {
-      "flat": "stock-biomes:savanna",
-      "steep": "stock-biomes:red-canyon",
-      "wet": "stock-biomes:swamp",
-      "shore": "stock-biomes:sandy-beach"
+      "flat": "stock-objects:savanna",
+      "steep": "stock-objects:red-canyon",
+      "wet": "stock-objects:swamp",
+      "shore": "stock-objects:sandy-beach"
     },
     "dry": {
-      "flat": "stock-biomes:sand-desert",
-      "steep": "stock-biomes:red-canyon",
-      "wet": "stock-biomes:salt-flats",
-      "shore": "stock-biomes:sandy-beach"
+      "flat": "stock-objects:sand-desert",
+      "steep": "stock-objects:red-canyon",
+      "wet": "stock-objects:salt-flats",
+      "shore": "stock-objects:sandy-beach"
     }
   }
 }

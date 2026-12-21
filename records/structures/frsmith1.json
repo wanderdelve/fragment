@@ -223,7 +223,7 @@
   "name": "Smithy",
   "id": "frsmith1",
   "tags": ["smithy", "trade", "large"],
-  "theme": "stock-structures:stone",
+  "theme": "stock-objects:stone",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:03Z"

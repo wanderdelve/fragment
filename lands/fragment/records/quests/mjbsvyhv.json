@@ -72,7 +72,7 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:small-health-potion",
+        "item": "stock-gameplay:small-health-potion",
         "count": 3
       }
     ]

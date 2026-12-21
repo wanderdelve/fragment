@@ -1,6 +1,6 @@
 {
   "id": "3khpaand",
-  "creature": "stock-creatures:hornet",
+  "creature": "stock-gameplay:hornet",
   "at": [176.9, null, 598.0],
   "yaw": 133.0,
   "levels": [2, 2],

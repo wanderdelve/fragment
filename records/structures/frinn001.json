@@ -1020,7 +1020,7 @@
   "name": "Inn",
   "id": "frinn001",
   "tags": ["inn", "hub", "large"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:03Z"

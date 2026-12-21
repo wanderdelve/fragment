@@ -29,16 +29,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-gloves"
+        "item": "stock-gameplay:homespun-gloves"
       },
       {
-        "item": "stock-items:tanned-gloves"
+        "item": "stock-gameplay:tanned-gloves"
       },
       {
-        "item": "stock-items:chainmail-gloves"
+        "item": "stock-gameplay:chainmail-gloves"
       },
       {
-        "item": "stock-items:militia-gauntlets"
+        "item": "stock-gameplay:militia-gauntlets"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "id": "poboptnx",
-  "creature": "stock-creatures:red-raptor",
+  "creature": "stock-gameplay:red-raptor",
   "at": [302.4, null, 2049.1],
   "yaw": 301.0,
   "levels": [4, 4],

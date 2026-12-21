@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:skinning-knife"]
+    "sells": ["stock-gameplay:skinning-knife"]
   },
   "$written": {
     "build": "unknown",

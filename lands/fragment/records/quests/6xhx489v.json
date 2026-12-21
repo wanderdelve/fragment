@@ -14,13 +14,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-shoes"
+        "item": "stock-gameplay:linen-shoes"
       },
       {
-        "item": "stock-items:hide-boots"
+        "item": "stock-gameplay:hide-boots"
       },
       {
-        "item": "stock-items:ringmail-boots"
+        "item": "stock-gameplay:ringmail-boots"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "text": "Muddy boar hides",
       "drops": [
         {
-          "creature": "stock-creatures:boar",
+          "creature": "stock-gameplay:boar",
           "chance": 0.7
         }
       ],

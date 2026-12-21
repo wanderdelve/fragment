@@ -1,6 +1,6 @@
 {
   "id": "cz34tn4q",
-  "creature": "stock-creatures:skeleton-archer",
+  "creature": "stock-gameplay:skeleton-archer",
   "at": [-54, -199.9, 306],
   "yaw": 254,
   "levels": [8, 9],

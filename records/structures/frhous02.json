@@ -294,7 +294,7 @@
   ],
   "name": "L-shaped house",
   "id": "frhous02",
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "tags": ["home"],
   "$written": {
     "build": "unknown",

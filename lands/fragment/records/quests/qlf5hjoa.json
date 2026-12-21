@@ -15,22 +15,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:clouded-orb"
+        "item": "stock-gameplay:clouded-orb"
       },
       {
-        "item": "stock-items:round-shield"
+        "item": "stock-gameplay:round-shield"
       },
       {
-        "item": "stock-items:steel-dagger"
+        "item": "stock-gameplay:steel-dagger"
       },
       {
-        "item": "stock-items:sabre"
+        "item": "stock-gameplay:sabre"
       },
       {
-        "item": "stock-items:steel-greataxe"
+        "item": "stock-gameplay:steel-greataxe"
       },
       {
-        "item": "stock-items:oak-staff"
+        "item": "stock-gameplay:oak-staff"
       }
     ]
   },

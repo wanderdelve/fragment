@@ -1,6 +1,6 @@
 {
   "id": "csjxywc0",
-  "creature": "stock-creatures:trog-rockthrower",
+  "creature": "stock-gameplay:trog-rockthrower",
   "at": [-554, -47.9, -438],
   "yaw": 56,
   "levels": [8, 9],

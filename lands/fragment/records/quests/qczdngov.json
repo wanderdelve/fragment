@@ -15,16 +15,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-robe"
+        "item": "stock-gameplay:homespun-robe"
       },
       {
-        "item": "stock-items:tanned-jerkin"
+        "item": "stock-gameplay:tanned-jerkin"
       },
       {
-        "item": "stock-items:chainmail-hauberk"
+        "item": "stock-gameplay:chainmail-hauberk"
       },
       {
-        "item": "stock-items:militia-breastplate"
+        "item": "stock-gameplay:militia-breastplate"
       }
     ]
   },

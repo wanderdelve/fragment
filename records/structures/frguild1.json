@@ -4,7 +4,7 @@
   "floors": [
     {
       "id": "ground",
-      "theme": "stock-structures:stone",
+      "theme": "stock-objects:stone",
       "y": 0,
       "height": 15,
       "pieces": [
@@ -842,7 +842,7 @@
   "name": "Adventurer's Guild",
   "id": "frguild1",
   "tags": ["inn", "road", "two-story"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:03Z"

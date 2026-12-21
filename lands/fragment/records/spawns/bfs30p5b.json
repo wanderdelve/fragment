@@ -1,6 +1,6 @@
 {
   "id": "bfs30p5b",
-  "creature": "stock-creatures:sand-crab",
+  "creature": "stock-gameplay:sand-crab",
   "at": [2631.5, null, 404.7],
   "yaw": 346.0,
   "levels": [2, 2],

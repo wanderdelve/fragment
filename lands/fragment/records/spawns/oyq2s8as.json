@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:flour", "stock-items:salt", "stock-items:mild-spices", "stock-items:hot-spices", "stock-items:cooking-oil"]
+    "sells": ["stock-gameplay:flour", "stock-gameplay:salt", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:cooking-oil"]
   },
   "$written": {
     "build": "unknown",

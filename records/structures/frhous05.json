@@ -165,7 +165,7 @@
   ],
   "name": "Small cabin",
   "id": "frhous05",
-  "theme": "stock-structures:cabin",
+  "theme": "stock-objects:cabin",
   "tags": ["home"],
   "$written": {
     "build": "unknown",

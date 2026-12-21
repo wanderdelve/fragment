@@ -1,6 +1,6 @@
 {
   "id": "ec9eltdp",
-  "creature": "stock-creatures:vulture",
+  "creature": "stock-gameplay:vulture",
   "at": [-109.5, null, -2399.0],
   "yaw": 86.0,
   "levels": [4, 5],

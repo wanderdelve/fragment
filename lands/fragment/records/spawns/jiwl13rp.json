@@ -1,6 +1,6 @@
 {
   "id": "jiwl13rp",
-  "creature": "stock-creatures:cave-spider",
+  "creature": "stock-gameplay:cave-spider",
   "at": [-331.4, null, 2168.0],
   "yaw": 328.0,
   "levels": [5, 5],

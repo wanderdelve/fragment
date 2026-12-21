@@ -1,6 +1,6 @@
 {
   "id": "ckp2m55f",
-  "creature": "stock-creatures:kobold-skulker",
+  "creature": "stock-gameplay:kobold-skulker",
   "at": [-898, 50.1, -1110],
   "yaw": 93,
   "levels": [6, 7],

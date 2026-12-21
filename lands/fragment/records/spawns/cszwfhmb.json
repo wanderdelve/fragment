@@ -1,6 +1,6 @@
 {
   "id": "cszwfhmb",
-  "creature": "stock-creatures:skeleton-warrior",
+  "creature": "stock-gameplay:skeleton-warrior",
   "at": [250, -191.9, 338],
   "yaw": 174,
   "levels": [8, 9],

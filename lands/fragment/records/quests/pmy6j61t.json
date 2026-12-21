@@ -82,16 +82,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-shoes"
+        "item": "stock-gameplay:homespun-shoes"
       },
       {
-        "item": "stock-items:tanned-boots"
+        "item": "stock-gameplay:tanned-boots"
       },
       {
-        "item": "stock-items:chainmail-boots"
+        "item": "stock-gameplay:chainmail-boots"
       },
       {
-        "item": "stock-items:militia-sabatons"
+        "item": "stock-gameplay:militia-sabatons"
       }
     ]
   },

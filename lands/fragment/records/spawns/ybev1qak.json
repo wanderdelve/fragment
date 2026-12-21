@@ -1,6 +1,6 @@
 {
   "id": "ybev1qak",
-  "creature": "stock-creatures:black-bear",
+  "creature": "stock-gameplay:black-bear",
   "at": [-254.6, null, -1941.3],
   "yaw": 38.0,
   "levels": [5, 6],

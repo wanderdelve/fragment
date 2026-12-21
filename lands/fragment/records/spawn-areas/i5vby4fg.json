@@ -9,21 +9,21 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:wolf",
+      "creature": "stock-gameplay:wolf",
       "density": 8.0,
       "levels": [3, 3],
       "respawn": 180.0,
       "wander": 25.0
     },
     {
-      "creature": "stock-creatures:wolf-pup",
+      "creature": "stock-gameplay:wolf-pup",
       "density": 3.0,
       "levels": [2, 3],
       "respawn": 180.0,
       "wander": 20.0
     },
     {
-      "creature": "stock-creatures:stag",
+      "creature": "stock-gameplay:stag",
       "density": 3.0,
       "levels": [2, 3],
       "respawn": 180.0,

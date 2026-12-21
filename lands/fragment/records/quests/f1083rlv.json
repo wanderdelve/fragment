@@ -15,13 +15,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:plank-buckler"
+        "item": "stock-gameplay:plank-buckler"
       },
       {
-        "item": "stock-items:old-blunderbuss"
+        "item": "stock-gameplay:old-blunderbuss"
       },
       {
-        "item": "stock-items:woodsmans-axe"
+        "item": "stock-gameplay:woodsmans-axe"
       }
     ]
   },

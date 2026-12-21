@@ -1,6 +1,6 @@
 {
   "id": "chg648y8",
-  "creature": "stock-creatures:goblin",
+  "creature": "stock-gameplay:goblin",
   "at": [-1310, 113.7, -1054],
   "yaw": 96,
   "levels": [7, 8],

@@ -1,6 +1,6 @@
 {
   "id": "2sa54nfh",
-  "creature": "stock-creatures:wolf-pup",
+  "creature": "stock-gameplay:wolf-pup",
   "at": [-1288.4, null, 370.1],
   "yaw": 199.0,
   "levels": [4, 4],

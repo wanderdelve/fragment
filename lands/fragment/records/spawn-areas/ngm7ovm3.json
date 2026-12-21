@@ -10,7 +10,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:black-bear",
+      "creature": "stock-gameplay:black-bear",
       "density": 4.0,
       "levels": [5, 6],
       "respawn": 180.0,

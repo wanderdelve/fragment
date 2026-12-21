@@ -37,22 +37,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-trousers"
+        "item": "stock-gameplay:homespun-trousers"
       },
       {
-        "item": "stock-items:tanned-leggings"
+        "item": "stock-gameplay:tanned-leggings"
       },
       {
-        "item": "stock-items:chainmail-leggings"
+        "item": "stock-gameplay:chainmail-leggings"
       },
       {
-        "item": "stock-items:militia-legplates"
+        "item": "stock-gameplay:militia-legplates"
       }
     ]
   },
   "objectives": [
     {
-      "kill": "stock-creatures:vulture",
+      "kill": "stock-gameplay:vulture",
       "count": 4,
       "text": "Vultures killed",
       "mapAreas": [

@@ -13,14 +13,14 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:wolf",
+      "creature": "stock-gameplay:wolf",
       "density": 60.0,
       "levels": [5, 5],
       "respawn": 180.0,
       "wander": 12.0
     },
     {
-      "creature": "stock-creatures:wolf-pup",
+      "creature": "stock-gameplay:wolf-pup",
       "density": 45.0,
       "levels": [4, 4],
       "respawn": 180.0,

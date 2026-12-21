@@ -15,13 +15,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-trousers"
+        "item": "stock-gameplay:linen-trousers"
       },
       {
-        "item": "stock-items:hide-leggings"
+        "item": "stock-gameplay:hide-leggings"
       },
       {
-        "item": "stock-items:ringmail-leggings"
+        "item": "stock-gameplay:ringmail-leggings"
       }
     ]
   },
@@ -33,7 +33,7 @@
       "text": "Torn wolf hides",
       "drops": [
         {
-          "creature": "stock-creatures:wolf",
+          "creature": "stock-gameplay:wolf",
           "chance": 0.65
         }
       ],

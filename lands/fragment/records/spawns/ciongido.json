@@ -1,6 +1,6 @@
 {
   "id": "ciongido",
-  "creature": "stock-creatures:kobold-runt",
+  "creature": "stock-gameplay:kobold-runt",
   "at": [-586, 104.1, -1262],
   "yaw": 280,
   "levels": [3, 3],

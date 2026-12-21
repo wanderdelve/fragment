@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:spanner", "stock-items:smithing-hammer", "stock-items:coarse-thread", "stock-items:coal"]
+    "sells": ["stock-gameplay:spanner", "stock-gameplay:smithing-hammer", "stock-gameplay:coarse-thread", "stock-gameplay:coal"]
   },
   "$written": {
     "build": "unknown",

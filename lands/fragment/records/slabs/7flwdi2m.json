@@ -10,7 +10,7 @@
   "thickness": 2,
   "surface": "cobblestone",
   "id": "7flwdi2m",
-  "template": "stock-structures:bstru097",
+  "template": "stock-objects:bstru097",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:15:29Z"

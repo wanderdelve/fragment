@@ -15,23 +15,23 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-mantle"
+        "item": "stock-gameplay:homespun-mantle"
       },
       {
-        "item": "stock-items:tanned-shoulderpads"
+        "item": "stock-gameplay:tanned-shoulderpads"
       },
       {
-        "item": "stock-items:chainmail-spaulders"
+        "item": "stock-gameplay:chainmail-spaulders"
       },
       {
-        "item": "stock-items:militia-pauldrons"
+        "item": "stock-gameplay:militia-pauldrons"
       }
     ]
   },
   "objectives": [
     {
       "id": "a",
-      "kill": "stock-creatures:trog-basher",
+      "kill": "stock-gameplay:trog-basher",
       "count": 8,
       "text": "Trog bashers driven off",
       "mapAreas": [

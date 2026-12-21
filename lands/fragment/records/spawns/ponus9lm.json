@@ -1,6 +1,6 @@
 {
   "id": "ponus9lm",
-  "creature": "stock-creatures:stag",
+  "creature": "stock-gameplay:stag",
   "at": [512.1, null, -899.4],
   "yaw": 206.0,
   "levels": [2, 3],

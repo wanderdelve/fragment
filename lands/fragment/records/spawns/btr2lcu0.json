@@ -1,6 +1,6 @@
 {
   "id": "btr2lcu0",
-  "creature": "stock-creatures:cave-spider",
+  "creature": "stock-gameplay:cave-spider",
   "at": [-965.0, null, 1210.8],
   "yaw": 70.0,
   "levels": [4, 4],

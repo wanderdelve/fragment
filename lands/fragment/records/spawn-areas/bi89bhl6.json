@@ -10,7 +10,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:coral-snake",
+      "creature": "stock-gameplay:coral-snake",
       "density": 30.0,
       "levels": [3, 3],
       "respawn": 180.0,

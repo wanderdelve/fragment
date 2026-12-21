@@ -1,6 +1,6 @@
 {
   "id": "cbdbsura",
-  "creature": "stock-creatures:goblin-archer",
+  "creature": "stock-gameplay:goblin-archer",
   "at": [-1134, 20.1, -1030],
   "yaw": 74,
   "levels": [7, 7],

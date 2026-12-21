@@ -1,6 +1,6 @@
 {
   "id": "c75hva8g",
-  "creature": "stock-creatures:goblin-archer",
+  "creature": "stock-gameplay:goblin-archer",
   "at": [-1286, 120.1, -1098],
   "yaw": 223,
   "levels": [7, 8],

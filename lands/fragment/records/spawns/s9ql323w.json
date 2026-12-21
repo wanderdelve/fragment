@@ -1,6 +1,6 @@
 {
   "id": "s9ql323w",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [4.4, null, 449.1],
   "yaw": 309.0,
   "levels": [1, 1],

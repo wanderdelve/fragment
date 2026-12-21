@@ -1,6 +1,6 @@
 {
   "id": "gl4asoov",
-  "creature": "stock-creatures:stag",
+  "creature": "stock-gameplay:stag",
   "at": [698.2, null, 1134.3],
   "yaw": 182.0,
   "levels": [2, 3],

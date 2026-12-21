@@ -15,7 +15,7 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:oat-cake",
+        "item": "stock-gameplay:oat-cake",
         "count": 5
       }
     ]

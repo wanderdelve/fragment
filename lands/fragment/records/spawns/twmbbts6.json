@@ -1,6 +1,6 @@
 {
   "id": "twmbbts6",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [1231.8, null, -1763.4],
   "yaw": 63.0,
   "levels": [3, 4],

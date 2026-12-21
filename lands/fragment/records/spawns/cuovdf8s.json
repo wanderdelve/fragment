@@ -1,6 +1,6 @@
 {
   "id": "cuovdf8s",
-  "creature": "stock-creatures:skeleton-archer",
+  "creature": "stock-gameplay:skeleton-archer",
   "at": [2, -119.9, 166],
   "yaw": 37,
   "levels": [8, 9],

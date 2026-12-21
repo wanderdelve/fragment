@@ -28,11 +28,11 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:small-health-potion",
+        "item": "stock-gameplay:small-health-potion",
         "count": 3
       },
       {
-        "item": "stock-items:smoked-sausage",
+        "item": "stock-gameplay:smoked-sausage",
         "count": 5
       }
     ]

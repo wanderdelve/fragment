@@ -17,16 +17,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-hood"
+        "item": "stock-gameplay:homespun-hood"
       },
       {
-        "item": "stock-items:tanned-cap"
+        "item": "stock-gameplay:tanned-cap"
       },
       {
-        "item": "stock-items:chainmail-coif"
+        "item": "stock-gameplay:chainmail-coif"
       },
       {
-        "item": "stock-items:militia-helm"
+        "item": "stock-gameplay:militia-helm"
       }
     ]
   },
@@ -46,7 +46,7 @@
       "id": "b"
     },
     {
-      "kill": "stock-creatures:goblin",
+      "kill": "stock-gameplay:goblin",
       "count": 4,
       "text": "Goblins killed",
       "mapAreas": [

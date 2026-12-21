@@ -313,7 +313,7 @@
   "name": "Cottage",
   "id": "frcott01",
   "tags": ["home", "small"],
-  "theme": "stock-structures:cottage",
+  "theme": "stock-objects:cottage",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:05Z"

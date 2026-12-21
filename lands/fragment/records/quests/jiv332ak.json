@@ -15,18 +15,18 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:polished-orb"
+        "item": "stock-gameplay:polished-orb"
       },
       {
-        "item": "stock-items:yew-wand"
+        "item": "stock-gameplay:yew-wand"
       },
       {
-        "item": "stock-items:quarterstaff"
+        "item": "stock-gameplay:quarterstaff"
       }
     ],
     "items": [
       {
-        "item": "stock-items:small-health-potion",
+        "item": "stock-gameplay:small-health-potion",
         "count": 2
       }
     ]

@@ -1,6 +1,6 @@
 {
   "id": "t0kc2cve",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [1485.5, null, 1311.6],
   "yaw": 117.0,
   "levels": [4, 5],

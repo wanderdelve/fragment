@@ -15,22 +15,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:iron-hatchet"
+        "item": "stock-gameplay:iron-hatchet"
       },
       {
-        "item": "stock-items:iron-knuckles"
+        "item": "stock-gameplay:iron-knuckles"
       },
       {
-        "item": "stock-items:iron-maul"
+        "item": "stock-gameplay:iron-maul"
       },
       {
-        "item": "stock-items:ash-spear"
+        "item": "stock-gameplay:ash-spear"
       },
       {
-        "item": "stock-items:hunting-bow"
+        "item": "stock-gameplay:hunting-bow"
       },
       {
-        "item": "stock-items:light-crossbow"
+        "item": "stock-gameplay:light-crossbow"
       }
     ]
   },
@@ -42,15 +42,15 @@
       "text": "Miners' picks",
       "drops": [
         {
-          "creature": "stock-creatures:kobold-runt",
+          "creature": "stock-gameplay:kobold-runt",
           "chance": 0.75
         },
         {
-          "creature": "stock-creatures:kobold-spearman",
+          "creature": "stock-gameplay:kobold-spearman",
           "chance": 0.75
         },
         {
-          "creature": "stock-creatures:kobold-slinger",
+          "creature": "stock-gameplay:kobold-slinger",
           "chance": 0.75
         }
       ],

@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:enchanting-vellum", "stock-items:copper-rod", "stock-items:silver-rod", "stock-items:gold-rod", "stock-items:cobalt-rod", "stock-items:platinum-rod"]
+    "sells": ["stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod", "stock-gameplay:silver-rod", "stock-gameplay:gold-rod", "stock-gameplay:cobalt-rod", "stock-gameplay:platinum-rod"]
   },
   "$written": {
     "build": "unknown",

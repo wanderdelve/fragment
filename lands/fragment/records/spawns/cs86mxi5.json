@@ -1,6 +1,6 @@
 {
   "id": "cs86mxi5",
-  "creature": "stock-creatures:cave-spider",
+  "creature": "stock-gameplay:cave-spider",
   "at": [-158, -43.9, 650],
   "yaw": 315,
   "levels": [6, 8],

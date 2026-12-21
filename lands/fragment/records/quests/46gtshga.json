@@ -15,20 +15,20 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-cuffs"
+        "item": "stock-gameplay:linen-cuffs"
       },
       {
-        "item": "stock-items:hide-belt"
+        "item": "stock-gameplay:hide-belt"
       },
       {
-        "item": "stock-items:ringmail-belt"
+        "item": "stock-gameplay:ringmail-belt"
       }
     ]
   },
   "objectives": [
     {
       "id": "a",
-      "kill": "stock-creatures:kobold-runt",
+      "kill": "stock-gameplay:kobold-runt",
       "count": 8,
       "text": "Kobold runts cleared out",
       "mapAreas": [

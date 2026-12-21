@@ -357,7 +357,7 @@
   "name": "Broad cottage",
   "id": "frcott02",
   "tags": ["home", "farm"],
-  "theme": "stock-structures:cottage",
+  "theme": "stock-objects:cottage",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:06Z"

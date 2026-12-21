@@ -14,22 +14,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:flanged-mace"
+        "item": "stock-gameplay:flanged-mace"
       },
       {
-        "item": "stock-items:bearded-axe"
+        "item": "stock-gameplay:bearded-axe"
       },
       {
-        "item": "stock-items:stiletto"
+        "item": "stock-gameplay:stiletto"
       },
       {
-        "item": "stock-items:claymore"
+        "item": "stock-gameplay:claymore"
       },
       {
-        "item": "stock-items:heavy-crossbow"
+        "item": "stock-gameplay:heavy-crossbow"
       },
       {
-        "item": "stock-items:fowling-piece"
+        "item": "stock-gameplay:fowling-piece"
       }
     ]
   },

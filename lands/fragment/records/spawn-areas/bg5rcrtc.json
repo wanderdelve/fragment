@@ -11,7 +11,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:sand-crab",
+      "creature": "stock-gameplay:sand-crab",
       "density": 6.0,
       "levels": [4, 5],
       "respawn": 180.0,

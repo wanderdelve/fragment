@@ -9,7 +9,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:hornet",
+      "creature": "stock-gameplay:hornet",
       "density": 28.0,
       "levels": [2, 2],
       "respawn": 180.0,

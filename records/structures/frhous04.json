@@ -138,7 +138,7 @@
           }
         }
       ],
-      "theme": "stock-structures:stone",
+      "theme": "stock-objects:stone",
       "objects": [
         {
           "type": "stock-objects:bhome006",
@@ -361,7 +361,7 @@
   ],
   "name": "Stone-footed house",
   "id": "frhous04",
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "tags": ["home", "two-story"],
   "$written": {
     "build": "unknown",

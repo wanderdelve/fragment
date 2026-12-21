@@ -1,6 +1,6 @@
 {
   "id": "cjhg5nil",
-  "creature": "stock-creatures:goblin",
+  "creature": "stock-gameplay:goblin",
   "at": [-1350, 117.3, -1026],
   "yaw": 118,
   "levels": [7, 8],

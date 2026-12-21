@@ -1,6 +1,6 @@
 {
   "id": "c681tvs4",
-  "creature": "stock-creatures:goblin-brawler",
+  "creature": "stock-gameplay:goblin-brawler",
   "at": [-1386, 124.1, -1126],
   "yaw": 17,
   "levels": [8, 8],

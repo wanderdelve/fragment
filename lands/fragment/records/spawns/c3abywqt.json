@@ -1,6 +1,6 @@
 {
   "id": "c3abywqt",
-  "creature": "stock-creatures:cave-bat",
+  "creature": "stock-gameplay:cave-bat",
   "at": [-202, -115.9, 274],
   "yaw": 44,
   "levels": [8, 8],

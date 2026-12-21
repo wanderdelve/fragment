@@ -370,7 +370,7 @@
   "name": "Empty shop",
   "id": "frshop05",
   "tags": ["shop", "town", "two-story"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T16:01:09Z"

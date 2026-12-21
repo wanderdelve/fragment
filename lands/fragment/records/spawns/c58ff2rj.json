@@ -1,6 +1,6 @@
 {
   "id": "c58ff2rj",
-  "creature": "stock-creatures:giant-rat",
+  "creature": "stock-gameplay:giant-rat",
   "at": [321, 16.6, 141],
   "yaw": 276,
   "levels": [7, 7],

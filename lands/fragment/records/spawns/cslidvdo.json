@@ -1,6 +1,6 @@
 {
   "id": "cslidvdo",
-  "creature": "stock-creatures:giant-rat",
+  "creature": "stock-gameplay:giant-rat",
   "at": [-790, 0.1, -1210],
   "yaw": 216,
   "levels": [6, 6],

@@ -33,10 +33,10 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:patched-cloak"
+        "item": "stock-gameplay:patched-cloak"
       },
       {
-        "item": "stock-items:wool-cloak"
+        "item": "stock-gameplay:wool-cloak"
       }
     ]
   },

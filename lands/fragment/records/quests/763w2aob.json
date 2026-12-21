@@ -67,18 +67,18 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-cuffs"
+        "item": "stock-gameplay:linen-cuffs"
       },
       {
-        "item": "stock-items:hide-belt"
+        "item": "stock-gameplay:hide-belt"
       },
       {
-        "item": "stock-items:ringmail-belt"
+        "item": "stock-gameplay:ringmail-belt"
       }
     ],
     "items": [
       {
-        "item": "stock-items:oat-cake",
+        "item": "stock-gameplay:oat-cake",
         "count": 5
       }
     ]

@@ -14,13 +14,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-gloves"
+        "item": "stock-gameplay:linen-gloves"
       },
       {
-        "item": "stock-items:hide-gloves"
+        "item": "stock-gameplay:hide-gloves"
       },
       {
-        "item": "stock-items:ringmail-gloves"
+        "item": "stock-gameplay:ringmail-gloves"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "text": "Crab claws",
       "drops": [
         {
-          "creature": "stock-creatures:sand-crab",
+          "creature": "stock-gameplay:sand-crab",
           "chance": 0.8
         }
       ],

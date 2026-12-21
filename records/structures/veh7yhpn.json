@@ -673,7 +673,7 @@
         }
       ],
       "thickness": 1,
-      "theme": "stock-structures:timber",
+      "theme": "stock-objects:timber",
       "lights": [
         {
           "kind": "lamp",
@@ -772,7 +772,7 @@
   ],
   "name": "Mayor's house",
   "id": "veh7yhpn",
-  "theme": "stock-structures:stone",
+  "theme": "stock-objects:stone",
   "tags": ["house", "town", "two-story", "cellar"],
   "revisionOf": "frmayor2",
   "revision": 1,

@@ -87,7 +87,7 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:smoked-sausage",
+        "item": "stock-gameplay:smoked-sausage",
         "count": 3
       }
     ]

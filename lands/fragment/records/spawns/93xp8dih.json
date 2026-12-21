@@ -1,6 +1,6 @@
 {
   "id": "93xp8dih",
-  "creature": "stock-creatures:stag",
+  "creature": "stock-gameplay:stag",
   "at": [171.5, null, -831.2],
   "yaw": 129.0,
   "levels": [2, 3],

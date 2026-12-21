@@ -1,6 +1,6 @@
 {
   "id": "rhhp24xj",
-  "creature": "stock-creatures:cave-spider",
+  "creature": "stock-gameplay:cave-spider",
   "at": [-1446.1, null, 1077.2],
   "yaw": 40.0,
   "levels": [4, 4],

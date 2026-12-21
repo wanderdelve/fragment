@@ -1,6 +1,6 @@
 {
   "id": "ofv2pj45",
-  "creature": "stock-creatures:sheep",
+  "creature": "stock-gameplay:sheep",
   "at": [1778.0, null, 567.0],
   "yaw": 342.0,
   "levels": 1,

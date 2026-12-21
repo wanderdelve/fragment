@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:fishing-pole", "stock-system:fishing/sturdy-fishing-pole", "stock-system:fishing/painted-spoon", "stock-system:fishing/feathered-spinner", "stock-system:fishing/glow-lure", "stock-system:fishing/deepwater-lure"]
+    "sells": ["stock-gameplay:fishing-pole", "stock-gameplay:fishing/sturdy-fishing-pole", "stock-gameplay:fishing/painted-spoon", "stock-gameplay:fishing/feathered-spinner", "stock-gameplay:fishing/glow-lure", "stock-gameplay:fishing/deepwater-lure"]
   },
   "$written": {
     "build": "unknown",

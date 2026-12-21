@@ -1,6 +1,6 @@
 {
   "id": "mqp1evek",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [4.2, null, 1307.8],
   "yaw": 158.0,
   "levels": [3, 3],

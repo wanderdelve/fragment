@@ -1,6 +1,6 @@
 {
   "id": "cgs22a1k",
-  "creature": "stock-creatures:goblin-brawler",
+  "creature": "stock-gameplay:goblin-brawler",
   "at": [-1174, 132.1, -1114],
   "yaw": 132,
   "levels": [8, 8],

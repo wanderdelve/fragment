@@ -1,6 +1,6 @@
 {
   "id": "t82piv6z",
-  "creature": "stock-creatures:coral-snake",
+  "creature": "stock-gameplay:coral-snake",
   "at": [2652.4, null, -325.2],
   "yaw": 283.0,
   "levels": [3, 3],

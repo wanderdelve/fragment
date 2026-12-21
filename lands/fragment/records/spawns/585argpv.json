@@ -1,6 +1,6 @@
 {
   "id": "585argpv",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1353.6, null, 426.0],
   "yaw": 99.0,
   "levels": [5, 5],

@@ -1,6 +1,6 @@
 {
   "id": "kmitcs04",
-  "creature": "stock-creatures:stag",
+  "creature": "stock-gameplay:stag",
   "at": [1295.2, null, 1425.8],
   "yaw": 291.0,
   "levels": [3, 4],

@@ -1,6 +1,6 @@
 {
   "id": "cygeejf1",
-  "creature": "stock-creatures:skeleton-mage",
+  "creature": "stock-gameplay:skeleton-mage",
   "at": [114, -119.9, 126],
   "yaw": 252,
   "levels": [8, 9],

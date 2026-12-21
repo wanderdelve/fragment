@@ -1,6 +1,6 @@
 {
   "id": "ychdf1fs",
-  "creature": "stock-creatures:sand-crab",
+  "creature": "stock-gameplay:sand-crab",
   "at": [2681.4, null, 471.2],
   "yaw": 180.0,
   "levels": [2, 2],

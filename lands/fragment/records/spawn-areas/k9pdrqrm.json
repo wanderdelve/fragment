@@ -10,14 +10,14 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:boar",
+      "creature": "stock-gameplay:boar",
       "density": 3.0,
       "levels": [4, 5],
       "respawn": 180.0,
       "wander": 30.0
     },
     {
-      "creature": "stock-creatures:stag",
+      "creature": "stock-gameplay:stag",
       "density": 2.5,
       "levels": [4, 5],
       "respawn": 180.0,

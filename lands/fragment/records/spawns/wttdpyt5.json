@@ -1,6 +1,6 @@
 {
   "id": "wttdpyt5",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1071.2, null, 530.3],
   "yaw": 183.0,
   "levels": [4, 5],

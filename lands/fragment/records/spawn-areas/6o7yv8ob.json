@@ -11,7 +11,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:boar",
+      "creature": "stock-gameplay:boar",
       "density": 22.0,
       "levels": [1, 1],
       "respawn": 180.0,

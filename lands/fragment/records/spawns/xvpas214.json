@@ -1,6 +1,6 @@
 {
   "id": "xvpas214",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1534.2, null, 563.4],
   "yaw": 216.0,
   "levels": [4, 5],

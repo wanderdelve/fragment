@@ -15,7 +15,7 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:lined-cloak",
+        "item": "stock-gameplay:lined-cloak",
         "count": 1
       }
     ]

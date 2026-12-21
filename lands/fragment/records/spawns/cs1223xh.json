@@ -1,6 +1,6 @@
 {
   "id": "cs1223xh",
-  "creature": "stock-creatures:kobold-spearman",
+  "creature": "stock-gameplay:kobold-spearman",
   "at": [-562, 48.1, -1362],
   "yaw": 111,
   "levels": [5, 5],

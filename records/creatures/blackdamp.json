@@ -14,7 +14,7 @@
   "attack": {
     "speed": 2.0
   },
-  "abilities": ["stock-creatures:aberration/lash"],
+  "abilities": ["stock-gameplay:aberration/lash"],
   "tags": ["melee"],
   "health": 2.1,
   "damage": 1.15,

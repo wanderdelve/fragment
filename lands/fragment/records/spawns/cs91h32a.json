@@ -1,6 +1,6 @@
 {
   "id": "cs91h32a",
-  "creature": "stock-creatures:skeleton-mage",
+  "creature": "stock-gameplay:skeleton-mage",
   "at": [270, -123.9, 82],
   "yaw": 21,
   "levels": [8, 9],

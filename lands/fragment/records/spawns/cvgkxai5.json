@@ -1,6 +1,6 @@
 {
   "id": "cvgkxai5",
-  "creature": "stock-creatures:kobold-slinger",
+  "creature": "stock-gameplay:kobold-slinger",
   "at": [-534, 44.1, -1326],
   "yaw": 281,
   "levels": [4, 4],

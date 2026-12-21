@@ -14,13 +14,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-mantle"
+        "item": "stock-gameplay:homespun-mantle"
       },
       {
-        "item": "stock-items:tanned-shoulderpads"
+        "item": "stock-gameplay:tanned-shoulderpads"
       },
       {
-        "item": "stock-items:chainmail-spaulders"
+        "item": "stock-gameplay:chainmail-spaulders"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "text": "Raptor haunches",
       "drops": [
         {
-          "creature": "stock-creatures:red-raptor",
+          "creature": "stock-gameplay:red-raptor",
           "chance": 0.85
         }
       ],

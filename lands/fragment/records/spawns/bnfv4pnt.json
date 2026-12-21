@@ -10,7 +10,7 @@
   "dialogue": "frposy24",
   "title": "Food cart",
   "vendor": {
-    "sells": ["stock-items:oat-cake", "stock-items:smoked-sausage", "stock-items:roast-fowl", "stock-items:hearty-meat-pie", "stock-items:well-water", "stock-items:berry-cordial"]
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:berry-cordial"]
   },
   "$written": {
     "build": "unknown",

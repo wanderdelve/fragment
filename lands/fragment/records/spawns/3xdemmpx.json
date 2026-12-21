@@ -1,6 +1,6 @@
 {
   "id": "3xdemmpx",
-  "creature": "stock-creatures:stag",
+  "creature": "stock-gameplay:stag",
   "at": [112.7, null, 1264.5],
   "yaw": 245.0,
   "levels": [2, 3],

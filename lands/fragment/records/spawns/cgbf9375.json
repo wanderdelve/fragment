@@ -1,6 +1,6 @@
 {
   "id": "cgbf9375",
-  "creature": "stock-creatures:trog-basher",
+  "creature": "stock-gameplay:trog-basher",
   "at": [-542, -187.9, -262],
   "yaw": 109,
   "levels": [8, 9],

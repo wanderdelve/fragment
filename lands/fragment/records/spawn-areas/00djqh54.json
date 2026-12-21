@@ -14,7 +14,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:cave-spider",
+      "creature": "stock-gameplay:cave-spider",
       "density": 70.0,
       "levels": [5, 5],
       "respawn": 180.0,

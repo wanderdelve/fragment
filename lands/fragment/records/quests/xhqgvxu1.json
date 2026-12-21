@@ -14,19 +14,19 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:walking-staff"
+        "item": "stock-gameplay:walking-staff"
       },
       {
-        "item": "stock-items:worn-shortsword"
+        "item": "stock-gameplay:worn-shortsword"
       },
       {
-        "item": "stock-items:worn-greatsword"
+        "item": "stock-gameplay:worn-greatsword"
       },
       {
-        "item": "stock-items:worn-cudgel"
+        "item": "stock-gameplay:worn-cudgel"
       },
       {
-        "item": "stock-items:worn-dagger"
+        "item": "stock-gameplay:worn-dagger"
       }
     ]
   },
@@ -38,7 +38,7 @@
       "text": "Hornet stings",
       "drops": [
         {
-          "creature": "stock-creatures:hornet",
+          "creature": "stock-gameplay:hornet",
           "chance": 0.8
         }
       ],

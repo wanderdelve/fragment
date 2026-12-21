@@ -1,6 +1,6 @@
 {
   "id": "hyb5gorz",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [199.4, null, 1329.5],
   "yaw": 43.0,
   "levels": [3, 3],

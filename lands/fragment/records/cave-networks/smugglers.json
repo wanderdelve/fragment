@@ -3,7 +3,7 @@
   "box": [144, -60, 92, 468, -8, 324],
   "roughed": true,
   "theme": "stock-grounds:earth",
-  "score": "stock-music:dripping-cave",
+  "score": "stock-audio:dripping-cave",
   "$written": {
     "build": "unknown",
     "at": "2026-12-20T11:24:40Z"

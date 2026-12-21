@@ -9,7 +9,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:red-raptor",
+      "creature": "stock-gameplay:red-raptor",
       "density": 12.0,
       "levels": [5, 5],
       "respawn": 180.0,

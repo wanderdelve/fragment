@@ -255,7 +255,7 @@
   ],
   "name": "Long cottage",
   "id": "frhous01",
-  "theme": "stock-structures:cottage",
+  "theme": "stock-objects:cottage",
   "tags": ["home"],
   "$written": {
     "build": "unknown",

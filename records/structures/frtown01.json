@@ -230,7 +230,7 @@
     },
     {
       "id": "upper",
-      "theme": "stock-structures:timber",
+      "theme": "stock-objects:timber",
       "y": 15,
       "thickness": 1,
       "height": 13,
@@ -456,7 +456,7 @@
   "name": "Narrow town house",
   "id": "frtown01",
   "tags": ["house", "town", "two-story"],
-  "theme": "stock-structures:timber",
+  "theme": "stock-objects:timber",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:05Z"

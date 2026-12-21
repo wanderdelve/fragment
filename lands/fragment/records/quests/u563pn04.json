@@ -14,11 +14,11 @@
   "rewards": {
     "items": [
       {
-        "item": "stock-items:travelers-cloak",
+        "item": "stock-gameplay:travelers-cloak",
         "count": 1
       },
       {
-        "item": "stock-items:small-health-potion",
+        "item": "stock-gameplay:small-health-potion",
         "count": 2
       }
     ]
@@ -31,7 +31,7 @@
       "text": "Cave bat wings",
       "drops": [
         {
-          "creature": "stock-creatures:cave-bat",
+          "creature": "stock-gameplay:cave-bat",
           "chance": 0.85
         }
       ],

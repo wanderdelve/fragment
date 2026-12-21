@@ -1,6 +1,6 @@
 {
   "id": "koyiihce",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [1675.8, null, 1387.7],
   "yaw": 312.0,
   "levels": [4, 5],

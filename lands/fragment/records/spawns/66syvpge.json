@@ -1,6 +1,6 @@
 {
   "id": "66syvpge",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1325.7, null, 463.3],
   "yaw": 4.0,
   "levels": [5, 5],

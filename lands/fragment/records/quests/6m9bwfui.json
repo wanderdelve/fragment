@@ -15,20 +15,20 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-robe"
+        "item": "stock-gameplay:linen-robe"
       },
       {
-        "item": "stock-items:hide-jerkin"
+        "item": "stock-gameplay:hide-jerkin"
       },
       {
-        "item": "stock-items:ringmail-vest"
+        "item": "stock-gameplay:ringmail-vest"
       }
     ]
   },
   "objectives": [
     {
       "id": "a",
-      "kill": "stock-creatures:red-raptor",
+      "kill": "stock-gameplay:red-raptor",
       "count": 6,
       "text": "Red raptors killed",
       "mapAreas": [

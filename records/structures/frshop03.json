@@ -199,7 +199,7 @@
     {
       "id": "upper",
       "name": "home",
-      "theme": "stock-structures:cabin",
+      "theme": "stock-objects:cabin",
       "y": 15,
       "thickness": 1,
       "height": 13,
@@ -448,7 +448,7 @@
   "name": "Log workshop",
   "id": "frshop03",
   "tags": ["shop", "town", "two-story"],
-  "theme": "stock-structures:cabin",
+  "theme": "stock-objects:cabin",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:04Z"

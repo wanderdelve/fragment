@@ -1,6 +1,6 @@
 {
   "id": "usz5mywi",
-  "creature": "stock-creatures:hornet",
+  "creature": "stock-gameplay:hornet",
   "at": [100.9, null, 613.2],
   "yaw": 9.0,
   "levels": [2, 2],

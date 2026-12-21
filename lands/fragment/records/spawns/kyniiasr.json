@@ -1,6 +1,6 @@
 {
   "id": "kyniiasr",
-  "creature": "stock-creatures:cave-spider",
+  "creature": "stock-gameplay:cave-spider",
   "at": [-1285.7, null, 1264.3],
   "yaw": 356.0,
   "levels": [4, 4],

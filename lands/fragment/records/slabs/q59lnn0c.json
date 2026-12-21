@@ -18,7 +18,7 @@
     "palette": ["#8a6a44", "#7a5a3a"]
   },
   "id": "q59lnn0c",
-  "template": "stock-structures:bstru017",
+  "template": "stock-objects:bstru017",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T15:03:56Z"

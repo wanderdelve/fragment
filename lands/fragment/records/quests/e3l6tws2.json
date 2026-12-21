@@ -14,20 +14,20 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-sash"
+        "item": "stock-gameplay:linen-sash"
       },
       {
-        "item": "stock-items:hide-bracers"
+        "item": "stock-gameplay:hide-bracers"
       },
       {
-        "item": "stock-items:ringmail-bracers"
+        "item": "stock-gameplay:ringmail-bracers"
       }
     ]
   },
   "objectives": [
     {
       "id": "a",
-      "kill": "stock-creatures:boar",
+      "kill": "stock-gameplay:boar",
       "count": 8,
       "text": "Boars driven off",
       "mapAreas": [

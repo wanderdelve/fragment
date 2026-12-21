@@ -1,6 +1,6 @@
 {
   "id": "cbpsmmt2",
-  "creature": "stock-creatures:kobold-geomancer",
+  "creature": "stock-gameplay:kobold-geomancer",
   "at": [-538, 48.1, -1394],
   "yaw": 193,
   "levels": [5, 5],

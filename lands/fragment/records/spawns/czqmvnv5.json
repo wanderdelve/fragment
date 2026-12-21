@@ -1,6 +1,6 @@
 {
   "id": "czqmvnv5",
-  "creature": "stock-creatures:kobold-geomancer",
+  "creature": "stock-gameplay:kobold-geomancer",
   "at": [-790, 40.1, -990],
   "yaw": 67,
   "levels": [6, 7],

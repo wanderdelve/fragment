@@ -62,19 +62,19 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:plank-buckler"
+        "item": "stock-gameplay:plank-buckler"
       },
       {
-        "item": "stock-items:old-blunderbuss"
+        "item": "stock-gameplay:old-blunderbuss"
       },
       {
-        "item": "stock-items:clouded-orb"
+        "item": "stock-gameplay:clouded-orb"
       },
       {
-        "item": "stock-items:iron-mace"
+        "item": "stock-gameplay:iron-mace"
       },
       {
-        "item": "stock-items:oak-staff"
+        "item": "stock-gameplay:oak-staff"
       }
     ]
   },

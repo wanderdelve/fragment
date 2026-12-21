@@ -313,7 +313,7 @@
   "name": "Logger's cabin",
   "id": "frcabin1",
   "tags": ["home", "small"],
-  "theme": "stock-structures:cabin",
+  "theme": "stock-objects:cabin",
   "$written": {
     "build": "unknown",
     "at": "2026-12-19T14:40:06Z"

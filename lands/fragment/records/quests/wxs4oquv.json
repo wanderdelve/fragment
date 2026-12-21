@@ -14,13 +14,13 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:linen-hood"
+        "item": "stock-gameplay:linen-hood"
       },
       {
-        "item": "stock-items:hide-cap"
+        "item": "stock-gameplay:hide-cap"
       },
       {
-        "item": "stock-items:ringmail-coif"
+        "item": "stock-gameplay:ringmail-coif"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "text": "Wood spider silk",
       "drops": [
         {
-          "creature": "stock-creatures:cave-spider",
+          "creature": "stock-gameplay:cave-spider",
           "chance": 0.8
         }
       ],

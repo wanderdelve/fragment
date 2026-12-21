@@ -1,6 +1,6 @@
 {
   "id": "7mfnfumw",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1260.4, null, 416.7],
   "yaw": 18.0,
   "levels": [5, 5],

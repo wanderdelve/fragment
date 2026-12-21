@@ -1,6 +1,6 @@
 {
   "id": "tp5u2bau",
-  "creature": "stock-creatures:red-raptor",
+  "creature": "stock-gameplay:red-raptor",
   "at": [-595.8, null, 1654.2],
   "yaw": 159.0,
   "levels": [5, 5],

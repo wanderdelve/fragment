@@ -1,6 +1,6 @@
 {
   "id": "cnai8exm",
-  "creature": "stock-creatures:skeleton-warrior",
+  "creature": "stock-gameplay:skeleton-warrior",
   "at": [302, -207.9, 206],
   "yaw": 349,
   "levels": [8, 9],

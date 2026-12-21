@@ -15,22 +15,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:quarterstaff"
+        "item": "stock-gameplay:quarterstaff"
       },
       {
-        "item": "stock-items:battle-axe"
+        "item": "stock-gameplay:battle-axe"
       },
       {
-        "item": "stock-items:war-maul"
+        "item": "stock-gameplay:war-maul"
       },
       {
-        "item": "stock-items:boar-spear"
+        "item": "stock-gameplay:boar-spear"
       },
       {
-        "item": "stock-items:longbow"
+        "item": "stock-gameplay:longbow"
       },
       {
-        "item": "stock-items:brass-knuckles"
+        "item": "stock-gameplay:brass-knuckles"
       }
     ]
   },

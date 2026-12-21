@@ -15,21 +15,21 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:bearded-axe"
+        "item": "stock-gameplay:bearded-axe"
       },
       {
-        "item": "stock-items:yew-wand"
+        "item": "stock-gameplay:yew-wand"
       },
       {
-        "item": "stock-items:stiletto"
+        "item": "stock-gameplay:stiletto"
       },
       {
-        "item": "stock-items:broadsword"
+        "item": "stock-gameplay:broadsword"
       }
     ],
     "items": [
       {
-        "item": "stock-items:small-health-potion",
+        "item": "stock-gameplay:small-health-potion",
         "count": 3
       }
     ]
@@ -42,7 +42,7 @@
       "text": "Raw charm gems",
       "drops": [
         {
-          "creature": "stock-creatures:kobold-geomancer",
+          "creature": "stock-gameplay:kobold-geomancer",
           "chance": 0.9
         }
       ],

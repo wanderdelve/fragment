@@ -15,22 +15,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:quarterstaff"
+        "item": "stock-gameplay:quarterstaff"
       },
       {
-        "item": "stock-items:yew-wand"
+        "item": "stock-gameplay:yew-wand"
       },
       {
-        "item": "stock-items:stiletto"
+        "item": "stock-gameplay:stiletto"
       },
       {
-        "item": "stock-items:broadsword"
+        "item": "stock-gameplay:broadsword"
       },
       {
-        "item": "stock-items:claymore"
+        "item": "stock-gameplay:claymore"
       },
       {
-        "item": "stock-items:flanged-mace"
+        "item": "stock-gameplay:flanged-mace"
       }
     ]
   },

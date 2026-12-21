@@ -1,6 +1,6 @@
 {
   "id": "x6azzlmm",
-  "creature": "stock-creatures:red-raptor",
+  "creature": "stock-gameplay:red-raptor",
   "at": [491.2, null, 1968.2],
   "yaw": 182.0,
   "levels": [4, 4],

@@ -1,6 +1,6 @@
 {
   "id": "c0siep11",
-  "creature": "stock-creatures:amber-ooze",
+  "creature": "stock-gameplay:amber-ooze",
   "at": [-398, -31.9, 714],
   "yaw": 76,
   "levels": [6, 7],

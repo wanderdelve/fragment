@@ -1,6 +1,6 @@
 {
   "id": "dirhz5fo",
-  "creature": "stock-creatures:wolf",
+  "creature": "stock-gameplay:wolf",
   "at": [-1534.2, null, 199.6],
   "yaw": 346.0,
   "levels": [4, 5],

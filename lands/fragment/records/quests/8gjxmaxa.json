@@ -15,16 +15,16 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:homespun-cuffs"
+        "item": "stock-gameplay:homespun-cuffs"
       },
       {
-        "item": "stock-items:tanned-bracers"
+        "item": "stock-gameplay:tanned-bracers"
       },
       {
-        "item": "stock-items:chainmail-bracers"
+        "item": "stock-gameplay:chainmail-bracers"
       },
       {
-        "item": "stock-items:militia-vambraces"
+        "item": "stock-gameplay:militia-vambraces"
       }
     ]
   },

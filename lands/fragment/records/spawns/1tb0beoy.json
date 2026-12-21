@@ -14,7 +14,7 @@
     "upTo": "Master"
   },
   "vendor": {
-    "sells": ["stock-items:smithing-hammer", "stock-items:coal"],
+    "sells": ["stock-gameplay:smithing-hammer", "stock-gameplay:coal"],
     "repairs": true
   },
   "$written": {

@@ -1,6 +1,6 @@
 {
   "id": "tpywrbmp",
-  "creature": "stock-creatures:boar",
+  "creature": "stock-gameplay:boar",
   "at": [239.6, null, -1512.6],
   "yaw": 243.0,
   "levels": [2, 3],

@@ -298,7 +298,7 @@
   ],
   "name": "Cottage with a lean-to",
   "id": "frhous03",
-  "theme": "stock-structures:cottage",
+  "theme": "stock-objects:cottage",
   "tags": ["home"],
   "$written": {
     "build": "unknown",

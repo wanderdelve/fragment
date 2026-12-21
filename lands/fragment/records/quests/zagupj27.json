@@ -16,22 +16,22 @@
   "rewards": {
     "choice": [
       {
-        "item": "stock-items:polished-orb"
+        "item": "stock-gameplay:polished-orb"
       },
       {
-        "item": "stock-items:militia-shield"
+        "item": "stock-gameplay:militia-shield"
       },
       {
-        "item": "stock-items:homespun-sash"
+        "item": "stock-gameplay:homespun-sash"
       },
       {
-        "item": "stock-items:tanned-belt"
+        "item": "stock-gameplay:tanned-belt"
       },
       {
-        "item": "stock-items:chainmail-belt"
+        "item": "stock-gameplay:chainmail-belt"
       },
       {
-        "item": "stock-items:militia-girdle"
+        "item": "stock-gameplay:militia-girdle"
       }
     ]
   },
@@ -43,7 +43,7 @@
       "text": "Pump sludge",
       "drops": [
         {
-          "creature": "stock-creatures:amber-ooze",
+          "creature": "stock-gameplay:amber-ooze",
           "chance": 1
         }
       ],

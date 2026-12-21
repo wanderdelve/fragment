@@ -13,7 +13,7 @@
   ],
   "spawns": [
     {
-      "creature": "stock-creatures:vulture",
+      "creature": "stock-gameplay:vulture",
       "density": 45.0,
       "levels": [4, 5],
       "respawn": 180.0,
