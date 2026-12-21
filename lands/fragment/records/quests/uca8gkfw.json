@@ -4,7 +4,7 @@
   "level": 5,
   "zone": "4j6yua1h",
   "giver": "oyq2s8as",
-  "requiredLevel": 4,
+  "requiredLevel": 5,
   "text": {
     "offer": "There's an orchard at the south end of the island that wasn't ever ours. It comes out of the trees in nice straight rows, and walks into the sea. The apples are perfectly good. Try the third row, they're the sweetest. Eight. And mind the spiders. They've gone down there for the shade.",
     "summary": "Gather 8 apples from the Drowned Orchard, on the south shore, and take them to Rose Applin at the inn.",
@@ -116,8 +116,9 @@
       "id": "a"
     }
   ],
+  "after": ["4afxh13i"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:15Z"
+    "at": "2026-12-21T12:06:47Z"
   }
 }

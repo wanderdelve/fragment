@@ -4,7 +4,7 @@
   "level": 2,
   "zone": "4j6yua1h",
   "giver": "sgtsx1ur",
-  "requiredLevel": 1,
+  "requiredLevel": 2,
   "text": {
     "offer": "My bees went quiet the day before it all happened. Now there are hornets in the field south-west of the hives, as big as your hand, and the bees won't come out at all. Nor will Barnaby. Bring me eight stings, so I can show them both it's safe.",
     "summary": "Bring 8 hornet stings to Clemence Hurst.",
@@ -52,8 +52,9 @@
       ]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:23Z"
+    "at": "2026-12-21T12:06:52Z"
   }
 }

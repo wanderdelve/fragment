@@ -4,7 +4,7 @@
   "level": 5,
   "zone": "4j6yua1h",
   "giver": "pvm96jd4",
-  "requiredLevel": 4,
+  "requiredLevel": 5,
   "text": {
     "offer": "The kobolds who throw rocks about wear gems to do it. Raw ones, good ones, with teeth marks. I can't get gems. There's nowhere to get them from. Bring me five and I'll give you a fair price, and I will be the one who decides what's fair, because I'm the only shop.",
     "summary": "Bring 5 raw charm gems, worn by kobold geomancers, to Everard Quill.",
@@ -64,6 +64,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:12Z"
+    "at": "2026-12-21T12:06:45Z"
   }
 }

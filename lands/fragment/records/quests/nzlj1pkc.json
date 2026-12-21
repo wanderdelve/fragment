@@ -4,7 +4,7 @@
   "level": 7,
   "zone": "4j6yua1h",
   "giver": "i7epj95h",
-  "requiredLevel": 6,
+  "requiredLevel": 7,
   "text": {
     "offer": "I know where my boots are. I told Greta a bear took them, but there aren't any bears. I went in the forest cave, on a dare, and something with a lot of legs came round the corner, and I ran right out of them. Please don't tell her. She made them.",
     "summary": "Find Wilf's boots in the forest cave.",
@@ -55,6 +55,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:23Z"
+    "at": "2026-12-21T12:06:47Z"
   }
 }

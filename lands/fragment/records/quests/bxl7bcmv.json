@@ -3,11 +3,11 @@
   "name": "Wanted: Trogs",
   "level": 8,
   "zone": "4j6yua1h",
-  "requiredLevel": 7,
+  "requiredLevel": 8,
   "text": {
-    "offer": "WANTED, or rather, NOT WANTED. Trogs. They have come up from below as far as the old seals, and they throw things. Eight of the ones with clubs and four of the ones with rocks would be a start. Below the old mine, in the deeps. Do not go alone. (You will be alone. Sorry. C. Wray.)",
-    "summary": "Kill 8 trog bashers and 4 trog rockthrowers in the deeps, then see Constance Wray.",
-    "done": "All twelve? I'd put a line through it, but there's always more trogs. I'll put a line through twelve of them."
+    "offer": "WANTED, or rather, NOT WANTED. Trogs. They have come up from below as far as the old seals, and they throw things. Twelve of the ones with clubs and four of the ones with rocks would be a start. Below the old mine, in the deeps. Do not go alone. (You will be alone. Sorry. C. Wray.)",
+    "summary": "Kill 12 trog bashers and 4 trog rockthrowers in the deeps, then see Constance Wray.",
+    "done": "All sixteen? I would put a line through it, but there are always more trogs. I will put a line through sixteen of them."
   },
   "giverObject": "objgr83n",
   "turnIn": "apcqmt0r",
@@ -31,7 +31,7 @@
     {
       "id": "a",
       "kill": "stock-gameplay:trog-basher",
-      "count": 8,
+      "count": 12,
       "text": "Trog bashers killed",
       "mapAreas": [
         [
@@ -59,6 +59,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:25Z"
+    "at": "2026-12-21T12:07:29Z"
   }
 }

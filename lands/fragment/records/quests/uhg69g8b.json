@@ -4,7 +4,7 @@
   "level": 5,
   "zone": "4j6yua1h",
   "giver": "vpbh56xi",
-  "requiredLevel": 4,
+  "requiredLevel": 5,
   "text": {
     "offer": "You'll like this. There's something dead on the north shore, right under the mountain, and it's bigger than a cow. It's bigger than the inn! Bones, mostly. There are vultures on it, and they've no business being choosy. Shoo them off for good, four of them, and bring me a bit of it. I want to know where its knees went.",
     "summary": "Kill 4 vultures at the Ribs, on the north shore, and bring a piece of the bone to Avice Speight.",
@@ -86,6 +86,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:14Z"
+    "at": "2026-12-21T12:06:51Z"
   }
 }

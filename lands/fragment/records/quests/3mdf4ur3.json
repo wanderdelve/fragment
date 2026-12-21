@@ -4,7 +4,7 @@
   "level": 9,
   "zone": "4j6yua1h",
   "giver": "i07nmwmt",
-  "requiredLevel": 8,
+  "requiredLevel": 9,
   "text": {
     "offer": "The last one I liked. Corin. He sat just there, and had two bowls of soup. Tom says he's seen him, down in the deeps, where the coffins are. Walking. I don't want him walking. Would you see him to bed?",
     "summary": "Lay Corin Ashdown to rest, in the deeps.",
@@ -46,6 +46,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:17Z"
+    "at": "2026-12-21T12:06:45Z"
   }
 }

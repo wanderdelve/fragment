@@ -4,7 +4,7 @@
   "level": 5,
   "zone": "4j6yua1h",
   "giver": "giqarnm9",
-  "requiredLevel": 4,
+  "requiredLevel": 5,
   "text": {
     "offer": "I had seven sheep. It's five, and it wasn't the fence. I followed the marks across the stream and past the hill, all the way to the west slopes, and there's a den under some rocks. I'm a herder. I turned round. You might not need to. Six of them. Avice doesn't know which two. Don't say.",
     "summary": "Kill 6 wolves at the Wolves' Den, on the west slopes.",
@@ -59,6 +59,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:16Z"
+    "at": "2026-12-21T12:06:45Z"
   }
 }

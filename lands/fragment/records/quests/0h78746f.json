@@ -1,0 +1,23 @@
+{
+  "id": "0h78746f",
+  "name": "Across the Bridge",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Now go and see Constance Wray at the Guild, north side of the square. She keeps a list of everybody who turns up, and she'll want you on it. Tell her I sent you, or she'll make you wait.",
+    "summary": "Find Constance Wray at the Adventurer's Guild, on the north side of the square.",
+    "done": "Harl sent you? Then you can hold a sword the right way up. Sit down before you fall down. I've a slip to fill in."
+  },
+  "after": ["2qv9ney0", "a069ewcc"],
+  "turnIn": "apcqmt0r",
+  "rewards": {
+    "xpScale": 0.25
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:35Z"
+  }
+}

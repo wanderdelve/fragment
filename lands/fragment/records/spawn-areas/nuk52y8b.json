@@ -1,0 +1,23 @@
+{
+  "id": "nuk52y8b",
+  "name": "Arrival meadow boars, east",
+  "points": [
+    [720.0, -520.0],
+    [940.0, -500.0],
+    [930.0, -260.0],
+    [740.0, -290.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-gameplay:boar",
+      "density": 30.0,
+      "levels": [1, 1],
+      "respawn": 120.0,
+      "wander": 20.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:32Z"
+  }
+}

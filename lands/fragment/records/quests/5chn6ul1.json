@@ -4,7 +4,7 @@
   "level": 9,
   "zone": "4j6yua1h",
   "giver": "152brcmw",
-  "requiredLevel": 8,
+  "requiredLevel": 9,
   "text": {
     "offer": "I've decided to tell them. The tunnel, the crates, the taxes that weren't quite paid to a county that isn't quite there. They trusted me, and they ought to know. Only I can't. I got as far as the fountain. Would you? Constance, and Bess, and poor Dorcas. Break it gently.",
     "summary": "Break the news about the mayor to Constance, Bess and Dorcas.",
@@ -18,7 +18,8 @@
         "item": "stock-gameplay:lined-cloak",
         "count": 1
       }
-    ]
+    ],
+    "xpScale": 0.25
   },
   "objectives": [
     {
@@ -42,6 +43,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:31Z"
+    "at": "2026-12-21T12:06:51Z"
   }
 }

@@ -4,7 +4,7 @@
   "level": 4,
   "zone": "4j6yua1h",
   "giver": "sybsw2p3",
-  "requiredLevel": 3,
+  "requiredLevel": 4,
   "text": {
     "offer": "I've run out of sails. There are spiders in the west wood, and it's lovely strong thread, if you don't think about it. There's a hollow there where they hang it between the dead trees, all ready. Could you bring me eight bundles? I'll wash them. I'll wash them twice.",
     "summary": "Bring 8 bundles of wood spider silk from Silk Hollow, or the west wood round it, to Linnet Shaw.",
@@ -46,8 +46,9 @@
       ]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:06Z"
+    "at": "2026-12-21T12:06:48Z"
   }
 }

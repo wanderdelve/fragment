@@ -4,7 +4,7 @@
   "level": 3,
   "zone": "4j6yua1h",
   "giver": "on7tcky0",
-  "requiredLevel": 2,
+  "requiredLevel": 3,
   "text": {
     "offer": "Why has the mayor got two books for his sums? One's on his desk and one's under it. I asked Mum, and she said to go and play. You're a grown-up. Ask Bess, and Dorcas, and Mum again. They have to tell you.",
     "summary": "Ask Bess, Dorcas and Sibyl why the mayor has two sets of books.",
@@ -31,8 +31,12 @@
       "doneText": "\"He's a dear man, and it's a lovely day, so go and play,\" says Sibyl. \"Both of you.\""
     }
   ],
+  "after": ["gz8rk7ue"],
+  "rewards": {
+    "xpScale": 0.25
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:31Z"
+    "at": "2026-12-21T12:06:46Z"
   }
 }

@@ -4,7 +4,7 @@
   "level": 8,
   "zone": "4j6yua1h",
   "giver": "bzgajwxg",
-  "requiredLevel": 7,
+  "requiredLevel": 8,
   "text": {
     "offer": "The mushrooms at the bottom of the forest cave give off light. I labelled one GLOWS. By the evening it had stopped, so I labelled it DOESN'T, and it started again. I would like six more, from the very lowest rooms, and I'd like a word with them.",
     "summary": "Gather 6 glowing mushrooms from the lowest rooms of the forest cave.",
@@ -119,6 +119,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:24Z"
+    "at": "2026-12-21T12:06:52Z"
   }
 }

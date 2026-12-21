@@ -4,7 +4,7 @@
   "level": 4,
   "zone": "4j6yua1h",
   "giver": "ii5yg77v",
-  "requiredLevel": 3,
+  "requiredLevel": 4,
   "text": {
     "offer": "I went and looked. South, past the wolves, where the trees get big. They stand on two legs. They've got teeth like a saw and they hunt together. I haven't got a word for them. Nobody here has. Six. And they've made nests. Go close enough to see if there's eggs. Be careful.",
     "summary": "Kill 6 red raptors in the far wood, and look at their three nests.",
@@ -61,6 +61,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:08Z"
+    "at": "2026-12-21T12:06:50Z"
   }
 }

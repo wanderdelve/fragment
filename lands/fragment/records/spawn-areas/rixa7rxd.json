@@ -1,0 +1,23 @@
+{
+  "id": "rixa7rxd",
+  "name": "Arrival meadow boars, west",
+  "points": [
+    [470.0, -520.0],
+    [600.0, -520.0],
+    [600.0, -300.0],
+    [490.0, -250.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-gameplay:boar",
+      "density": 30.0,
+      "levels": [1, 1],
+      "respawn": 120.0,
+      "wander": 20.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:32Z"
+  }
+}

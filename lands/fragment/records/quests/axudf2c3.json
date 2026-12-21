@@ -4,7 +4,7 @@
   "level": 2,
   "zone": "4j6yua1h",
   "giver": "odrofi2l",
-  "requiredLevel": 1,
+  "requiredLevel": 2,
   "text": {
     "offer": "There's a rota for the beacon, and Wednesday's me. I measured the ladder on that tower myself, and now I can't stop thinking about the ninth rung. Would you go? It's on the north head of the cove. Put the oil on the logs, put the logs on the fire. If there's anyone out there, they'll want to see it's kept up.",
     "summary": "Take the lamp oil to the Beacon, on the north head of the cove, and feed the fire.",
@@ -55,8 +55,9 @@
       "id": "a"
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:11Z"
+    "at": "2026-12-21T12:06:50Z"
   }
 }

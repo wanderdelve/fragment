@@ -1,0 +1,9 @@
+{
+  "id": "frbranch",
+  "name": "Dry Branch",
+  "quality": "common",
+  "itemLevel": 1,
+  "description": "If it bends, it won't burn.",
+  "stack": 20,
+  "icon": "root-tip"
+}

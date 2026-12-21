@@ -4,7 +4,7 @@
   "level": 2,
   "zone": "4j6yua1h",
   "giver": "ii5yg77v",
-  "requiredLevel": 1,
+  "requiredLevel": 2,
   "text": {
     "offer": "Three sets of tracks. South, where the wood starts. I know every foot on this island, and I don't know those. Look at them. Tell me what you see. Don't follow them.",
     "summary": "Look at the three sets of strange tracks at the edge of the wood.",
@@ -58,8 +58,9 @@
       ]
     }
   ],
+  "after": ["a069ewcc"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:27Z"
+    "at": "2026-12-21T12:06:52Z"
   }
 }

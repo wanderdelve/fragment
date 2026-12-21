@@ -3,7 +3,7 @@
   "name": "Wanted: Goblin Chief",
   "level": 8,
   "zone": "4j6yua1h",
-  "requiredLevel": 7,
+  "requiredLevel": 8,
   "text": {
     "offer": "WANTED. Chief Gristle, of the goblins in the mountain cave. For theft (medicine, a goat, one weathervane) and for shouting off the mountain at night. He's bigger than the others and stands at the back. See Constance Wray for the reward. Please also bring back the weathervane.",
     "summary": "Kill Chief Gristle in the goblins' camp in the mountain cave, then see Constance Wray.",
@@ -52,6 +52,6 @@
   "after": ["hq163qmh"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:19Z"
+    "at": "2026-12-21T12:06:44Z"
   }
 }

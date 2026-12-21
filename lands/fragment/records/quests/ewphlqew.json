@@ -4,7 +4,7 @@
   "level": 7,
   "zone": "4j6yua1h",
   "giver": "i07nmwmt",
-  "requiredLevel": 6,
+  "requiredLevel": 7,
   "text": {
     "offer": "The second was a careful one. Took a lantern, and took oil, and told me when they'd be back. They went in at the forest cliff. I've left the lantern out of the grave, there's a place for it. It's spiders in there, so wrap up.",
     "summary": "Find the second adventurer's lantern in the forest cave.",
@@ -60,6 +60,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:16Z"
+    "at": "2026-12-21T12:06:45Z"
   }
 }

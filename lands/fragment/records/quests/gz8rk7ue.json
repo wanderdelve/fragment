@@ -1,0 +1,43 @@
+{
+  "id": "gz8rk7ue",
+  "name": "The Rounds",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "t0o0nqrv",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "Constance's slip says you're to be shown round, and nobody else has the time. The mayor first, upriver, or he'll sulk. Then Piers Loam at the farm and Greta Holloway at the tannery. Finish with Marta Garrick at the smithy. Those are the ones with work. Tell them Bess sent you.",
+    "summary": "Meet Lambert Goss, Piers Loam and Greta Holloway, then find Marta Garrick at the smithy.",
+    "waiting": "Marta's at the smithy. Follow the noise.",
+    "done": "Bess sent you round? Then you've met the mayor, so I won't ask how that went. Good. I've work, when you're ready for it."
+  },
+  "after": ["4afxh13i"],
+  "turnIn": "wvdsha2i",
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "objectives": [
+    {
+      "talk": "152brcmw",
+      "text": "Meet the mayor, Lambert Goss",
+      "doneText": "The mayor shakes your hand for a little too long, and tells you the town is in very good hands.",
+      "id": "a"
+    },
+    {
+      "talk": "jeqmkk3x",
+      "text": "Meet Piers Loam at the farm",
+      "doneText": "Piers looks you up and down, says \"Boots,\" approvingly, and goes back to his fence.",
+      "id": "b"
+    },
+    {
+      "talk": "c9etmsdb",
+      "text": "Meet Greta Holloway at the tannery",
+      "doneText": "Greta says she can always use hides, and asks you to wipe your feet.",
+      "id": "c"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:37Z"
+  }
+}

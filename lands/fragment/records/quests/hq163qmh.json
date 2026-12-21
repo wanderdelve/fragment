@@ -4,7 +4,7 @@
   "level": 6,
   "zone": "4j6yua1h",
   "giver": "apcqmt0r",
-  "requiredLevel": 5,
+  "requiredLevel": 6,
   "text": {
     "offer": "There's a light on the mountain, high up on the seaward side, and it goes out whenever anyone on the island lights another. That's a lookout, and it's looking at us. Goblins, I expect. They've been very well informed about our medicine. Go up and pull it down. All of it. I'd like one night without being counted.",
     "summary": "Pull down the goblins' lookout by the high cave, and kill 4 of the goblins there.",
@@ -66,6 +66,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:18Z"
+    "at": "2026-12-21T12:06:49Z"
   }
 }

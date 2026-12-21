@@ -4,7 +4,7 @@
   "level": 3,
   "zone": "4j6yua1h",
   "giver": "bzgajwxg",
-  "requiredLevel": 2,
+  "requiredLevel": 3,
   "text": {
     "offer": "The seaweed's different. I have labelled eleven kinds, and there are more on the north beach, past the mouth of the stream. Six samples, please. There are snakes lying in it. The snakes are banded red and yellow, so consider them labelled.",
     "summary": "Gather 6 samples of seaweed from the north beach.",
@@ -93,8 +93,9 @@
       "mapAreas": ["pool:weed"]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:29Z"
+    "at": "2026-12-21T12:06:50Z"
   }
 }

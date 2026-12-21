@@ -4,7 +4,7 @@
   "level": 6,
   "zone": "4j6yua1h",
   "giver": "e5rvukow",
-  "requiredLevel": 5,
+  "requiredLevel": 6,
   "text": {
     "offer": "Flowers and fish. They think my pumps are gods! There's a big one who runs the place. Stands on the balcony and shouts, Marta says, exactly like the last foreman. While he's there they'll never leave my pumps alone. See to him.",
     "summary": "Kill Foreman Skitch in the balcony hall of the old mine.",
@@ -52,6 +52,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:11Z"
+    "at": "2026-12-21T12:06:50Z"
   }
 }

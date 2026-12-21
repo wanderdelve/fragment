@@ -1,0 +1,14 @@
+{
+  "id": "ik33fsj1",
+  "creature": "stock-gameplay:boar",
+  "at": [897.6, null, -460.8],
+  "yaw": 330.0,
+  "levels": [1, 1],
+  "respawn": 120.0,
+  "wander": 20.0,
+  "spawnArea": "nuk52y8b",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:32Z"
+  }
+}

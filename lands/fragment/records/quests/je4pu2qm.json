@@ -4,7 +4,7 @@
   "level": 3,
   "zone": "4j6yua1h",
   "giver": "mrqekw43",
-  "requiredLevel": 2,
+  "requiredLevel": 3,
   "text": {
     "offer": "I look for a sail every morning. It's only habit. Then there was one. On the sand, past the stream's mouth, and it hadn't come in on any tide. It's half a ship. It's cut like cheese. Davy says leave it. I want to know her name. There'll be a board, off the stern.",
     "summary": "Find the name board of the Half Ship, on the north beach, and take it to Morwenna Pascoe.",
@@ -64,8 +64,9 @@
       "id": "a"
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:13Z"
+    "at": "2026-12-21T12:06:53Z"
   }
 }

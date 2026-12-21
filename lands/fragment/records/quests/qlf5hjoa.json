@@ -4,7 +4,7 @@
   "level": 9,
   "zone": "4j6yua1h",
   "giver": "152brcmw",
-  "requiredLevel": 8,
+  "requiredLevel": 9,
   "text": {
     "offer": "It isn't rats. It's never been rats. It comes to the bottom of the stairs at night and it KNOCKS, three times, very politely, and I think it wants the crates back. I can't have it knocking. I'm the mayor. Would you answer it?",
     "summary": "Kill the Knocker, in the tunnel under the mayor's cellar.",
@@ -52,6 +52,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:29Z"
+    "at": "2026-12-21T12:06:53Z"
   }
 }

@@ -4,7 +4,7 @@
   "level": 6,
   "zone": "4j6yua1h",
   "giver": "ii5yg77v",
-  "requiredLevel": 5,
+  "requiredLevel": 6,
   "text": {
     "offer": "Found her. There's a nest on the hill, right above the forest cliff. She's half as big again as the rest, and they go where she goes. Finish her and the others will scatter. I'd come. Somebody has to mind the bell.",
     "summary": "Kill Old Two-Toes at her nest above the forest cliff.",
@@ -52,6 +52,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:36Z"
+    "at": "2026-12-21T12:06:48Z"
   }
 }

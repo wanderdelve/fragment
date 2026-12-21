@@ -1,7 +1,7 @@
 {
   "id": "gf3w3vke",
   "name": "A Second Set of Books",
-  "level": 9,
+  "level": 8,
   "zone": "4j6yua1h",
   "giver": "152brcmw",
   "requiredLevel": 8,
@@ -60,6 +60,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:28Z"
+    "at": "2026-12-21T12:06:44Z"
   }
 }

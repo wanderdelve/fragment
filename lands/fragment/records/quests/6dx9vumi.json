@@ -5,15 +5,18 @@
   "zone": "4j6yua1h",
   "requiredLevel": 1,
   "text": {
-    "offer": "WELCOME TO LAST LIGHT. (The old signs say Ironweald. We're getting to them.) IF YOU HAVE JUST ARRIVED: You are not the first. Don't panic. Cross the bridge and ask for Constance Wray at the Adventurer's Guild, just past the first houses. If you have arrived before, please say so, because we'd like to know how.",
-    "summary": "Cross the bridge and find Constance Wray at the Adventurer's Guild.",
-    "done": "Another one. Good. No, good! Sit down before you fall down. Did it flash? It usually flashes."
+    "offer": "NEW HERE? You're not the first! Talk to Harl in the square. It's dangerous out there, and we need you!",
+    "summary": "Find Harl Wickett in the square, over the bridge.",
+    "done": "Another one. Did it flash? It usually flashes. Right. Before anybody puts you to work, let's see you can look after yourself."
   },
   "giverObject": "objncpm6",
-  "turnIn": "apcqmt0r",
+  "turnIn": "ii5yg77v",
+  "rewards": {
+    "xpScale": 0.25
+  },
   "objectives": [],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T11:19:04Z"
+    "at": "2026-12-21T12:06:32Z"
   }
 }

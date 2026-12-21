@@ -4,7 +4,7 @@
   "level": 8,
   "zone": "4j6yua1h",
   "giver": "152brcmw",
-  "requiredLevel": 7,
+  "requiredLevel": 8,
   "text": {
     "offer": "Suppose there were a tunnel. I'm not saying there's a tunnel. But suppose there were, behind a bookcase, say, and suppose five crates of something had been left in it by somebody very sensible, who then heard a noise. If you were to bring them up, quietly, that person would be so grateful.",
     "summary": "Bring up 5 hypothetical crates from the tunnel under the mayor's cellar.",
@@ -96,6 +96,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:27Z"
+    "at": "2026-12-21T12:06:49Z"
   }
 }

@@ -4,7 +4,7 @@
   "level": 4,
   "zone": "4j6yua1h",
   "giver": "60obq48g",
-  "requiredLevel": 3,
+  "requiredLevel": 4,
   "text": {
     "offer": "There's a hum beneath this island. I've put three rods in the ground: one west by the spring, one south in the wood, and one north-east, in the middle of the Listening Stones. Nobody remembers those stones being there before. Strike each one, and listen. I'd go myself, but I'd only hear what I wanted to.",
     "summary": "Strike Ambrose's three tuning rods, and listen.",
@@ -58,8 +58,9 @@
       ]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:06Z"
+    "at": "2026-12-21T12:06:53Z"
   }
 }

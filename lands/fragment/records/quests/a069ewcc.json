@@ -1,0 +1,107 @@
+{
+  "id": "a069ewcc",
+  "name": "Something to Burn",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "That bell's no use at night past the stream. There's a fire pan on the bridge for when it rings after dark, and it's empty. Bring me dry branches from the meadow. If the boars come at you while you're bent over, don't let them.",
+    "summary": "Gather 6 dry branches and kill 4 boars in the meadow over the stream, for Harl Wickett in the square.",
+    "waiting": "Dry, I said. If it bends, it won't burn.",
+    "done": "That'll see us through a week of bad nights. Let's hope it's a quiet week."
+  },
+  "after": ["6dx9vumi"],
+  "objectPools": [
+    {
+      "id": "branch",
+      "type": "stock-objects:bwood008",
+      "spots": [
+        {
+          "at": [520, -430],
+          "yaw": 0.0,
+          "scale": 1
+        },
+        {
+          "at": [560, -490],
+          "yaw": 1.7,
+          "scale": 1
+        },
+        {
+          "at": [500, -330],
+          "yaw": 3.4,
+          "scale": 1
+        },
+        {
+          "at": [780, -470],
+          "yaw": 5.1,
+          "scale": 1
+        },
+        {
+          "at": [860, -410],
+          "yaw": 0.6,
+          "scale": 1
+        },
+        {
+          "at": [890, -320],
+          "yaw": 2.3,
+          "scale": 1
+        },
+        {
+          "at": [820, -280],
+          "yaw": 4.0,
+          "scale": 1
+        },
+        {
+          "at": [560, -370],
+          "yaw": 5.7,
+          "scale": 1
+        },
+        {
+          "at": [900, -470],
+          "yaw": 1.2,
+          "scale": 1
+        },
+        {
+          "at": [470, -470],
+          "yaw": 2.9,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "bring": "frbranch",
+      "count": 6,
+      "text": "Dry branches",
+      "drops": [
+        {
+          "pool": "branch",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "mapAreas": ["pool:branch"],
+      "id": "a"
+    },
+    {
+      "kill": "stock-gameplay:boar",
+      "count": 4,
+      "text": "Boars",
+      "mapAreas": [
+        [
+          [470, -520],
+          [940, -520],
+          [940, -250],
+          [470, -250]
+        ]
+      ],
+      "id": "b"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:35Z"
+  }
+}

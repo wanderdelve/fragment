@@ -4,7 +4,7 @@
   "level": 7,
   "zone": "4j6yua1h",
   "giver": "ergoke2q",
-  "requiredLevel": 6,
+  "requiredLevel": 7,
   "text": {
     "offer": "There's RATS in the cellar. That's all it is, at night. Rats, I say to the master, very large ones, and he says yes, Dorcas, RATS, and we both say it towards the cellar door. I keep it locked, on account of the rats. Say you'll do eight of them and I'll have it open for you. There really are some. And if you hear knocking, it's rats.",
     "summary": "Kill 8 giant rats in the cellar of the mayor's house.",
@@ -48,6 +48,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T14:33:56Z"
+    "at": "2026-12-21T12:06:46Z"
   }
 }

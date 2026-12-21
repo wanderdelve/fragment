@@ -1,0 +1,35 @@
+{
+  "id": "2qv9ney0",
+  "name": "Off the Path",
+  "level": 1,
+  "zone": "4j6yua1h",
+  "giver": "ii5yg77v",
+  "requiredLevel": 1,
+  "text": {
+    "offer": "The boars got bold once the roads went. They're in that meadow you came through, rooting up the verge where people walk. Thin them out. Eight should teach the rest some manners.",
+    "summary": "Kill 8 boars in the meadow over the stream, then go back to Harl Wickett in the square.",
+    "waiting": "Still squealing out there, are they?",
+    "done": "You'll do. The ones further out are bigger, mind."
+  },
+  "after": ["6dx9vumi"],
+  "objectives": [
+    {
+      "kill": "stock-gameplay:boar",
+      "count": 8,
+      "text": "Boars",
+      "mapAreas": [
+        [
+          [470, -520],
+          [940, -520],
+          [940, -250],
+          [470, -250]
+        ]
+      ],
+      "id": "a"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:33Z"
+  }
+}

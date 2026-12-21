@@ -4,7 +4,7 @@
   "level": 7,
   "zone": "4j6yua1h",
   "giver": "60obq48g",
-  "requiredLevel": 6,
+  "requiredLevel": 7,
   "text": {
     "offer": "It's beneath us. So I had a rod carried as far down the mountain cave as anyone would go. They put it in the lowest room, and ran. Would you strike it? I need to know if it's louder down there, or only nearer. They aren't the same thing.",
     "summary": "Strike the tuning rod in the lowest room of the mountain cave.",
@@ -50,6 +50,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:20Z"
+    "at": "2026-12-21T12:06:48Z"
   }
 }

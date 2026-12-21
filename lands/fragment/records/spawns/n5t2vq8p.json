@@ -1,0 +1,14 @@
+{
+  "id": "n5t2vq8p",
+  "creature": "stock-gameplay:boar",
+  "at": [529.9, null, -323.3],
+  "yaw": 32.0,
+  "levels": [1, 1],
+  "respawn": 120.0,
+  "wander": 20.0,
+  "spawnArea": "rixa7rxd",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-21T12:06:32Z"
+  }
+}

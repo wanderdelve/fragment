@@ -4,7 +4,7 @@
   "level": 2,
   "zone": "4j6yua1h",
   "giver": "yy3e3mb7",
-  "requiredLevel": 1,
+  "requiredLevel": 2,
   "text": {
     "offer": "It's a copper to look at my map. It's the best map in the world, because it's the only one. But there's three bits I'm not allowed to go to. You're allowed anywhere. Go and look at them for me, and I'll pay you. Just this once.",
     "summary": "Look at the spring, the burned house and the edge of the wood for Kit.",
@@ -39,8 +39,9 @@
       "mapAreas": ["yaxt9nky"]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:22Z"
+    "at": "2026-12-21T12:06:53Z"
   }
 }

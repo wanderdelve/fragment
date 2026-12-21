@@ -1835,6 +1835,7 @@
 {"kind":"stock-objects:b077sbp9","at":[749.0,22.25,643.25],"turn":84.375,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0sgk1od","at":[761.25,32.25,643.25],"turn":270.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0o08xk2","at":[604.5,19.25,644.5],"turn":270.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:b1bs2mzc","at":[737.5,45.25,645.0],"turn":270.0,"scale":1.0,"byHand":true,"id":"objp0r9i","settings":{"label":"A blanket box under the eaves","secret":true,"text":"Under the blankets, a bundle of letters to Mrs. J. Merriday, Carrow Street, each folded ready and never sent. The newest says: Stuck one more night. They tell me the road's gone, which is nonsense. Kiss the girls for me. Home Thursday.","loot":{"refill":"never","items":[{"item":"stock-gameplay:drawstring-pouch"}]}}}
 {"kind":"stock-objects:bhome011","at":[589.75,19.25,646.0],"turn":95.625,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0i1ucon","at":[592.0,19.25,646.0],"turn":90.0,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b19pv889","at":[592.0,22.25,646.0],"turn":61.875,"scale":1.0,"byHand":true}

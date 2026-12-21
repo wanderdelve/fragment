@@ -4,7 +4,7 @@
   "level": 2,
   "zone": "4j6yua1h",
   "giver": "giqarnm9",
-  "requiredLevel": 1,
+  "requiredLevel": 2,
   "text": {
     "offer": "Three sheep over the fence. I've told Avice not to name them, because of what sheep are for, so I can only tell you what they're called. Gerald, Duchess and Mrs. Pennyfold. They'll be somewhere in the east meadow. Have a word with them. They know the way home. They just like to be asked.",
     "summary": "Find Gerald, Duchess and Mrs. Pennyfold in the east meadow, and send them back to the Sheepfold.",
@@ -68,8 +68,9 @@
       "id": "c"
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:11Z"
+    "at": "2026-12-21T12:06:47Z"
   }
 }

@@ -4,7 +4,7 @@
   "level": 5,
   "zone": "4j6yua1h",
   "giver": "i07nmwmt",
-  "requiredLevel": 4,
+  "requiredLevel": 5,
   "text": {
     "offer": "There were three before you who didn't come back. I dug each of them a grave, because it seemed wrong not to, and I put nobody in it, because there was nobody. I've not even got names for the stones. The first went into the mine. They'd a pack with them. See if it's still there.",
     "summary": "Find the first adventurer's pack, in the front rooms of the old mine.",
@@ -60,6 +60,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:15Z"
+    "at": "2026-12-21T12:06:48Z"
   }
 }

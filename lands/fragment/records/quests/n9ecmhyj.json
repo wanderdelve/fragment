@@ -4,7 +4,7 @@
   "level": 4,
   "zone": "4j6yua1h",
   "giver": "5f5flb9s",
-  "requiredLevel": 3,
+  "requiredLevel": 4,
   "text": {
     "offer": "You'll have seen it on the way to the hill, the little pale one that turns its back on you. I've called it sulkwort. Piers says that's unkind. I'd like eight, and do say sorry when you pick them. I think it helps.",
     "summary": "Gather 8 sulkwort from the open wood north of the forest cliff.",
@@ -110,8 +110,9 @@
       "mapAreas": ["pool:sulk"]
     }
   ],
+  "after": ["gz8rk7ue"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:32Z"
+    "at": "2026-12-21T12:06:49Z"
   }
 }
