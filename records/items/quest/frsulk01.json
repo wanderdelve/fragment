@@ -6,8 +6,9 @@
   "description": "It turned away when it was picked.",
   "stack": 20,
   "icon": "leaf-swirl",
+  "iconColors": ["#98a8c8"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:18Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

@@ -6,8 +6,9 @@
   "description": "One spare shirt, one letter, not sent.",
   "stack": 1,
   "icon": "backpack",
+  "iconColors": ["#b09878"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:05Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Light for its size, and it was never from anything in these waters.",
   "stack": 1,
-  "icon": "bird-claw",
+  "icon": "broken-bone",
+  "iconColors": ["#f0e8d8"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:04Z"
+    "at": "2026-12-21T16:56:38Z"
   }
 }

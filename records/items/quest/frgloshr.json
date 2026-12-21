@@ -6,8 +6,9 @@
   "description": "Bright enough to read the label by, once it has one.",
   "stack": 20,
   "icon": "mushroom-gills",
+  "iconColors": ["#a8f4e0", "#60c0f0"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:06Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

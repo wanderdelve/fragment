@@ -6,8 +6,9 @@
   "description": "Laced together, as if they were meant to be carried.",
   "stack": 1,
   "icon": "boots",
+  "iconColors": ["#a88058"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:06Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

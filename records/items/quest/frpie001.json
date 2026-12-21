@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Egg. They are all egg.",
   "stack": 1,
-  "icon": "meat",
+  "icon": "pie-slice",
+  "iconColors": ["#f0c070"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:17Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

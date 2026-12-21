@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Salt on the skin, and very sweet under it.",
   "stack": 20,
-  "icon": "root-tip",
+  "icon": "pear",
+  "iconColors": ["#e85a4a", "#c8d060"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:04Z"
+    "at": "2026-12-21T16:56:38Z"
   }
 }

@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Ripped by something with two long claws.",
   "stack": 20,
-  "icon": "animal-hide",
+  "icon": "hide-scrap",
+  "iconColors": ["#b0a8a8"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:17Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

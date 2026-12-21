@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Barnaby Hurst has written BEACON ONLY on it, twice.",
   "stack": 1,
-  "icon": "stone-sphere",
+  "icon": "square-bottle",
+  "iconColors": ["#e8b850"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:03Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

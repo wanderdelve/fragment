@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Thick, and full of parsnip.",
   "stack": 20,
-  "icon": "animal-hide",
+  "icon": "shaggy-hide",
+  "iconColors": ["#a88a68", "#6a5a40"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:17Z"
+    "at": "2026-12-21T16:56:38Z"
   }
 }

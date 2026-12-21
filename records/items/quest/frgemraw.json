@@ -6,8 +6,9 @@
   "description": "Chewed at one corner.",
   "stack": 20,
   "icon": "emerald",
+  "iconColors": ["#80e0a0"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:05Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

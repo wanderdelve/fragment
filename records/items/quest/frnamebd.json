@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "It reads PATIENT MARGARET, as far as the cut.",
   "stack": 1,
-  "icon": "rock",
+  "icon": "wall-plaque",
+  "iconColors": ["#c8a070"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:03Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

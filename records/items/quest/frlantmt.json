@@ -6,8 +6,9 @@
   "description": "It was turned down low, to save the oil.",
   "stack": 1,
   "icon": "candle-holder",
+  "iconColors": ["#f8d870"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:06Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

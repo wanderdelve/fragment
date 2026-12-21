@@ -6,8 +6,9 @@
   "description": "You could read it. You were asked not to.",
   "stack": 1,
   "icon": "open-book",
+  "iconColors": ["#d0a880"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T13:43:06Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }

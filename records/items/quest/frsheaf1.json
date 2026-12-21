@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "Cut a little early. Everything is, this year.",
   "stack": 20,
-  "icon": "high-grass",
+  "icon": "wheat",
+  "iconColors": ["#f0d070"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T19:35:03Z"
+    "at": "2026-12-21T16:56:40Z"
   }
 }

@@ -5,9 +5,10 @@
   "itemLevel": 5,
   "description": "It does look a bit like a very large chicken.",
   "stack": 20,
-  "icon": "meat",
+  "icon": "ham-shank",
+  "iconColors": ["#e8a080"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-20T01:58:18Z"
+    "at": "2026-12-21T16:56:39Z"
   }
 }
