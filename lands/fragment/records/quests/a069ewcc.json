@@ -6,10 +6,10 @@
   "giver": "ii5yg77v",
   "requiredLevel": 1,
   "text": {
-    "offer": "That bell's no use at night past the stream. There's a fire pan on the bridge for when it rings after dark, and it's empty. Bring me dry branches from the meadow. If the boars come at you while you're bent over, don't let them.",
-    "summary": "Gather 6 dry branches and kill 4 boars in the meadow over the stream, for Harl Wickett in the square.",
+    "offer": "That bell's no use at night past the stream. There's a fire pan on the bridge for when it rings after dark, and it's empty. Bring me dry branches from the meadow. And whoever sits up with it gets hungry, so bring some boar back with you. The boars won't mind. Well, they will.",
+    "summary": "Gather 6 dry branches and 4 cuts of boar meat in the meadow over the stream, for Harl Wickett in the square.",
     "waiting": "Dry, I said. If it bends, it won't burn.",
-    "done": "That'll see us through a week of bad nights. Let's hope it's a quiet week."
+    "done": "Wood for the pan and supper for the watch. That'll see us through a week of bad nights. Let's hope it's a quiet week."
   },
   "after": ["6dx9vumi"],
   "objectPools": [
@@ -86,9 +86,16 @@
       "id": "a"
     },
     {
-      "kill": "stock-gameplay:boar",
+      "id": "b",
+      "bring": "frboarmt",
       "count": 4,
-      "text": "Boars",
+      "text": "Boar meat",
+      "drops": [
+        {
+          "creature": "stock-gameplay:boar",
+          "chance": 0.6
+        }
+      ],
       "mapAreas": [
         [
           [470, -520],
@@ -96,12 +103,11 @@
           [940, -250],
           [470, -250]
         ]
-      ],
-      "id": "b"
+      ]
     }
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-21T12:06:35Z"
+    "at": "2026-12-24T23:15:15Z"
   }
 }

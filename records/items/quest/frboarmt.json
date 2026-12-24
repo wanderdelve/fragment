@@ -1,0 +1,14 @@
+{
+  "id": "frboarmt",
+  "name": "Boar Meat",
+  "quality": "common",
+  "itemLevel": 1,
+  "iconColors": ["#c87868"],
+  "description": "Somebody has to sit up with the fire, and they get hungry.",
+  "stack": 20,
+  "icon": "meat",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-24T23:15:06Z"
+  }
+}
