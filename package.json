@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.12",
+  "version": "0.13",
   "format": 1,
   "dependencies": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.2",
-      "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+      "version": "1.4",
+      "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
     },
     {
       "slug": "stock-audio",
