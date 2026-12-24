@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.10",
+  "version": "0.11",
   "format": 1,
   "dependencies": [
     {
