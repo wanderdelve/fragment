@@ -1,0 +1,8 @@
+{
+  "id": "cells-east-wall-hall",
+  "between": ["cells", "east-wall-hall"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

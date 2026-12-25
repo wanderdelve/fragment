@@ -1,0 +1,11 @@
+{
+  "id": "guardhouse",
+  "name": "Guardhouse",
+  "kind": "plain",
+  "encounters": 1,
+  "note": "Beside the gatehouse.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

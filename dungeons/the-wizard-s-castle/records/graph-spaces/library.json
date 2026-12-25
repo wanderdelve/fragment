@@ -1,0 +1,11 @@
+{
+  "id": "library",
+  "name": "Library",
+  "kind": "plain",
+  "encounters": 2,
+  "note": "The tower's first floor.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

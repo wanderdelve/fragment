@@ -1,0 +1,11 @@
+{
+  "id": "study",
+  "name": "Study",
+  "kind": "boss",
+  "encounters": 1,
+  "note": "The imp bound at the top, standing in the way of the smashed painting beside the hearth.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

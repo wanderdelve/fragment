@@ -1,0 +1,11 @@
+{
+  "id": "observatory-s-back-room",
+  "name": "Observatory's back room",
+  "kind": "plain",
+  "encounters": 1,
+  "note": "Down a ladder. Mobs never follow on a ladder, so each back room is its own small fight.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}
