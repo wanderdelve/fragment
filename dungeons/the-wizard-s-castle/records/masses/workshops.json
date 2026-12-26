@@ -1,0 +1,13 @@
+{
+  "id": "workshops",
+  "name": "Workshops",
+  "space": "workshop",
+  "shape": "box",
+  "at": [600.0, 81.0, -604.928],
+  "size": [196.288, 130.144],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

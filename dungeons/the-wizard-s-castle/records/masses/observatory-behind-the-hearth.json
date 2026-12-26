@@ -1,0 +1,13 @@
+{
+  "id": "observatory-behind-the-hearth",
+  "name": "Observatory, behind the hearth",
+  "space": "observatory-s-back-room",
+  "shape": "box",
+  "at": [600.0, 135.0, -704.072],
+  "size": [185.6, 64.144],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

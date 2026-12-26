@@ -1,0 +1,16 @@
+{
+  "id": "barracks-south-barracks-dormitory",
+  "kind": "stairs",
+  "from": {
+    "mass": "barracks-south",
+    "at": [530.0, 0.0, -241.0]
+  },
+  "to": {
+    "mass": "barracks-dormitory",
+    "at": [530.0, 27.0, -273.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

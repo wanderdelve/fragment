@@ -3,11 +3,11 @@
   "name": "Foot of the hidden stair",
   "space": "the-stair-down",
   "shape": "box",
-  "at": [600.0, -75.0, -770.5],
-  "size": [58.0, 93.0],
+  "at": [600.0, -75.0, -771.5],
+  "size": [58.0, 91.0],
   "height": 21.0,
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T00:28:45Z"
+    "at": "2026-12-26T04:48:01Z"
   }
 }

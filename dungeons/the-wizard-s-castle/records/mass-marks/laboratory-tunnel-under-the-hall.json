@@ -1,0 +1,17 @@
+{
+  "id": "laboratory-tunnel-under-the-hall",
+  "kind": "gap",
+  "path": "the-stair-down-laboratory",
+  "from": {
+    "mass": "laboratory",
+    "at": [675.0, -75.0, -473.5]
+  },
+  "to": {
+    "mass": "tunnel-under-the-hall",
+    "at": [675.0, -75.0, -476.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

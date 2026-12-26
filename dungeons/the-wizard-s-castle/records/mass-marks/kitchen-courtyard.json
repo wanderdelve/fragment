@@ -1,0 +1,17 @@
+{
+  "id": "kitchen-courtyard",
+  "kind": "door",
+  "path": "courtyard-kitchens",
+  "from": {
+    "mass": "kitchen",
+    "at": [863.5, 0.0, -225.0]
+  },
+  "to": {
+    "mass": "courtyard",
+    "at": [860.5, 0.0, -225.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

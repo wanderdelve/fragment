@@ -1,0 +1,16 @@
+{
+  "id": "specimen-store-laboratory",
+  "kind": "door",
+  "from": {
+    "mass": "specimen-store",
+    "at": [548.5, -75.0, -312.0]
+  },
+  "to": {
+    "mass": "laboratory",
+    "at": [551.5, -75.0, -312.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

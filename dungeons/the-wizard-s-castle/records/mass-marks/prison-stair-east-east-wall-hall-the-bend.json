@@ -1,0 +1,17 @@
+{
+  "id": "prison-stair-east-east-wall-hall-the-bend",
+  "kind": "stairs",
+  "path": "cells-east-wall-hall",
+  "from": {
+    "mass": "prison-stair-east",
+    "at": [963.0, -21.0, -101.0]
+  },
+  "to": {
+    "mass": "east-wall-hall-the-bend",
+    "at": [963.0, 0.0, -127.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

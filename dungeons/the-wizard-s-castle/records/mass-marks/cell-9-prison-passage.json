@@ -1,0 +1,16 @@
+{
+  "id": "cell-9-prison-passage",
+  "kind": "door",
+  "from": {
+    "mass": "cell-9",
+    "at": [800.0, -21.0, -23.5]
+  },
+  "to": {
+    "mass": "prison-passage",
+    "at": [800.0, -21.0, -26.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

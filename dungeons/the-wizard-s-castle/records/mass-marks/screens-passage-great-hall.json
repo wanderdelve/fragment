@@ -4,14 +4,14 @@
   "path": "kitchens-great-hall",
   "from": {
     "mass": "screens-passage",
-    "at": [801.0, 0.0, -448.0]
+    "at": [801.5, 0.0, -435.0]
   },
   "to": {
     "mass": "great-hall",
-    "at": [799.0, 0.0, -448.0]
+    "at": [798.5, 0.0, -435.0]
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T00:28:46Z"
+    "at": "2026-12-26T04:48:02Z"
   }
 }

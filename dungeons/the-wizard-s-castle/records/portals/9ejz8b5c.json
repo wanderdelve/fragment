@@ -1,13 +1,13 @@
 {
   "id": "9ejz8b5c",
   "name": "wizards-castle",
-  "at": [0.0, 0.0, -3.0],
+  "at": [700.0, 0.0, -4.0],
   "yaw": 3.1415953071795863,
   "width": 8.0,
   "height": 10.0,
   "open": true,
   "$written": {
     "build": "unknown",
-    "at": "2026-12-24T10:57:53Z"
+    "at": "2026-12-26T04:00:14Z"
   }
 }

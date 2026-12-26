@@ -1,0 +1,17 @@
+{
+  "id": "library-gallery-behind-the-hearth-workshops-behind-the-hearth",
+  "kind": "stairs",
+  "path": "workshop-s-back-room-library-s-back-room",
+  "from": {
+    "mass": "library-gallery-behind-the-hearth",
+    "at": [620.0, 54.0, -676.0]
+  },
+  "to": {
+    "mass": "workshops-behind-the-hearth",
+    "at": [644.0, 81.0, -676.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

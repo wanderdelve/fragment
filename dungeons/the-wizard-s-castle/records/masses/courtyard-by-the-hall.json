@@ -1,0 +1,13 @@
+{
+  "id": "courtyard-by-the-hall",
+  "name": "Courtyard, by the hall",
+  "space": "courtyard",
+  "shape": "box",
+  "at": [669.0, 0.0, -372.0],
+  "size": [260.0, 24.0],
+  "height": 60.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

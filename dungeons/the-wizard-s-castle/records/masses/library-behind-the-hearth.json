@@ -1,0 +1,13 @@
+{
+  "id": "library-behind-the-hearth",
+  "name": "Library, behind the hearth",
+  "space": "library-s-back-room",
+  "shape": "box",
+  "at": [600.0, 27.0, -704.072],
+  "size": [185.6, 64.144],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

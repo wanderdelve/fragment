@@ -1,0 +1,13 @@
+{
+  "id": "cell-9",
+  "name": "Cell 9",
+  "space": "cells",
+  "shape": "box",
+  "at": [800.0, -21.0, -10.0],
+  "size": [28.0, 28.0],
+  "height": 18.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

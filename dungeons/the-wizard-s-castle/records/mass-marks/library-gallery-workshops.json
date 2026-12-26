@@ -1,0 +1,17 @@
+{
+  "id": "library-gallery-workshops",
+  "kind": "stairs",
+  "path": "library-workshop",
+  "from": {
+    "mass": "library-gallery",
+    "at": [507.0, 54.0, -622.0]
+  },
+  "to": {
+    "mass": "workshops",
+    "at": [507.0, 81.0, -654.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

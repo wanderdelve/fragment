@@ -3,12 +3,11 @@
   "name": "East wall hall, the bend",
   "space": "east-wall-hall",
   "shape": "box",
-  "at": [955.0, 0.0, -109.0],
-  "size": [28.0, 84.0],
+  "at": [955.0, 0.0, -110.0],
+  "size": [28.0, 78.0],
   "height": 27.0,
-  "note": "Overlaps the hall, so the two are one space.",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T00:28:45Z"
+    "at": "2026-12-26T04:48:01Z"
   }
 }

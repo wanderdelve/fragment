@@ -1,0 +1,16 @@
+{
+  "id": "head-of-the-stair-below-solar-behind-the-hearth",
+  "kind": "gap",
+  "from": {
+    "mass": "head-of-the-stair-below",
+    "at": [600.0, 0.0, -738.644]
+  },
+  "to": {
+    "mass": "solar-behind-the-hearth",
+    "at": [600.0, 0.0, -735.644]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

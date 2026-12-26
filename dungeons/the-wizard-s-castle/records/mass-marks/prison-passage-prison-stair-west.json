@@ -1,0 +1,16 @@
+{
+  "id": "prison-passage-prison-stair-west",
+  "kind": "gap",
+  "from": {
+    "mass": "prison-passage",
+    "at": [464.0, -21.0, -50.5]
+  },
+  "to": {
+    "mass": "prison-stair-west",
+    "at": [464.0, -21.0, -53.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

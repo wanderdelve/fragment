@@ -1,0 +1,17 @@
+{
+  "id": "study-study-behind-the-hearth",
+  "kind": "gap",
+  "path": "study-study-s-back-room",
+  "from": {
+    "mass": "study",
+    "at": [635.0, 162.0, -669.5]
+  },
+  "to": {
+    "mass": "study-behind-the-hearth",
+    "at": [635.0, 162.0, -672.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "prison-stair-east",
+  "name": "Prison stair, east",
+  "space": "cells",
+  "shape": "box",
+  "at": [955.0, -21.0, -91.0],
+  "size": [28.0, 76.0],
+  "height": 18.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

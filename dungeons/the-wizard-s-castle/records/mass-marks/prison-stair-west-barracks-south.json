@@ -1,0 +1,17 @@
+{
+  "id": "prison-stair-west-barracks-south",
+  "kind": "stairs",
+  "path": "barracks-cells",
+  "from": {
+    "mass": "prison-stair-west",
+    "at": [457.0, -21.0, -90.0]
+  },
+  "to": {
+    "mass": "barracks-south",
+    "at": [457.0, 0.0, -116.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

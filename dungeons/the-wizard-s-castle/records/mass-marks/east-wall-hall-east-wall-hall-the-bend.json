@@ -1,0 +1,16 @@
+{
+  "id": "east-wall-hall-east-wall-hall-the-bend",
+  "kind": "gap",
+  "from": {
+    "mass": "east-wall-hall",
+    "at": [955.0, 0.0, -68.5]
+  },
+  "to": {
+    "mass": "east-wall-hall-the-bend",
+    "at": [955.0, 0.0, -71.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

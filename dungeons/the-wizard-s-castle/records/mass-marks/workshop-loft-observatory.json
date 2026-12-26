@@ -1,0 +1,17 @@
+{
+  "id": "workshop-loft-observatory",
+  "kind": "stairs",
+  "path": "workshop-observatory",
+  "from": {
+    "mass": "workshop-loft",
+    "at": [507.0, 108.0, -622.0]
+  },
+  "to": {
+    "mass": "observatory",
+    "at": [507.0, 135.0, -654.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}
