@@ -1,0 +1,13 @@
+{
+  "id": "mm5zswju",
+  "creature": "stock-gameplay:goblin-lantern-scout",
+  "at": [697.4, 0.0, -46.2],
+  "yaw": 157.0,
+  "group": "gate-passage-1",
+  "levels": [10, 12],
+  "pack": "gate-passage-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:38Z"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cells",
+  "name": "Cells",
+  "kind": "plain",
+  "encounters": 2,
+  "note": "A basement passage along the front wall, lined with prison cells: the one loop.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

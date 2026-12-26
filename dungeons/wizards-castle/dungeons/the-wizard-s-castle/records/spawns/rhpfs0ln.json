@@ -1,0 +1,13 @@
+{
+  "id": "rhpfs0ln",
+  "creature": "stock-gameplay:goblin-lantern-scout",
+  "at": [589.2, 0.0, -103.9],
+  "yaw": 247.0,
+  "group": "courtyard-1",
+  "levels": [10, 12],
+  "pack": "courtyard-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:16Z"
+  }
+}

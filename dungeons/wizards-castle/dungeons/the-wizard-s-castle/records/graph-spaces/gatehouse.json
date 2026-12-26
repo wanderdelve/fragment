@@ -1,0 +1,11 @@
+{
+  "id": "gatehouse",
+  "name": "Gatehouse",
+  "kind": "plain",
+  "encounters": 1,
+  "note": "The way in, at the castle's gate. Its portcullis to the courtyard is down.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

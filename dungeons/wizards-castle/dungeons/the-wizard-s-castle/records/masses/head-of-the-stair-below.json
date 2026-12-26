@@ -1,0 +1,13 @@
+{
+  "id": "head-of-the-stair-below",
+  "name": "Head of the stair below",
+  "space": "the-stair-down",
+  "shape": "box",
+  "at": [600.0, 0.0, -773.572],
+  "size": [22.0, 70.856],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

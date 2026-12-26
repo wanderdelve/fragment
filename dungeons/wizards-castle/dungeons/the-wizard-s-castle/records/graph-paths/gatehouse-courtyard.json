@@ -1,0 +1,9 @@
+{
+  "id": "gatehouse-courtyard",
+  "between": ["gatehouse", "courtyard"],
+  "gate": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

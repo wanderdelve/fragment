@@ -1,0 +1,11 @@
+{
+  "id": "study-s-back-room",
+  "name": "Study's back room",
+  "kind": "plain",
+  "encounters": 1,
+  "note": "Behind the hearth, through the smashed painting.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

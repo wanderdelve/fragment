@@ -1,0 +1,13 @@
+{
+  "id": "a6untrqk",
+  "creature": "stock-gameplay:goblin-sapper",
+  "at": [562.7, 81.0, -593.6],
+  "yaw": 337.0,
+  "group": "workshops-1",
+  "levels": [10, 12],
+  "pack": "workshops-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:16:01Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "buttery",
+  "name": "Buttery",
+  "space": "kitchens",
+  "shape": "box",
+  "at": [894.0, 0.0, -415.0],
+  "size": [110.0, 58.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

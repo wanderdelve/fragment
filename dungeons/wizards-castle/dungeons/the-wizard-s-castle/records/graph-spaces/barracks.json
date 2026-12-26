@@ -1,0 +1,11 @@
+{
+  "id": "barracks",
+  "name": "Barracks",
+  "kind": "plain",
+  "encounters": 3,
+  "note": "Its far end has a door to the courtyard. Stairs down to the cells at its south-west corner, by the armoury.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

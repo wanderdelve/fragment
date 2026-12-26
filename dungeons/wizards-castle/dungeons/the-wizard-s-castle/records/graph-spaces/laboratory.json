@@ -1,0 +1,11 @@
+{
+  "id": "laboratory",
+  "name": "Laboratory",
+  "kind": "boss",
+  "encounters": 1,
+  "note": "The wizard's secret laboratory, where the goblins summoned demons. The possessed goblin.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

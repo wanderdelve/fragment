@@ -1,0 +1,16 @@
+{
+  "id": "laboratory-cistern",
+  "kind": "door",
+  "from": {
+    "mass": "laboratory",
+    "at": [798.5, -75.0, -350.0]
+  },
+  "to": {
+    "mass": "cistern",
+    "at": [801.5, -75.0, -350.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

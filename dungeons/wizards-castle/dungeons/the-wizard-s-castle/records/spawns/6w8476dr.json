@@ -1,0 +1,20 @@
+{
+  "id": "6w8476dr",
+  "creature": "stock-gameplay:goblin-brawler",
+  "at": [582.6, 0.0, -83.8],
+  "yaw": 337.0,
+  "group": "courtyard-patrol-1",
+  "levels": [10, 12],
+  "pack": "courtyard-patrol-1",
+  "patrol": {
+    "points": [
+      [582.6285738105834, -83.78283829048053],
+      [822.6285738105834, -83.78283829048053],
+      [837.6285738105834, -333.7828382904805]
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:29Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "a7dcabyd",
+  "creature": "stock-gameplay:goblin-firecaller",
+  "at": [562.7, 27.0, -593.6],
+  "yaw": 337.0,
+  "group": "library-1",
+  "levels": [10, 12],
+  "pack": "library-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:43Z"
+  }
+}

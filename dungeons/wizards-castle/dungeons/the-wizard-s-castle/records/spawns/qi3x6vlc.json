@@ -1,0 +1,13 @@
+{
+  "id": "qi3x6vlc",
+  "creature": "stock-gameplay:goblin-lantern-scout",
+  "at": [891.3, 0.0, -421.4],
+  "yaw": 157.0,
+  "group": "buttery-1",
+  "levels": [10, 12],
+  "pack": "buttery-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:15Z"
+  }
+}

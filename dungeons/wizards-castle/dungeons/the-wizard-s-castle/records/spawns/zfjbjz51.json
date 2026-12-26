@@ -1,0 +1,13 @@
+{
+  "id": "zfjbjz51",
+  "creature": "stock-gameplay:goblin-gunner",
+  "at": [645.1, 135.0, -631.8],
+  "yaw": 217.0,
+  "group": "observatory-2",
+  "levels": [10, 12],
+  "pack": "observatory-2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:47Z"
+  }
+}

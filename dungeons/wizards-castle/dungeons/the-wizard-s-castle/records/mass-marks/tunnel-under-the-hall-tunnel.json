@@ -1,0 +1,16 @@
+{
+  "id": "tunnel-under-the-hall-tunnel",
+  "kind": "gap",
+  "from": {
+    "mass": "tunnel-under-the-hall",
+    "at": [675.0, -75.0, -693.5]
+  },
+  "to": {
+    "mass": "tunnel",
+    "at": [675.0, -75.0, -696.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

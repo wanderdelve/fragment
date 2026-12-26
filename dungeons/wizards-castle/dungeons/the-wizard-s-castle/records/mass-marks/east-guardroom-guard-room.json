@@ -1,0 +1,16 @@
+{
+  "id": "east-guardroom-guard-room",
+  "kind": "stairs",
+  "from": {
+    "mass": "east-guardroom",
+    "at": [755.0, 0.0, -40.0]
+  },
+  "to": {
+    "mass": "guard-room",
+    "at": [755.0, 27.0, -13.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "brewhouse-kitchen",
+  "kind": "door",
+  "from": {
+    "mass": "brewhouse",
+    "at": [900.0, 0.0, -160.5]
+  },
+  "to": {
+    "mass": "kitchen",
+    "at": [900.0, 0.0, -163.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

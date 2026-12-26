@@ -1,0 +1,12 @@
+{
+  "id": "specimen-store",
+  "name": "Specimen store",
+  "shape": "box",
+  "at": [512.5, -75.0, -312.5],
+  "size": [73.0, 73.0],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

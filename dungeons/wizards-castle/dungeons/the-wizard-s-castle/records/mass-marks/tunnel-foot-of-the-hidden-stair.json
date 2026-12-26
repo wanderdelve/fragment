@@ -1,0 +1,16 @@
+{
+  "id": "tunnel-foot-of-the-hidden-stair",
+  "kind": "gap",
+  "from": {
+    "mass": "tunnel",
+    "at": [600.0, -75.0, -723.5]
+  },
+  "to": {
+    "mass": "foot-of-the-hidden-stair",
+    "at": [600.0, -75.0, -726.5]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

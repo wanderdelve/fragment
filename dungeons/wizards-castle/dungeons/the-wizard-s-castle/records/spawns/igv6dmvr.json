@@ -1,0 +1,13 @@
+{
+  "id": "igv6dmvr",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [602.6, -21.0, -31.8],
+  "yaw": 337.0,
+  "group": "prison-passage-1",
+  "levels": [10, 12],
+  "pack": "prison-passage-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:48Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "prison-passage",
+  "name": "Prison passage",
+  "space": "cells",
+  "shape": "box",
+  "at": [710.0, -21.0, -38.5],
+  "size": [518.0, 25.0],
+  "height": 18.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

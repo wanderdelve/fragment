@@ -1,0 +1,13 @@
+{
+  "id": "service-passage",
+  "name": "Service passage",
+  "space": "kitchens",
+  "shape": "box",
+  "at": [875.0, 0.0, -375.0],
+  "size": [148.0, 18.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

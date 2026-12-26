@@ -1,0 +1,13 @@
+{
+  "id": "minstrels-gallery",
+  "name": "Minstrels' gallery",
+  "space": "great-hall",
+  "shape": "box",
+  "at": [819.0, 27.0, -448.5],
+  "size": [36.0, 125.0],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "east-wall-hall",
+  "name": "East wall hall",
+  "space": "east-wall-hall",
+  "shape": "box",
+  "at": [866.0, 0.0, -55.0],
+  "size": [206.0, 28.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

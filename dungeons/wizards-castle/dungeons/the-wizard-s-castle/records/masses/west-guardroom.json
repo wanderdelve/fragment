@@ -1,0 +1,13 @@
+{
+  "id": "west-guardroom",
+  "name": "West guardroom",
+  "space": "guardhouse",
+  "shape": "box",
+  "at": [659.0, 0.0, -35.0],
+  "size": [40.0, 68.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}
