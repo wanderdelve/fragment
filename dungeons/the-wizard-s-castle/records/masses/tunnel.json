@@ -1,0 +1,13 @@
+{
+  "id": "tunnel",
+  "name": "Tunnel",
+  "space": "the-stair-down",
+  "shape": "box",
+  "at": [637.5, -75.0, -710.0],
+  "size": [107.0, 32.0],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:45Z"
+  }
+}

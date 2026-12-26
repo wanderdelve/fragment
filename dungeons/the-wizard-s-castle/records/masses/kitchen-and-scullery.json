@@ -1,0 +1,13 @@
+{
+  "id": "kitchen-and-scullery",
+  "name": "Kitchen and scullery",
+  "space": "kitchens",
+  "shape": "box",
+  "at": [906.0, 0.0, -263.5],
+  "size": [86.0, 201.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:45Z"
+  }
+}

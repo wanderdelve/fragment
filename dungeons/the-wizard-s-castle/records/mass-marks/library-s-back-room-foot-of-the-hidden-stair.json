@@ -1,0 +1,17 @@
+{
+  "id": "library-s-back-room-foot-of-the-hidden-stair",
+  "kind": "stairs",
+  "path": "library-s-back-room-the-stair-down",
+  "from": {
+    "mass": "library-s-back-room",
+    "at": [600.0, 27.0, -730.0]
+  },
+  "to": {
+    "mass": "foot-of-the-hidden-stair",
+    "at": [600.0, -75.0, -800.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:46Z"
+  }
+}

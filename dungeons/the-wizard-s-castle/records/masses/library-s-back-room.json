@@ -1,0 +1,13 @@
+{
+  "id": "library-s-back-room",
+  "name": "Library's back room",
+  "space": "library-s-back-room",
+  "shape": "box",
+  "at": [600.0, 27.0, -704.0],
+  "size": [186.0, 64.0],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:45Z"
+  }
+}

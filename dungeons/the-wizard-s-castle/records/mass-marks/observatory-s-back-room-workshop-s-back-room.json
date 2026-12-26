@@ -1,0 +1,17 @@
+{
+  "id": "observatory-s-back-room-workshop-s-back-room",
+  "kind": "hole",
+  "path": "observatory-s-back-room-workshop-s-back-room",
+  "from": {
+    "mass": "observatory-s-back-room",
+    "at": [670.0, 135.0, -704.0]
+  },
+  "to": {
+    "mass": "workshop-s-back-room",
+    "at": [670.0, 81.0, -704.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:46Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "laboratory",
+  "name": "Laboratory",
+  "space": "laboratory",
+  "shape": "box",
+  "at": [675.0, -75.0, -368.5],
+  "size": [248.0, 211.0],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:45Z"
+  }
+}

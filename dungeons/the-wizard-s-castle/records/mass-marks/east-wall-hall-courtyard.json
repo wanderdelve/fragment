@@ -1,0 +1,17 @@
+{
+  "id": "east-wall-hall-courtyard",
+  "kind": "door",
+  "path": "east-wall-hall-courtyard",
+  "from": {
+    "mass": "east-wall-hall",
+    "at": [800.0, 0.0, -69.0]
+  },
+  "to": {
+    "mass": "courtyard",
+    "at": [800.0, 0.0, -71.0]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T00:28:46Z"
+  }
+}
