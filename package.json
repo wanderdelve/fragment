@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.16",
+  "version": "0.17",
   "format": "1.9",
   "dependencies": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "slug": "wizards-castle",
-      "version": "0.1",
-      "hash": "1d51b1c92270126a9f8cba23bc6b6aa1faec1ea4c462212429aca37b2af550dc"
+      "version": "0.2",
+      "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a"
     },
     {
       "slug": "stock-objects",
