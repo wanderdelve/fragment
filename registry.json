@@ -1,0 +1,1066 @@
+{
+  "address": "https://github.com/wanderdelve/fragment/releases/download/{tag}/{file}",
+  "packages": [
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0",
+            "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "017cfd220dcf004bdadb129b7bb676fa6c2b32cd6e015eb099488524ab384480",
+      "size": 724051,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.2/fragment-0.2-017cfd22.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.3",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0",
+            "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "5f7885845049b5368d1f8fd2c3e55c7b8223564e1a983f3334cf91e744fe3f6a",
+      "size": 726487,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.3/fragment-0.3-5f788584.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.4",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "c856927599b3170f88823cc5822e014f62ae23126abee7328c0fe6e0b322ae08",
+      "size": 726549,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.4/fragment-0.4-c8569275.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.5",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "8f940322f9dfcea66c85880ce49b89b709ed994c05033a0aa6d4c644b01084a3",
+      "size": 726523,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.5/fragment-0.5-8f940322.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.6",
+        "format": "1.1",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "d978502ddea12e2cb82a88cc32c2fcdb874e9b6847f6f1a3b422de185ee9e72f",
+      "size": 727884,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.6/fragment-0.6-d978502d.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.7",
+        "format": "1.4",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.1",
+            "hash": "11c75cd51dc74a6c54f0ea75a5671226a3657038aa3e9ae52dc08352d5379a5c"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "a81a6de09cc61e2b38820bef7c812be711c7d2b557562f6dfb3c38b423001009",
+      "size": 727887,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.7/fragment-0.7-a81a6de0.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.8",
+        "format": "1.4",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.2",
+            "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "8f7e07ac1599e47b337899e84ac6797b9bb0658163d84f1baf69eca2359bd5d0",
+      "size": 727888,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.8/fragment-0.8-8f7e07ac.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.9",
+        "format": "1.4",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.2",
+            "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "db4b80ed6169fa18bad6113a3cd9739e1969bc9d9c8b7f877cf9e8074951a89d",
+      "size": 734703,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.9/fragment-0.9-db4b80ed.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.10",
+        "format": "1.4",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.2",
+            "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "40f29495d00460b8d4dafabd00cef6eb7d4d655c2b1256cdff606597436069a2",
+      "size": 734720,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.10/fragment-0.10-40f29495.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.11",
+        "format": "1.7",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.2",
+            "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "83bbaa1e2ebf21577cc9160dd135625ce8b3657e09f4219d36b5314fcd049239",
+      "size": 735234,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.11/fragment-0.11-83bbaa1e.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.12",
+        "format": "1.7",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.2",
+            "hash": "e2937180e2f0a88366e602178f12340985e4d924efaa2ce4be4811b11b2d7846"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "8189a3ec40177999dc8cd6e900c2fcf91a51eea9a87f44fe5bfef1da4bad5fed",
+      "size": 737060,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.12/fragment-0.12-8189a3ec.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.13",
+        "format": "1.8",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "47457d0d5235b8989627383b772d6544cd3dfb579a525368efbb28605610491f",
+      "size": 737024,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.13/fragment-0.13-47457d0d.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.14",
+        "format": "1.8",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "feb615020651782b9b04745b6e8f398f28caa940e72a64bfd6cbca14bc82c079",
+      "size": 736969,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.14/fragment-0.14-feb61502.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.15",
+        "format": "1.8",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers",
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "3cc30d77ae35e29ed125b4e1d0e2736bb739661cf2311b9d781bbcaa12d75f85",
+      "size": 737410,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.15/fragment-0.15-3cc30d77.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.16",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "wizards-castle",
+            "version": "0.1",
+            "hash": "1d51b1c92270126a9f8cba23bc6b6aa1faec1ea4c462212429aca37b2af550dc"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "ce69ebfd1280f0c3929d69720b498e37743fe2d29eb0e3f9b3773ab58030c290",
+      "size": 728414,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.16/fragment-0.16-ce69ebfd.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.17",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "wizards-castle",
+            "version": "0.2",
+            "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "f92b242c4d64adf70035fe9aa06b6826d803cfd1aa7a7b3eb7cf62b90fff2dd9",
+      "size": 728415,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.17/fragment-0.17-f92b242c.zip"
+    },
+    {
+      "manifest": {
+        "slug": "wizards-castle",
+        "name": "The Wizard's Castle",
+        "version": "0.1",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "structures"
+          ],
+          "lands": [],
+          "dungeons": [
+            "the-wizard-s-castle"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "1d51b1c92270126a9f8cba23bc6b6aa1faec1ea4c462212429aca37b2af550dc",
+      "size": 9922,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.1/wizards-castle-0.1-1d51b1c9.zip"
+    },
+    {
+      "manifest": {
+        "slug": "wizards-castle",
+        "name": "The Wizard's Castle",
+        "version": "0.2",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "structures"
+          ],
+          "lands": [],
+          "dungeons": [
+            "the-wizard-s-castle"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a",
+      "size": 31032,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.2/wizards-castle-0.2-e1058554.zip"
+    }
+  ]
+}
