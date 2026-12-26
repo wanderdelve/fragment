@@ -2,12 +2,16 @@
   "id": "observatory",
   "name": "Observatory",
   "space": "observatory",
-  "shape": "box",
-  "at": [600.0, 135.0, -604.928],
-  "size": [196.288, 130.144],
+  "shape": "round",
+  "at": [600.0, 135.0, -638.0],
+  "radius": 98.0,
   "height": 27.0,
+  "cut": {
+    "toward": 180.0,
+    "at": 32.0
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T04:48:01Z"
+    "at": "2026-12-26T17:55:10Z"
   }
 }

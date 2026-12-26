@@ -2,12 +2,16 @@
   "id": "workshop-loft-behind-the-hearth",
   "name": "Workshop loft, behind the hearth",
   "space": "workshop-s-back-room",
-  "shape": "box",
-  "at": [600.0, 108.0, -704.072],
-  "size": [185.6, 64.144],
+  "shape": "round",
+  "at": [600.0, 108.0, -638.0],
+  "radius": 98.0,
   "height": 27.0,
+  "cut": {
+    "toward": 0.0,
+    "at": -34.0
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T04:48:01Z"
+    "at": "2026-12-26T17:55:10Z"
   }
 }

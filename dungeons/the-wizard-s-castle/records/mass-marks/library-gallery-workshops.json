@@ -4,14 +4,14 @@
   "path": "library-workshop",
   "from": {
     "mass": "library-gallery",
-    "at": [507.0, 54.0, -622.0]
+    "at": [530.0, 54.0, -622.0]
   },
   "to": {
     "mass": "workshops",
-    "at": [507.0, 81.0, -654.0]
+    "at": [530.0, 81.0, -654.0]
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T04:48:02Z"
+    "at": "2026-12-26T17:56:14Z"
   }
 }
