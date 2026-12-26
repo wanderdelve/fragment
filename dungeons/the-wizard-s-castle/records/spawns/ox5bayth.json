@@ -1,0 +1,21 @@
+{
+  "id": "ox5bayth",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [496.1, 0.0, -285.0],
+  "yaw": 337.0,
+  "group": "barracks-north-courtyard-patrol-1",
+  "levels": [10, 12],
+  "pack": "barracks-north-courtyard-patrol-1",
+  "patrol": {
+    "points": [
+      [494, -290],
+      [494, -367],
+      [548, -367],
+      [600, -290]
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:16:45Z"
+  }
+}

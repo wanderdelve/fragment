@@ -1,0 +1,13 @@
+{
+  "id": "x7gnlkyi",
+  "creature": "stock-gameplay:imp",
+  "at": [602.7, 162.0, -697.6],
+  "yaw": 337.0,
+  "group": "study-behind-the-hearth-1",
+  "levels": [10, 12],
+  "pack": "study-behind-the-hearth-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:53Z"
+  }
+}

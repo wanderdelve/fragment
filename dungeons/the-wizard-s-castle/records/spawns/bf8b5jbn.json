@@ -1,0 +1,13 @@
+{
+  "id": "bf8b5jbn",
+  "creature": "stock-gameplay:goblin-junk-knight",
+  "at": [473.2, 0.0, -142.5],
+  "yaw": 337.0,
+  "group": "armoury-1",
+  "levels": [10, 12],
+  "pack": "armoury-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:04Z"
+  }
+}

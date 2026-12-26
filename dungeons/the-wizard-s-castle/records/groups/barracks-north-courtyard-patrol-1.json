@@ -1,16 +1,18 @@
 {
   "id": "barracks-north-courtyard-patrol-1",
   "name": "Barracks, north-courtyard patrol 1",
-  "masses": ["barracks-north", "courtyard"],
+  "masses": ["barracks-north", "courtyard-by-the-hall", "courtyard"],
   "at": [494.0, 0.0, -290.0],
   "radius": 12.0,
   "difficulty": "easy",
   "tags": ["goblins", "melee"],
   "path": [
+    [494.0, 0.0, -367.0],
+    [548.0, 0.0, -367.0],
     [600.0, 0.0, -290.0]
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T16:11:26Z"
+    "at": "2026-12-26T20:16:23Z"
   }
 }

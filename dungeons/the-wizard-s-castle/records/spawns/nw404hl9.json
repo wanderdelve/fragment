@@ -1,0 +1,13 @@
+{
+  "id": "nw404hl9",
+  "creature": "stock-gameplay:goblin-warlock",
+  "at": [957.6, 0.0, -118.8],
+  "yaw": 337.0,
+  "group": "east-wall-hall-the-bend-1",
+  "levels": [10, 12],
+  "pack": "east-wall-hall-the-bend-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:32Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "t3158ksc",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [593.8, -21.0, -35.4],
+  "yaw": 67.0,
+  "group": "prison-passage-1",
+  "levels": [10, 12],
+  "pack": "prison-passage-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:50Z"
+  }
+}

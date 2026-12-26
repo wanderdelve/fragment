@@ -1,0 +1,13 @@
+{
+  "id": "znmqx27n",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [532.6, 0.0, -48.8],
+  "yaw": 337.0,
+  "group": "west-wall-hall-1",
+  "levels": [10, 12],
+  "pack": "west-wall-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:58Z"
+  }
+}

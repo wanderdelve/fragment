@@ -1,0 +1,13 @@
+{
+  "id": "1awigzz1",
+  "creature": "stock-gameplay:goblin-lantern-scout",
+  "at": [896.8, 0.0, -221.1],
+  "yaw": 67.0,
+  "group": "kitchen-1",
+  "levels": [10, 12],
+  "pack": "kitchen-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:42Z"
+  }
+}

@@ -5,9 +5,9 @@
   "at": [659.0, 0.0, -35.0],
   "radius": 18.0,
   "difficulty": "normal",
-  "tags": ["goblins", "melee", "archer", "varied"],
+  "tags": ["goblins", "melee", "archer", "caster", "varied"],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T16:11:19Z"
+    "at": "2026-12-26T20:16:24Z"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "id": "sqf8wf97",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [902.1, 0.0, -234.2],
+  "yaw": 157.0,
+  "group": "kitchen-1",
+  "levels": [10, 12],
+  "pack": "kitchen-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:41Z"
+  }
+}
