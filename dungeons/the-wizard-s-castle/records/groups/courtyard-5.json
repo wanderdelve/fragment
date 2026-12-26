@@ -1,0 +1,14 @@
+{
+  "id": "courtyard-5",
+  "name": "Courtyard 5",
+  "masses": ["courtyard"],
+  "at": [760.0, 0.0, -160.0],
+  "radius": 20.0,
+  "difficulty": "hard",
+  "tags": ["imps", "solo", "dangerous"],
+  "note": "A loose imp, the first sign of the demons, with goblins showing off round it.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:21Z"
+  }
+}

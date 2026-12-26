@@ -1,0 +1,14 @@
+{
+  "id": "laboratory-1",
+  "name": "Laboratory 1",
+  "masses": ["laboratory"],
+  "at": [675.0, -75.0, -368.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["goblins", "solo", "dangerous"],
+  "note": "The possessed goblin.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:25Z"
+  }
+}
