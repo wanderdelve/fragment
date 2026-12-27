@@ -6,7 +6,7 @@
         "slug": "fragment",
         "name": "Fragment",
         "version": "0.2",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [
           {
             "slug": "stock-gameplay",
@@ -66,7 +66,7 @@
         "slug": "fragment",
         "name": "Fragment",
         "version": "0.3",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [
           {
             "slug": "stock-gameplay",
@@ -126,7 +126,7 @@
         "slug": "fragment",
         "name": "Fragment",
         "version": "0.4",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [
           {
             "slug": "stock-gameplay",
@@ -185,7 +185,7 @@
         "slug": "fragment",
         "name": "Fragment",
         "version": "0.5",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [
           {
             "slug": "stock-gameplay",
@@ -1061,6 +1061,73 @@
       "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a",
       "size": 31032,
       "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.2/wizards-castle-0.2-e1058554.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.18",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "wizards-castle",
+            "version": "0.2",
+            "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.4",
+            "hash": "d1ae858d63d69c8a40ddf3ff67e50be77a3316885ce81b44508cfa8c197b9b42"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.19",
+            "hash": "41c94b77bf3b7e6119c9af1403557c69a77ea2f2b34893b08e3560573bccf2c1"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "33af2139d009c87a890d5e382126d534deb6aceceac2a46db1e3e1a0989df0f6",
+      "size": 728420,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.18/fragment-0.18-33af2139.zip"
     }
   ]
 }
