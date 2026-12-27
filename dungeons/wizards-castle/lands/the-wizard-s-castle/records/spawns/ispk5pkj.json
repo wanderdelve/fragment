@@ -1,0 +1,20 @@
+{
+  "id": "ispk5pkj",
+  "creature": "stock-gameplay:imp",
+  "at": [
+    2015.6,
+    -65.0,
+    1875.2
+  ],
+  "yaw": 337.0,
+  "group": "tunnel-under-the-hall-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "tunnel-under-the-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:55Z"
+  }
+}

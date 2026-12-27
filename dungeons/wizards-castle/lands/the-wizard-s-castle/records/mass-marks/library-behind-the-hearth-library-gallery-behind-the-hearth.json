@@ -1,0 +1,24 @@
+{
+  "id": "library-behind-the-hearth-library-gallery-behind-the-hearth",
+  "kind": "stairs",
+  "from": {
+    "mass": "library-behind-the-hearth",
+    "at": [
+      1918.0,
+      37.0,
+      1778.0
+    ]
+  },
+  "to": {
+    "mass": "library-gallery-behind-the-hearth",
+    "at": [
+      1894.0,
+      64.0,
+      1778.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "4kgd455h",
+  "creature": "stock-gameplay:imp",
+  "at": [
+    1938.0,
+    172.0,
+    1854.0
+  ],
+  "yaw": 337.0,
+  "group": "study-1",
+  "levels": [
+    12,
+    12
+  ],
+  "pack": "study-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:52Z"
+  }
+}

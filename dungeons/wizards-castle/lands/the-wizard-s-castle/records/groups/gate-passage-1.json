@@ -1,0 +1,23 @@
+{
+  "id": "gate-passage-1",
+  "name": "Gate passage 1",
+  "masses": [
+    "gate-passage"
+  ],
+  "at": [
+    2038.0,
+    10.0,
+    2414.0
+  ],
+  "radius": 15.0,
+  "difficulty": "easy",
+  "tags": [
+    "goblins",
+    "melee"
+  ],
+  "note": "Two goblins idling at the gate.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:19Z"
+  }
+}

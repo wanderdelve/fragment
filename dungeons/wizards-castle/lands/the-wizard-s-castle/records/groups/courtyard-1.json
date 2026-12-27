@@ -1,0 +1,22 @@
+{
+  "id": "courtyard-1",
+  "name": "Courtyard 1",
+  "masses": [
+    "courtyard"
+  ],
+  "at": [
+    1918.0,
+    10.0,
+    2354.0
+  ],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": [
+    "goblins",
+    "swarm"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:20Z"
+  }
+}

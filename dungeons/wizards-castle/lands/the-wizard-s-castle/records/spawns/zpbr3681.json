@@ -1,0 +1,20 @@
+{
+  "id": "zpbr3681",
+  "creature": "stock-gameplay:hobgoblin-warrior",
+  "at": [
+    1921.9,
+    10.0,
+    2128.2
+  ],
+  "yaw": 337.0,
+  "group": "courtyard-3",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "courtyard-3",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:21Z"
+  }
+}

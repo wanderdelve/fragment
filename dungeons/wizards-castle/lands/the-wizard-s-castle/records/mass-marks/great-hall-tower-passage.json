@@ -1,0 +1,25 @@
+{
+  "id": "great-hall-tower-passage",
+  "kind": "door",
+  "path": "great-hall-library",
+  "from": {
+    "mass": "great-hall",
+    "at": [
+      1938.0,
+      10.0,
+      1943.5
+    ]
+  },
+  "to": {
+    "mass": "tower-passage",
+    "at": [
+      1938.0,
+      10.0,
+      1940.5
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "courtyard-3",
+  "name": "Courtyard 3",
+  "masses": [
+    "courtyard"
+  ],
+  "at": [
+    1918.0,
+    10.0,
+    2119.0
+  ],
+  "radius": 25.0,
+  "difficulty": "hard",
+  "tags": [
+    "goblins",
+    "melee",
+    "large"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:21Z"
+  }
+}

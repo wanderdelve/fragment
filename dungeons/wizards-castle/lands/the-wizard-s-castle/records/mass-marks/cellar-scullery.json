@@ -1,0 +1,24 @@
+{
+  "id": "cellar-scullery",
+  "kind": "stairs",
+  "from": {
+    "mass": "cellar",
+    "at": [
+      2280.0,
+      -11.0,
+      2130.0
+    ]
+  },
+  "to": {
+    "mass": "scullery",
+    "at": [
+      2280.0,
+      10.0,
+      2104.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sj0cpgf3",
+  "creature": "stock-gameplay:imp",
+  "at": [
+    1968.3,
+    -65.0,
+    1743.2
+  ],
+  "yaw": 97.0,
+  "group": "tunnel-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "tunnel-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:55Z"
+  }
+}

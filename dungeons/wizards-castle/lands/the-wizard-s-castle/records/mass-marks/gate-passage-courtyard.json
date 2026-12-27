@@ -1,0 +1,25 @@
+{
+  "id": "gate-passage-courtyard",
+  "kind": "door",
+  "path": "gatehouse-courtyard",
+  "from": {
+    "mass": "gate-passage",
+    "at": [
+      2038.0,
+      10.0,
+      2386.0
+    ]
+  },
+  "to": {
+    "mass": "courtyard",
+    "at": [
+      2038.0,
+      10.0,
+      2382.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "the-wizard-s-tower",
+  "name": "The wizard's tower",
+  "order": 2,
+  "spaces": [
+    "library",
+    "workshop",
+    "observatory",
+    "study"
+  ],
+  "note": "Climbed room by room, a round room to a floor. Ends at the imp bound in the study at the top.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

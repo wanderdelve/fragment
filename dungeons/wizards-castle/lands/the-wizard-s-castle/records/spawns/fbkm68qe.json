@@ -1,0 +1,20 @@
+{
+  "id": "fbkm68qe",
+  "creature": "stock-gameplay:goblin-firecaller",
+  "at": [
+    2163.1,
+    10.0,
+    2347.2
+  ],
+  "yaw": 217.0,
+  "group": "courtyard-2",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "courtyard-2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:20Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "70ohshd6",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [
+    1915.4,
+    10.0,
+    2357.8
+  ],
+  "yaw": 157.0,
+  "group": "courtyard-patrol-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "courtyard-patrol-1",
+  "patrol": {
+    "points": [
+      [
+        1915.3714261894165,
+        2357.7828382904804
+      ],
+      [
+        2155.3714261894165,
+        2357.7828382904804
+      ],
+      [
+        2170.3714261894165,
+        2107.7828382904804
+      ]
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:30Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dffwb1qt",
+  "creature": "stock-gameplay:imp",
+  "at": [
+    1929.6,
+    37.0,
+    1749.0
+  ],
+  "yaw": 97.0,
+  "group": "library-behind-the-hearth-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "library-behind-the-hearth-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:44Z"
+  }
+}

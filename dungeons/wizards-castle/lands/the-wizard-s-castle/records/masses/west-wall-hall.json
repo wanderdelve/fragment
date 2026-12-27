@@ -1,0 +1,20 @@
+{
+  "id": "west-wall-hall",
+  "name": "West wall hall",
+  "space": "west-wall-hall",
+  "shape": "box",
+  "at": [
+    1907.0,
+    10.0,
+    2399.0
+  ],
+  "size": [
+    136.0,
+    28.0
+  ],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

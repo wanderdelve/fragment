@@ -1,0 +1,23 @@
+{
+  "id": "prison-passage-2",
+  "name": "Prison passage 2",
+  "masses": [
+    "prison-passage"
+  ],
+  "at": [
+    2158.0,
+    -11.0,
+    2416.0
+  ],
+  "radius": 15.0,
+  "difficulty": "normal",
+  "tags": [
+    "goblins",
+    "melee"
+  ],
+  "note": "Jailers.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:22Z"
+  }
+}

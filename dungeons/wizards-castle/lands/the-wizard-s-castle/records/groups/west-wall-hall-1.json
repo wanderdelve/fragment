@@ -1,0 +1,22 @@
+{
+  "id": "west-wall-hall-1",
+  "name": "West wall hall 1",
+  "masses": [
+    "west-wall-hall"
+  ],
+  "at": [
+    1868.0,
+    10.0,
+    2399.0
+  ],
+  "radius": 15.0,
+  "difficulty": "normal",
+  "tags": [
+    "goblins",
+    "melee"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:19Z"
+  }
+}

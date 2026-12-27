@@ -1,0 +1,19 @@
+{
+  "id": "chapel",
+  "name": "Chapel",
+  "shape": "box",
+  "at": [
+    1850.5,
+    10.0,
+    2034.0
+  ],
+  "size": [
+    123.0,
+    68.0
+  ],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

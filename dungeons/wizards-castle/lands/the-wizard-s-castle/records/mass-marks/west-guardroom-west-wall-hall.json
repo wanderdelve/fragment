@@ -1,0 +1,25 @@
+{
+  "id": "west-guardroom-west-wall-hall",
+  "kind": "door",
+  "path": "guardhouse-west-wall-hall",
+  "from": {
+    "mass": "west-guardroom",
+    "at": [
+      1977.5,
+      10.0,
+      2399.0
+    ]
+  },
+  "to": {
+    "mass": "west-wall-hall",
+    "at": [
+      1974.5,
+      10.0,
+      2399.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

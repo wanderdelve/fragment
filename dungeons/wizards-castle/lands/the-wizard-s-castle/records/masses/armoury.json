@@ -1,0 +1,20 @@
+{
+  "id": "armoury",
+  "name": "Armoury",
+  "space": "barracks",
+  "shape": "box",
+  "at": [
+    1810.5,
+    10.0,
+    2296.5
+  ],
+  "size": [
+    43.0,
+    53.0
+  ],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

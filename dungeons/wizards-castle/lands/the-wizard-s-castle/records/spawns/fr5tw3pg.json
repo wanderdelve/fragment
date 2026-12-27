@@ -1,0 +1,20 @@
+{
+  "id": "fr5tw3pg",
+  "creature": "stock-gameplay:goblin-junk-knight",
+  "at": [
+    2155.6,
+    10.0,
+    2405.2
+  ],
+  "yaw": 337.0,
+  "group": "east-wall-hall-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "east-wall-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:31Z"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "the-run",
+  "name": "The run",
+  "spaces": [
+    "gatehouse",
+    "guardhouse",
+    "west-wall-hall",
+    "barracks",
+    "courtyard",
+    "kitchens",
+    "great-hall",
+    "library",
+    "workshop",
+    "observatory",
+    "study",
+    "study-s-back-room",
+    "observatory-s-back-room",
+    "workshop-s-back-room",
+    "library-s-back-room",
+    "the-stair-down",
+    "laboratory"
+  ],
+  "note": "In, up, then down past where it's been.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

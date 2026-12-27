@@ -1,0 +1,18 @@
+{
+  "id": "the-hidden-stair",
+  "name": "The hidden stair",
+  "order": 3,
+  "spaces": [
+    "study-s-back-room",
+    "observatory-s-back-room",
+    "workshop-s-back-room",
+    "library-s-back-room",
+    "the-stair-down",
+    "laboratory"
+  ],
+  "note": "From the study down through the tower's hidden back rooms, past the floors climbed, to the laboratory below the foundations. Ends at the possessed goblin.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-25T23:10:05Z"
+  }
+}

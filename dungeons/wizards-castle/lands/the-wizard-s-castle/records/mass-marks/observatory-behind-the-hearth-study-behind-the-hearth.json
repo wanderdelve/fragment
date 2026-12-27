@@ -1,0 +1,25 @@
+{
+  "id": "observatory-behind-the-hearth-study-behind-the-hearth",
+  "kind": "stairs",
+  "path": "study-s-back-room-observatory-s-back-room",
+  "from": {
+    "mass": "observatory-behind-the-hearth",
+    "at": [
+      1918.0,
+      145.0,
+      1778.0
+    ]
+  },
+  "to": {
+    "mass": "study-behind-the-hearth",
+    "at": [
+      1894.0,
+      172.0,
+      1778.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "workshop-loft-1",
+  "name": "Workshop loft 1",
+  "masses": [
+    "workshop-loft"
+  ],
+  "at": [
+    1978.0,
+    118.0,
+    1854.0
+  ],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": [
+    "goblins",
+    "caster"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:23Z"
+  }
+}

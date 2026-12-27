@@ -1,0 +1,23 @@
+{
+  "id": "tunnel-1",
+  "name": "Tunnel 1",
+  "masses": [
+    "tunnel"
+  ],
+  "at": [
+    1975.0,
+    -65.0,
+    1744.0
+  ],
+  "radius": 15.0,
+  "difficulty": "hard",
+  "tags": [
+    "imps",
+    "varied",
+    "caster"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:25Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "service-passage-screens-passage",
+  "kind": "door",
+  "from": {
+    "mass": "service-passage",
+    "at": [
+      2156.0,
+      10.0,
+      2070.5
+    ]
+  },
+  "to": {
+    "mass": "screens-passage",
+    "at": [
+      2156.0,
+      10.0,
+      2067.5
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

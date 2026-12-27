@@ -1,0 +1,20 @@
+{
+  "id": "z5x1oyc0",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [
+    1844.6,
+    10.0,
+    2253.0
+  ],
+  "yaw": 97.0,
+  "group": "barracks-south-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "barracks-south-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:13Z"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "root-cellar",
+  "name": "Root cellar",
+  "shape": "box",
+  "at": [
+    2220.5,
+    -11.0,
+    2121.5
+  ],
+  "size": [
+    33.0,
+    53.0
+  ],
+  "height": 18.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

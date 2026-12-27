@@ -1,0 +1,24 @@
+{
+  "id": "service-passage-buttery",
+  "kind": "door",
+  "from": {
+    "mass": "service-passage",
+    "at": [
+      2238.0,
+      10.0,
+      2070.5
+    ]
+  },
+  "to": {
+    "mass": "buttery",
+    "at": [
+      2238.0,
+      10.0,
+      2067.5
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

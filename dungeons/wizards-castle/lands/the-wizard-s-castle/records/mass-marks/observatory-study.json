@@ -1,0 +1,25 @@
+{
+  "id": "observatory-study",
+  "kind": "stairs",
+  "path": "observatory-study",
+  "from": {
+    "mass": "observatory",
+    "at": [
+      2008.0,
+      145.0,
+      1832.0
+    ]
+  },
+  "to": {
+    "mass": "study",
+    "at": [
+      2008.0,
+      172.0,
+      1800.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T17:56:14Z"
+  }
+}

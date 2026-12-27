@@ -1,0 +1,25 @@
+{
+  "id": "west-wall-hall-barracks-south",
+  "kind": "door",
+  "path": "west-wall-hall-barracks",
+  "from": {
+    "mass": "west-wall-hall",
+    "at": [
+      1858.0,
+      10.0,
+      2385.5
+    ]
+  },
+  "to": {
+    "mass": "barracks-south",
+    "at": [
+      1858.0,
+      10.0,
+      2382.5
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

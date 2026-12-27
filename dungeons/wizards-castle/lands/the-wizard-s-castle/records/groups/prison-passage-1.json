@@ -1,0 +1,22 @@
+{
+  "id": "prison-passage-1",
+  "name": "Prison passage 1",
+  "masses": [
+    "prison-passage"
+  ],
+  "at": [
+    1938.0,
+    -11.0,
+    2416.0
+  ],
+  "radius": 15.0,
+  "difficulty": "easy",
+  "tags": [
+    "rats",
+    "swarm"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:22Z"
+  }
+}

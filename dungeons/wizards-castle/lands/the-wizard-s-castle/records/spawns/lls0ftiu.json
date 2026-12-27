@@ -1,0 +1,20 @@
+{
+  "id": "lls0ftiu",
+  "creature": "stock-gameplay:goblin-junk-knight",
+  "at": [
+    2160.6,
+    -11.0,
+    2422.2
+  ],
+  "yaw": 337.0,
+  "group": "prison-passage-2",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "prison-passage-2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:50Z"
+  }
+}

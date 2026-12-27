@@ -1,0 +1,25 @@
+{
+  "id": "workshop-loft-behind-the-hearth-observatory-behind-the-hearth",
+  "kind": "stairs",
+  "path": "observatory-s-back-room-workshop-s-back-room",
+  "from": {
+    "mass": "workshop-loft-behind-the-hearth",
+    "at": [
+      1958.0,
+      118.0,
+      1778.0
+    ]
+  },
+  "to": {
+    "mass": "observatory-behind-the-hearth",
+    "at": [
+      1982.0,
+      145.0,
+      1778.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

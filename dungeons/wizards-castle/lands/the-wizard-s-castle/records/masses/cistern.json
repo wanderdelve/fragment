@@ -1,0 +1,19 @@
+{
+  "id": "cistern",
+  "name": "Cistern",
+  "shape": "box",
+  "at": [
+    2182.0,
+    -65.0,
+    2104.0
+  ],
+  "size": [
+    86.0,
+    98.0
+  ],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

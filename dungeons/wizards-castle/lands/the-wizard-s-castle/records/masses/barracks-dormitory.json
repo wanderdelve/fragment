@@ -1,0 +1,20 @@
+{
+  "id": "barracks-dormitory",
+  "name": "Barracks, dormitory",
+  "space": "barracks",
+  "shape": "box",
+  "at": [
+    1832.0,
+    37.0,
+    2226.5
+  ],
+  "size": [
+    86.0,
+    313.0
+  ],
+  "height": 21.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

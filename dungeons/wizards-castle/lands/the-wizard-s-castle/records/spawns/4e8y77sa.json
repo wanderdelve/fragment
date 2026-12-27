@@ -1,0 +1,20 @@
+{
+  "id": "4e8y77sa",
+  "creature": "stock-gameplay:goblin-brawler",
+  "at": [
+    2150.4,
+    10.0,
+    2392.8
+  ],
+  "yaw": 157.0,
+  "group": "east-wall-hall-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "east-wall-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:31Z"
+  }
+}

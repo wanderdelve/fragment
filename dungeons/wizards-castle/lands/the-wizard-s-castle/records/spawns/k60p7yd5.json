@@ -1,0 +1,20 @@
+{
+  "id": "k60p7yd5",
+  "creature": "stock-gameplay:goblin-brawler",
+  "at": [
+    2000.2,
+    10.0,
+    2426.5
+  ],
+  "yaw": 337.0,
+  "group": "west-guardroom-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "west-guardroom-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:57Z"
+  }
+}

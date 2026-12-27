@@ -1,0 +1,24 @@
+{
+  "id": "buttery-pantry-and-larder",
+  "kind": "door",
+  "from": {
+    "mass": "buttery",
+    "at": [
+      2233.0,
+      10.0,
+      2010.5
+    ]
+  },
+  "to": {
+    "mass": "pantry-and-larder",
+    "at": [
+      2233.0,
+      10.0,
+      2007.5
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

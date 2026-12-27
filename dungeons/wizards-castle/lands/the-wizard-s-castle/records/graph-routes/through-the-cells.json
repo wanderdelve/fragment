@@ -1,0 +1,15 @@
+{
+  "id": "through-the-cells",
+  "name": "Through the cells",
+  "spaces": [
+    "barracks",
+    "cells",
+    "east-wall-hall",
+    "courtyard"
+  ],
+  "note": "The loop under the front wall, to the courtyard's far side.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-27T13:31:53Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "kojagc1i",
+  "creature": "stock-gameplay:goblin-sapper",
+  "at": [
+    2253.2,
+    10.0,
+    2225.1
+  ],
+  "yaw": 247.0,
+  "group": "kitchen-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "kitchen-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:41Z"
+  }
+}

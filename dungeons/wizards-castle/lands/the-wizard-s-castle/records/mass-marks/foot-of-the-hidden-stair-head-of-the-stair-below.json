@@ -1,0 +1,24 @@
+{
+  "id": "foot-of-the-hidden-stair-head-of-the-stair-below",
+  "kind": "stairs",
+  "from": {
+    "mass": "foot-of-the-hidden-stair",
+    "at": [
+      1938.0,
+      -65.0,
+      1648.0
+    ]
+  },
+  "to": {
+    "mass": "head-of-the-stair-below",
+    "at": [
+      1941.0,
+      10.0,
+      1702.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

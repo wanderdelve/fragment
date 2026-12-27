@@ -1,0 +1,24 @@
+{
+  "id": "observatory-1",
+  "name": "Observatory 1",
+  "masses": [
+    "observatory"
+  ],
+  "at": [
+    1898.0,
+    145.0,
+    1854.0
+  ],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": [
+    "goblins",
+    "varied",
+    "melee",
+    "caster"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:24Z"
+  }
+}

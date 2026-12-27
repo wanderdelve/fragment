@@ -1,0 +1,20 @@
+{
+  "id": "jvcxbf5o",
+  "creature": "stock-gameplay:goblin-hexer",
+  "at": [
+    1975.3,
+    118.0,
+    1847.6
+  ],
+  "yaw": 157.0,
+  "group": "workshop-loft-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "workshop-loft-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:16:01Z"
+  }
+}

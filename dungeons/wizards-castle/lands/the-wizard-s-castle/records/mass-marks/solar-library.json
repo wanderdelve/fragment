@@ -1,0 +1,24 @@
+{
+  "id": "solar-library",
+  "kind": "stairs",
+  "from": {
+    "mass": "solar",
+    "at": [
+      1868.0,
+      10.0,
+      1832.0
+    ]
+  },
+  "to": {
+    "mass": "library",
+    "at": [
+      1868.0,
+      37.0,
+      1800.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T17:58:40Z"
+  }
+}

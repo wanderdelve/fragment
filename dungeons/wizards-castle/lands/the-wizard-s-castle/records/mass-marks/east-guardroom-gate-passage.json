@@ -1,0 +1,24 @@
+{
+  "id": "east-guardroom-gate-passage",
+  "kind": "door",
+  "from": {
+    "mass": "east-guardroom",
+    "at": [
+      2059.5,
+      10.0,
+      2419.0
+    ]
+  },
+  "to": {
+    "mass": "gate-passage",
+    "at": [
+      2056.5,
+      10.0,
+      2419.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

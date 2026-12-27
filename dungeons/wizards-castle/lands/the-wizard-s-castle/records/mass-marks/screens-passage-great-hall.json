@@ -1,0 +1,25 @@
+{
+  "id": "screens-passage-great-hall",
+  "kind": "door",
+  "path": "kitchens-great-hall",
+  "from": {
+    "mass": "screens-passage",
+    "at": [
+      2139.5,
+      10.0,
+      2019.0
+    ]
+  },
+  "to": {
+    "mass": "great-hall",
+    "at": [
+      2136.5,
+      10.0,
+      2019.0
+    ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:02Z"
+  }
+}

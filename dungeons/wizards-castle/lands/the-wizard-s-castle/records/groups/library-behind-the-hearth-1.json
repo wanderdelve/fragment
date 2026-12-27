@@ -1,0 +1,22 @@
+{
+  "id": "library-behind-the-hearth-1",
+  "name": "Library, behind the hearth 1",
+  "masses": [
+    "library-behind-the-hearth"
+  ],
+  "at": [
+    1938.0,
+    37.0,
+    1750.0
+  ],
+  "radius": 20.0,
+  "difficulty": "normal",
+  "tags": [
+    "imps",
+    "swarm"
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T16:11:25Z"
+  }
+}

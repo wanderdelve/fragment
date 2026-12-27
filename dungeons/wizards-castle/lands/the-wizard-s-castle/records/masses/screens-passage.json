@@ -1,0 +1,20 @@
+{
+  "id": "screens-passage",
+  "name": "Screens passage",
+  "space": "kitchens",
+  "shape": "box",
+  "at": [
+    2157.0,
+    10.0,
+    2005.5
+  ],
+  "size": [
+    36.0,
+    125.0
+  ],
+  "height": 27.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T04:48:01Z"
+  }
+}

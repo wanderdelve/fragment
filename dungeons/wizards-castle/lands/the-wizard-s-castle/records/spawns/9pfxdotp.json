@@ -1,0 +1,20 @@
+{
+  "id": "9pfxdotp",
+  "creature": "stock-gameplay:goblin-brawler",
+  "at": [
+    1865.4,
+    10.0,
+    2392.8
+  ],
+  "yaw": 157.0,
+  "group": "west-wall-hall-1",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "west-wall-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:59Z"
+  }
+}

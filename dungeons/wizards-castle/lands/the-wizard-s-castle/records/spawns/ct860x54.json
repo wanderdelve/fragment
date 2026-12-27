@@ -1,0 +1,20 @@
+{
+  "id": "ct860x54",
+  "creature": "stock-gameplay:goblin-cutthroat",
+  "at": [
+    2089.6,
+    10.0,
+    2293.0
+  ],
+  "yaw": 97.0,
+  "group": "courtyard-5",
+  "levels": [
+    10,
+    12
+  ],
+  "pack": "courtyard-5",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-26T20:15:28Z"
+  }
+}
