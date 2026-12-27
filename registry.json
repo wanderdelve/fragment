@@ -1128,6 +1128,73 @@
       "hash": "33af2139d009c87a890d5e382126d534deb6aceceac2a46db1e3e1a0989df0f6",
       "size": 728420,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.18/fragment-0.18-33af2139.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.19",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "wizards-castle",
+            "version": "0.2",
+            "hash": "e10585549089d46d5b1f04da5fd37d4d4dfd0c032b8780b27bfdbbaed386823a"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.9",
+            "hash": "e193e4a55d6bd788cfd83d78fbb3f5aeccf05e69049826198dc899646ee6fb1a"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.19",
+            "hash": "41c94b77bf3b7e6119c9af1403557c69a77ea2f2b34893b08e3560573bccf2c1"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "546dc0e3f0c30f8b8f993985c089a4a2cc58d813f6e07db2447b6e2e99c5a270",
+      "size": 728419,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.19/fragment-0.19-546dc0e3.zip"
     }
   ]
 }
