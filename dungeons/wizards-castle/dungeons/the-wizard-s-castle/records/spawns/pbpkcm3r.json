@@ -1,0 +1,11 @@
+{
+  "id": "pbpkcm3r",
+  "creature": "goblin-chief",
+  "at": [687.0, 0.0, -470.0],
+  "yaw": 90.0,
+  "group": "great-hall-1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-27T13:33:07Z"
+  }
+}
