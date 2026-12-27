@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.17",
+  "version": "0.18",
   "format": "1.9",
   "dependencies": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "slug": "stock-models",
-      "version": "1.0",
-      "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+      "version": "1.19",
+      "hash": "41c94b77bf3b7e6119c9af1403557c69a77ea2f2b34893b08e3560573bccf2c1"
     },
     {
       "slug": "stock-soundfonts",
