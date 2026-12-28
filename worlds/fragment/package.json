@@ -1,8 +1,8 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.21",
-  "format": "1.9",
+  "version": "0.22",
+  "format": "2.0",
   "dependencies": [
     {
       "slug": "stock-gameplay",
@@ -10,33 +10,33 @@
     },
     {
       "slug": "wizards-castle",
-      "version": "0.4",
-      "hash": "3eaccdac786f05f0fa8320d685e909f13c609a0aa2b2d7dea006f18567d594ff"
+      "version": "0.5",
+      "hash": "78bfa0f3eb526f4195f58dbaa23cd9c23f4811d7bae4e8cf7a0d55a78beb23da"
     },
     {
       "slug": "stock-objects",
-      "version": "1.9",
-      "hash": "e193e4a55d6bd788cfd83d78fbb3f5aeccf05e69049826198dc899646ee6fb1a"
+      "version": "1.11",
+      "hash": "25dcd65d851f798f18b0319187935b8a9f4ffba6fc5aef7a516fda7297f37916"
     },
     {
       "slug": "stock-audio",
-      "version": "1.0",
-      "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+      "version": "1.1",
+      "hash": "e45acaef98a1f5508bf03f01da7d076b5e169de226ba7f371be3e93aceea2685"
     },
     {
       "slug": "stock-grounds",
-      "version": "1.0",
-      "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+      "version": "1.2",
+      "hash": "218bc115ee1a5f7e5018abe17c5fdb12a155c95f7e80544332342f7c7e33ca2e"
     },
     {
       "slug": "stock-models",
-      "version": "1.19",
-      "hash": "41c94b77bf3b7e6119c9af1403557c69a77ea2f2b34893b08e3560573bccf2c1"
+      "version": "1.21",
+      "hash": "c07d30f3b11c27f8b98697fb7b953c10866d75e5ec826abc604659b8c59934ff"
     },
     {
       "slug": "stock-soundfonts",
-      "version": "1.0",
-      "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+      "version": "1.1",
+      "hash": "b95e007b236a37e7ae1e0ff894fe446cf6c5a0ad7506db7b3d7cefe903029a03"
     }
   ]
 }
