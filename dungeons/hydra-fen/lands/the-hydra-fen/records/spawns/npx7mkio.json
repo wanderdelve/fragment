@@ -1,0 +1,12 @@
+{
+  "id": "npx7mkio",
+  "creature": "stock-gameplay:drowned",
+  "at": [1772.5, null, 1937.2],
+  "yaw": 88.0,
+  "group": "sunken-colonnade-1",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:53Z"
+  }
+}

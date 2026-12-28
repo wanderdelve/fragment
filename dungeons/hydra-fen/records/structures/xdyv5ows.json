@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "ground": "f1",
+  "floors": [
+    {
+      "id": "f1",
+      "name": "Floor at 0 ft",
+      "y": 0.0,
+      "height": 24.0,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-56.0, -172.0, 56.0, -90.0]
+        },
+        {
+          "op": "add",
+          "rect": [56.0, -172.0, 111.0, -75.0]
+        },
+        {
+          "op": "add",
+          "rect": [-111.0, -90.0, 111.0, 0.0]
+        },
+        {
+          "op": "add",
+          "rect": [-111.0, -172.0, -56.0, -75.0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [111, 0],
+          "to": [-111, 0]
+        },
+        {
+          "from": [-111, 0],
+          "to": [-111, -172]
+        },
+        {
+          "from": [-111, -172],
+          "to": [111, -172]
+        },
+        {
+          "from": [111, -172],
+          "to": [111, 0]
+        },
+        {
+          "from": [56.0, -172.0],
+          "to": [56.0, -90.0]
+        },
+        {
+          "from": [-56.0, -90.0],
+          "to": [56.0, -90.0]
+        },
+        {
+          "from": [-56.0, -172.0],
+          "to": [-56.0, -90.0]
+        }
+      ],
+      "areas": [
+        [
+          [111, 0],
+          [-111, 0],
+          [-111, -172],
+          [111, -172]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [111, 0],
+          "to": [-111, 0]
+        },
+        {
+          "from": [-111, 0],
+          "to": [-111, -172],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 40.0,
+              "width": 12.0,
+              "height": 14.0
+            }
+          ]
+        },
+        {
+          "from": [-111, -172],
+          "to": [-56, -172]
+        },
+        {
+          "from": [-56, -172],
+          "to": [56, -172],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 50.0,
+              "width": 12.0,
+              "height": 14.0
+            }
+          ]
+        },
+        {
+          "from": [56, -172],
+          "to": [111, -172]
+        },
+        {
+          "from": [111, -172],
+          "to": [111, 0]
+        },
+        {
+          "from": [56, -172],
+          "to": [56, -90]
+        },
+        {
+          "from": [-56, -90],
+          "to": [56, -90],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 50.0,
+              "width": 12.0,
+              "height": 14.0
+            }
+          ]
+        },
+        {
+          "from": [-56, -172],
+          "to": [-56, -90]
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Altar stair",
+          "outline": [
+            [55.0, -91.0],
+            [-55.0, -91.0],
+            [-55.0, -171.0],
+            [55.0, -171.0]
+          ],
+          "mass": "altar-stair",
+          "drafted": "6876b1fcbebda492"
+        },
+        {
+          "name": "North hall",
+          "outline": [
+            [-57.0, -89.0],
+            [57.0, -89.0],
+            [57.0, -171.0],
+            [110.0, -171.0],
+            [110.0, -1.0],
+            [-110.0, -1.0],
+            [-110.0, -171.0],
+            [-57.0, -171.0]
+          ],
+          "mass": "shrine-galleries",
+          "drafted": "d39af35b396dc920.0f277b26c12a4efa.1d8e8d01b63185e8",
+          "masses": ["east-wing", "shrine-galleries", "west-wing"]
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:jan0jadh",
+          "at": [-40, -45],
+          "yaw": 20,
+          "scale": 1,
+          "height": 3.66,
+          "footprint": {
+            "rect": [12.0, 12.0]
+          }
+        },
+        {
+          "type": "stock-objects:0p1ajfua",
+          "at": [25, -50],
+          "yaw": 0,
+          "scale": 1.2,
+          "height": 1.26,
+          "footprint": {
+            "open": 10.18
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [-104, -8],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [104, -8],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [-104, -84],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [104, -84],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:9ukclpfu",
+          "at": [92, -58],
+          "yaw": 90,
+          "scale": 1,
+          "height": 3.26,
+          "footprint": {
+            "rect": [11.45, 4.8]
+          }
+        },
+        {
+          "type": "stock-objects:bruin008",
+          "at": [-100, -112],
+          "yaw": 90,
+          "scale": 1.2,
+          "height": 7.15,
+          "footprint": {
+            "rect": [6.97, 4.8]
+          }
+        },
+        {
+          "type": "stock-objects:dvkx32eo",
+          "at": [-98, -160],
+          "yaw": 0,
+          "scale": 1,
+          "height": 4.3,
+          "footprint": {
+            "rect": [5.0, 4.54]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [-62, -165],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [62, -165],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:n2t62b6z",
+          "at": [88, -118],
+          "yaw": 40,
+          "scale": 1,
+          "height": 5.62,
+          "footprint": {
+            "rect": [13.0, 13.0]
+          }
+        },
+        {
+          "type": "stock-objects:2h3hu1kr",
+          "at": [45, -100],
+          "yaw": 0,
+          "scale": 1,
+          "height": 0.58,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:c4z2co6y",
+          "at": [45, -162],
+          "yaw": 0,
+          "scale": 1,
+          "height": 0.78,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [-48, -100],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        },
+        {
+          "type": "stock-objects:b1ii2dxz",
+          "at": [48, -130],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.95,
+          "footprint": {
+            "rect": [2.15, 2.15]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "name": "Floor at 24 ft",
+      "y": 24.0,
+      "height": 30.0,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-56.0, -172.0, 56.0, -90.0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [56, -90],
+          "to": [-56, -90]
+        },
+        {
+          "from": [-56, -90],
+          "to": [-56, -172]
+        },
+        {
+          "from": [-56, -172],
+          "to": [56, -172]
+        },
+        {
+          "from": [56, -172],
+          "to": [56, -90]
+        }
+      ],
+      "areas": [
+        [
+          [56, -90],
+          [-56, -90],
+          [-56, -172],
+          [56, -172]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [56, -90],
+          "to": [-56, -90]
+        },
+        {
+          "from": [-56, -90],
+          "to": [-56, -172]
+        },
+        {
+          "from": [-56, -172],
+          "to": [56, -172]
+        },
+        {
+          "from": [56, -172],
+          "to": [56, -90]
+        }
+      ],
+      "rooms": [
+        {
+          "name": "The high altar",
+          "outline": [
+            [55.0, -91.0],
+            [-55.0, -91.0],
+            [-55.0, -171.0],
+            [55.0, -171.0]
+          ],
+          "mass": "the-high-altar",
+          "drafted": "f524350c958a572d"
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:npfkkns8",
+          "at": [42, -150],
+          "yaw": 0,
+          "scale": 1,
+          "height": 7.98,
+          "footprint": {
+            "rect": [12.3, 16.2]
+          }
+        },
+        {
+          "type": "stock-objects:4eq374xw",
+          "at": [25, -100],
+          "yaw": 0,
+          "scale": 0.8,
+          "height": 13.0,
+          "footprint": {
+            "circle": 5.45
+          }
+        },
+        {
+          "type": "stock-objects:4eq374xw",
+          "at": [25, -164],
+          "yaw": 0,
+          "scale": 0.8,
+          "height": 13.0,
+          "footprint": {
+            "circle": 5.45
+          }
+        },
+        {
+          "type": "stock-objects:smq0dyyf",
+          "at": [-36, -155],
+          "yaw": 30,
+          "scale": 1,
+          "height": 2.45,
+          "footprint": {
+            "rect": [13.8, 13.8]
+          }
+        },
+        {
+          "type": "stock-objects:c4z2co6y",
+          "at": [50, -112],
+          "yaw": 0,
+          "scale": 1,
+          "height": 0.78,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:hqcmyh3b",
+          "at": [30, -138],
+          "yaw": 0,
+          "scale": 1,
+          "height": 1.55,
+          "footprint": {
+            "open": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "f1",
+      "upper": "f2",
+      "foot": [-32.6, -131.0],
+      "head": [-4.0, -131.0],
+      "width": 8.0,
+      "rail": true
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-111, -90],
+        [111, -90],
+        [111, 0],
+        [-111, 0]
+      ],
+      "y": 24,
+      "style": "flat"
+    },
+    {
+      "outline": [
+        [-111, -172],
+        [-56, -172],
+        [-56, -90],
+        [-111, -90]
+      ],
+      "y": 24,
+      "style": "flat"
+    },
+    {
+      "outline": [
+        [56, -172],
+        [111, -172],
+        [111, -90],
+        [56, -90]
+      ],
+      "y": 24,
+      "style": "flat"
+    },
+    {
+      "outline": [
+        [-56, -172],
+        [56, -172],
+        [56, -90],
+        [-56, -90]
+      ],
+      "y": 54,
+      "style": "hip"
+    }
+  ],
+  "name": "Drowned Shrine",
+  "draft": {
+    "land": "the-hydra-fen",
+    "flow": "the-hydra-fen",
+    "structure": "Drowned Shrine",
+    "unsettled": []
+  },
+  "id": "xdyv5ows",
+  "theme": "stock-objects:drowned",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:55:31Z"
+  }
+}

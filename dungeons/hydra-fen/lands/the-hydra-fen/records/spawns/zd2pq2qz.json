@@ -1,0 +1,12 @@
+{
+  "id": "zd2pq2qz",
+  "creature": "stock-gameplay:lizardfolk-warrior",
+  "at": [1407.0, null, 2738.6],
+  "yaw": 325.0,
+  "group": "stilt-village-1",
+  "levels": [12, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:43Z"
+  }
+}

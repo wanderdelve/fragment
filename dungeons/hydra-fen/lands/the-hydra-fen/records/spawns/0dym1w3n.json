@@ -1,0 +1,12 @@
+{
+  "id": "0dym1w3n",
+  "creature": "stock-gameplay:river-crocodile",
+  "at": [1325.0, null, 2100.5],
+  "yaw": 336.0,
+  "group": "mudscale",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:17Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "12vc7wtj",
+  "creature": "stock-gameplay:lizardfolk-javelineer",
+  "at": [1255.0, null, 2609.3],
+  "yaw": 62.0,
+  "group": "stilt-village-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:45Z"
+  }
+}

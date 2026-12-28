@@ -1,0 +1,15 @@
+{
+  "id": "rotting-boats-1",
+  "name": "Rotting boats 1",
+  "masses": ["rotting-boats"],
+  "at": [2334.0, 11.25, 2829.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["drowned", "bog-bodies"],
+  "note": "the drowned crews",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:54Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bone-shore-the-wallow",
+  "kind": "gap",
+  "path": "bone-shore-the-wallow",
+  "from": {
+    "mass": "bone-shore",
+    "at": [2127.0, 10.5, 865.0]
+  },
+  "to": {
+    "mass": "the-wallow",
+    "at": [2080.0, 10.5, 886.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

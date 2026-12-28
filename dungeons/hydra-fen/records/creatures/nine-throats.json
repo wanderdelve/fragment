@@ -1,0 +1,57 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "hydra",
+    "scale": 1.4
+  },
+  "reaction": "hostile",
+  "name": "Nine-Throats",
+  "id": "nine-throats",
+  "family": "hydras",
+  "classification": "boss",
+  "levels": [14, 14],
+  "attack": {
+    "speed": 2.0
+  },
+  "health": 0.85,
+  "damage": 0.75,
+  "armor": 1.0,
+  "tags": ["melee"],
+  "abilities": ["fen/acidSpray", "stock-gameplay:beast/rend", "stock-gameplay:beast/bite"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["fen/acidSpray", "stock-gameplay:beast/rend", "stock-gameplay:beast/bite"]
+  },
+  "phases": [
+    {
+      "name": "A head grows",
+      "starts": {
+        "healthBelow": 75
+      },
+      "enter": "fen/growHead",
+      "untouchable": 3
+    },
+    {
+      "name": "Another",
+      "starts": {
+        "healthBelow": 50
+      },
+      "enter": "fen/growHead",
+      "untouchable": 3
+    },
+    {
+      "name": "Nine throats",
+      "starts": {
+        "healthBelow": 25
+      },
+      "enter": "fen/growHead",
+      "untouchable": 3
+    }
+  ],
+  "bossTrack": "stock-audio:many-heads",
+  "notes": "The hydra of the Wallow. Bites, rends and sprays bile in a cone in front of it, which goes on burning: stand to its side. At 75%, 50% and 25% a new head splits from a wounded neck: it heals a little and hits 15% harder each time. Burning the stumps to stop it waits for dungeon state.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:12:05Z"
+  }
+}

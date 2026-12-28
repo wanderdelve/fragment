@@ -1,0 +1,12 @@
+{
+  "id": "0do38slp",
+  "creature": "stock-gameplay:hydra-brood",
+  "at": [2653.9, null, 1241.0],
+  "yaw": 18.0,
+  "group": "brood-shallows-1",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:00Z"
+  }
+}

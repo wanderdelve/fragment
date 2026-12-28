@@ -1,0 +1,275 @@
+{
+  "id": "fen",
+  "abilities": [
+    {
+      "id": "raiseDrowned",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 40,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Raise the Drowned",
+        "description": "Sinks into the pool, and two of the drowned climb out of it.",
+        "target": "none",
+        "school": "shadow",
+        "gcd": 1,
+        "cooldown": 40,
+        "effects": [
+          {
+            "type": "summon",
+            "creature": "pool-drowned",
+            "count": 3,
+            "radius": 18
+          }
+        ],
+        "animation": "castBig",
+        "visuals": [
+          {
+            "effect": "shockwave",
+            "when": "impact",
+            "colors": ["#24343a", "#6a8a84"],
+            "on": "caster",
+            "at": "feet",
+            "facing": "ground",
+            "sizeEnd": 36,
+            "lifetime": 0.7,
+            "opacity": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "goadPack",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 0,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Goad the Pack",
+        "description": "Cracks the chain over the crocodiles, and they fall on their prey in a frenzy.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "allies",
+            "status": "stock-gameplay:humanoid/frenzied",
+            "radius": 60
+          },
+          {
+            "type": "status",
+            "affects": "allies",
+            "status": "stock-gameplay:humanoid/driven",
+            "radius": 60
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "shield",
+            "when": "cast",
+            "colors": ["#9a2e22", "#e8c090"],
+            "on": "caster",
+            "scale": 1.4,
+            "opacity": 0.5,
+            "duration": 1
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.35,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "growHead",
+      "params": {
+        "healing": {
+          "name": "Healing",
+          "default": 60,
+          "min": 1,
+          "max": 500,
+          "at": ["effects.0.amount"]
+        }
+      },
+      "ability": {
+        "name": "Grow a Head",
+        "description": "A new head splits from a wounded neck. Its wounds close a little, and it bites harder from then on.",
+        "target": "self",
+        "school": "nature",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "heal",
+            "affects": "self",
+            "amount": 60
+          },
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "fen/headGrown"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "motes",
+            "when": "cast",
+            "colors": ["#3a5a2a", "#a8c060"],
+            "on": "caster",
+            "duration": 1,
+            "rate": 30,
+            "radius": 3,
+            "gravity": -2,
+            "lifetime": 1
+          },
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#3a5a2a", "#a8c060"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.45,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "acidSpray",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 12,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 14,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "radius": {
+          "name": "Radius",
+          "default": 30,
+          "min": 3,
+          "max": 60,
+          "at": ["effects.0.radius"]
+        }
+      },
+      "ability": {
+        "name": "Acid Spray",
+        "description": "Sprays bile in a cone in front of it, which goes on burning.",
+        "target": "none",
+        "school": "nature",
+        "gcd": 1,
+        "cooldown": 14,
+        "castTime": 1.5,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "enemies",
+            "radius": 30,
+            "cone": 60,
+            "amount": 12
+          },
+          {
+            "type": "status",
+            "affects": "enemies",
+            "radius": 30,
+            "cone": 60,
+            "status": "fen/bile"
+          }
+        ],
+        "animation": "breath",
+        "visuals": [
+          {
+            "effect": "cone",
+            "when": "impact",
+            "colors": ["#6a8a1a", "#d0e070"],
+            "on": "caster",
+            "scale": 1.5,
+            "duration": 0.8,
+            "opacity": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.25,
+            "pitchVariation": 0.2
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "id": "fen/headGrown",
+      "name": "Another Head",
+      "kind": "buff",
+      "description": "One more head: doing 15% more damage.",
+      "duration": 0,
+      "stacking": "stack",
+      "maxStacks": 3,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.15
+        }
+      ]
+    },
+    {
+      "id": "fen/bile",
+      "name": "Bile",
+      "kind": "debuff",
+      "dispel": "poison",
+      "description": "Burning with hydra bile.",
+      "duration": 8,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "school": "nature",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}

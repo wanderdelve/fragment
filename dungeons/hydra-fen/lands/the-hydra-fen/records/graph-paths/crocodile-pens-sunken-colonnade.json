@@ -1,0 +1,10 @@
+{
+  "id": "crocodile-pens-sunken-colonnade",
+  "between": ["crocodile-pens", "sunken-colonnade"],
+  "gate": true,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:30:42Z"
+  }
+}

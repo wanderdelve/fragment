@@ -1,0 +1,15 @@
+{
+  "id": "causeway-1",
+  "name": "Causeway 1",
+  "masses": ["causeway"],
+  "at": [1893.0, 10.0, 3229.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "melee", "archer"],
+  "note": "hunters at the causeway's near end",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:52Z"
+  }
+}

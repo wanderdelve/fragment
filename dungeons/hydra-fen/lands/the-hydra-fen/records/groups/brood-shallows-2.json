@@ -1,0 +1,15 @@
+{
+  "id": "brood-shallows-2",
+  "name": "Brood shallows 2",
+  "masses": ["brood-shallows"],
+  "at": [2527.0, 10.0, 1096.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["hydras", "tough"],
+  "note": "a young brood hydra",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:56Z"
+  }
+}

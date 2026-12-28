@@ -1,0 +1,15 @@
+{
+  "id": "rotting-boats-2",
+  "name": "Rotting boats 2",
+  "masses": ["rotting-boats"],
+  "at": [2517.0, 11.09375, 2895.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["eels", "crocodiles", "mixed"],
+  "note": "eels in a sunk hull",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:54Z"
+  }
+}

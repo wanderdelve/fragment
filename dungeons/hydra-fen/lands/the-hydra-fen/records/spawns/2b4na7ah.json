@@ -1,0 +1,13 @@
+{
+  "id": "2b4na7ah",
+  "creature": "stock-gameplay:lizardfolk-priestess",
+  "at": [2885.0, 35.4, 1430.0],
+  "yaw": 62.0,
+  "group": "the-reedmother",
+  "levels": [14, 14],
+  "kind": "the-reedmother",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:06:15Z"
+  }
+}

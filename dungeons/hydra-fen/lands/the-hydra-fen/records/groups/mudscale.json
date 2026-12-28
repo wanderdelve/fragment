@@ -1,0 +1,16 @@
+{
+  "id": "mudscale",
+  "name": "Mudscale",
+  "named": true,
+  "masses": ["crocodile-pens"],
+  "at": [1330.0, 11.5, 2108.0],
+  "radius": 60.0,
+  "difficulty": "deadly",
+  "tags": ["lizardfolk", "crocodiles", "solo"],
+  "note": "Mudscale, with his crocodiles",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:58Z"
+  }
+}

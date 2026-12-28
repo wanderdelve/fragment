@@ -1,0 +1,15 @@
+{
+  "id": "causeway-3",
+  "name": "Causeway 3",
+  "masses": ["causeway"],
+  "at": [1709.0, 10.0, 2993.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "amphen", "mixed"],
+  "note": "a hunter and his frogs",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:52Z"
+  }
+}

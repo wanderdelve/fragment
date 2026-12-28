@@ -1,0 +1,14 @@
+{
+  "id": "pilgrim-s-pool",
+  "name": "Pilgrim's pool",
+  "type": "surface",
+  "space": "pilgrim-s-pool",
+  "shape": "round",
+  "at": [2270.0, 10.0, 1930.0],
+  "radius": 170.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "landing-causeway",
+  "kind": "gap",
+  "path": "landing-causeway",
+  "from": {
+    "mass": "landing",
+    "at": [2001.0, 10.5, 3371.0]
+  },
+  "to": {
+    "mass": "causeway",
+    "at": [1835.0, 10.5, 3164.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shrine-galleries-3",
+  "name": "East wing 1",
+  "masses": ["east-wing"],
+  "at": [2925.0, 11.4, 1395.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["lizardfolk", "mixed"],
+  "note": "the Reedmother's attendants",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:59Z"
+  }
+}

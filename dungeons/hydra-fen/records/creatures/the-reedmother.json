@@ -1,0 +1,83 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "lizardfolk",
+    "scale": 1.25,
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered"
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "The Reedmother",
+  "id": "the-reedmother",
+  "family": "lizardfolk",
+  "classification": "boss",
+  "levels": [14, 14],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "nature"
+  },
+  "health": 0.8,
+  "damage": 2.2,
+  "armor": 0.85,
+  "tags": ["caster"],
+  "abilities": [
+    "stock-gameplay:ranged/thornBolt",
+    {
+      "id": "stock-gameplay:humanoid/wallowBlessing",
+      "params": {
+        "cooldown": 14.0
+      }
+    },
+    {
+      "id": "stock-gameplay:humanoid/callBrood",
+      "params": {
+        "cooldown": 30.0
+      }
+    }
+  ],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:humanoid/callBrood", "stock-gameplay:humanoid/wallowBlessing", "stock-gameplay:ranged/thornBolt"]
+  },
+  "phases": [
+    {
+      "name": "The brood answers",
+      "starts": {
+        "healthBelow": 60
+      },
+      "enter": "stock-gameplay:humanoid/callBrood"
+    },
+    {
+      "name": "The mother's song",
+      "starts": {
+        "healthBelow": 30
+      },
+      "enter": "stock-gameplay:humanoid/wallowBlessing",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["stock-gameplay:humanoid/wallowBlessing", "stock-gameplay:humanoid/callBrood", "stock-gameplay:ranged/thornBolt"]
+      }
+    }
+  ],
+  "bossTrack": "stock-audio:altar-drums",
+  "notes": "The hydra's priestess, on the High altar. Throws thorn bolts and calls two of the brood every 30 s, and again at 60%. Her Wallow Blessing heals everything near her: interrupt it. At 30% she sings it first whenever she can.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:12:26Z"
+  }
+}

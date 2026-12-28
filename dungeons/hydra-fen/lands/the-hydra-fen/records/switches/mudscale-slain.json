@@ -1,0 +1,11 @@
+{
+  "id": "mudscale-slain",
+  "name": "Mudscale slain",
+  "when": {
+    "groupDead": "mudscale"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:30:42Z"
+  }
+}

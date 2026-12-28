@@ -1,0 +1,15 @@
+{
+  "id": "sunken-colonnade-1",
+  "name": "Sunken colonnade 1",
+  "masses": ["sunken-colonnade"],
+  "at": [1777.0, 11.25, 1945.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["drowned", "swarm"],
+  "note": "drowned among the columns",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:54Z"
+  }
+}

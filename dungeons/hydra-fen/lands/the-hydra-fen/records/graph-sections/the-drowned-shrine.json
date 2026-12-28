@@ -1,0 +1,11 @@
+{
+  "id": "the-drowned-shrine",
+  "name": "The Drowned Shrine",
+  "order": 2,
+  "spaces": ["sunken-colonnade", "pilgrim-s-pool", "dry-dais", "shrine-galleries", "the-high-altar"],
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

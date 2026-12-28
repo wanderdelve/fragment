@@ -1,0 +1,73 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "lizardfolk",
+    "scale": 1.3,
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Mudscale",
+  "id": "mudscale",
+  "family": "lizardfolk",
+  "classification": "boss",
+  "levels": [14, 14],
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.0,
+  "damage": 0.8,
+  "armor": 1.0,
+  "tags": ["melee"],
+  "abilities": [
+    "stock-gameplay:humanoid/strike",
+    "stock-gameplay:humanoid/chainWhip",
+    {
+      "id": "stock-gameplay:humanoid/callCrocodile",
+      "params": {
+        "cooldown": 25.0
+      }
+    }
+  ],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:humanoid/callCrocodile", "stock-gameplay:humanoid/chainWhip", "stock-gameplay:humanoid/strike"]
+  },
+  "phases": [
+    {
+      "name": "The whistle",
+      "starts": {
+        "healthBelow": 70
+      },
+      "enter": "stock-gameplay:humanoid/callCrocodile"
+    },
+    {
+      "name": "The pack let loose",
+      "starts": {
+        "healthBelow": 40
+      },
+      "enter": "fen/goadPack",
+      "untouchable": 2
+    }
+  ],
+  "bossTrack": "stock-audio:den-of-teeth",
+  "notes": "The tamer of the Crocodile pens, with two crocodiles at heel. Whips with a chain that slows, and whistles a fresh crocodile out of the water every 25 s and again at 70%. At 40% he goads every crocodile near him into a frenzy, so kill them as they come.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:10:29Z"
+  }
+}

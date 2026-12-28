@@ -1,0 +1,12 @@
+{
+  "id": "7qey1g1t",
+  "creature": "stock-gameplay:bog-body",
+  "at": [1869.0, null, 1779.0],
+  "yaw": 233.0,
+  "group": "sunken-colonnade-3",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:54Z"
+  }
+}

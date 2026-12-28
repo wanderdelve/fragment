@@ -1,0 +1,18 @@
+{
+  "id": "sunken-colonnade-pilgrim-s-pool",
+  "kind": "gap",
+  "path": "sunken-colonnade-pilgrim-s-pool",
+  "from": {
+    "mass": "sunken-colonnade",
+    "at": [1925.0, 10.5, 1879.0]
+  },
+  "to": {
+    "mass": "pilgrim-s-pool",
+    "at": [2106.0, 10.5, 1906.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

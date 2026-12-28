@@ -1,0 +1,13 @@
+{
+  "id": "bvjux7zy",
+  "creature": "stock-gameplay:hydra",
+  "at": [1790.0, null, 1010.0],
+  "yaw": 101.0,
+  "group": "nine-throats",
+  "levels": [14, 14],
+  "kind": "nine-throats",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:06:16Z"
+  }
+}

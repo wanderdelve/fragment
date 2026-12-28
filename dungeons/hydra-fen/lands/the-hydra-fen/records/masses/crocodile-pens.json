@@ -1,0 +1,14 @@
+{
+  "id": "crocodile-pens",
+  "name": "Crocodile pens",
+  "type": "surface",
+  "space": "crocodile-pens",
+  "shape": "round",
+  "at": [1330.0, 10.0, 2140.0],
+  "radius": 210.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

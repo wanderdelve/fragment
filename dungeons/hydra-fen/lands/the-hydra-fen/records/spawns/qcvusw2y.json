@@ -1,0 +1,12 @@
+{
+  "id": "qcvusw2y",
+  "creature": "stock-gameplay:lizardfolk-javelineer",
+  "at": [2911.6, 11.4, 1506.7],
+  "yaw": 213.0,
+  "group": "shrine-galleries-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:57Z"
+  }
+}

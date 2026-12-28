@@ -1,0 +1,15 @@
+{
+  "id": "stilt-village-2",
+  "name": "Stilt village 2",
+  "masses": ["stilt-village"],
+  "at": [1264.0, 11.25, 2610.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "archer"],
+  "note": "lookouts under the huts",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:53Z"
+  }
+}

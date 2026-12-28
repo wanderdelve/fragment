@@ -1,0 +1,18 @@
+{
+  "id": "pilgrim-s-pool-dry-dais",
+  "kind": "gap",
+  "path": "pilgrim-s-pool-dry-dais",
+  "from": {
+    "mass": "pilgrim-s-pool",
+    "at": [2425.0, 11.9, 1871.0]
+  },
+  "to": {
+    "mass": "dry-dais",
+    "at": [2650.0, 11.9, 1550.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:54:14Z"
+  }
+}

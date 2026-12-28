@@ -1,0 +1,18 @@
+{
+  "id": "causeway-rotting-boats",
+  "kind": "gap",
+  "path": "causeway-rotting-boats",
+  "from": {
+    "mass": "causeway",
+    "at": [1852.0, 10.5, 3098.0]
+  },
+  "to": {
+    "mass": "rotting-boats",
+    "at": [2212.0, 10.5, 2947.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

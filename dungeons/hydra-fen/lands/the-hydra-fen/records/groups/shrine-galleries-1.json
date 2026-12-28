@@ -1,0 +1,15 @@
+{
+  "id": "shrine-galleries-1",
+  "name": "West wing 1",
+  "masses": ["west-wing"],
+  "at": [2780.0, 11.4, 1405.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "healer", "melee"],
+  "note": "priests tending the braziers",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:36Z"
+  }
+}

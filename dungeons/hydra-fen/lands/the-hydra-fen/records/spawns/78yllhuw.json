@@ -1,0 +1,12 @@
+{
+  "id": "78yllhuw",
+  "creature": "stock-gameplay:river-crocodile",
+  "at": [1793.0, null, 3126.0],
+  "yaw": 86.0,
+  "group": "causeway-2",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:40Z"
+  }
+}

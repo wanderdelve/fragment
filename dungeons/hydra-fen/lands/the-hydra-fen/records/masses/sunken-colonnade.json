@@ -1,0 +1,15 @@
+{
+  "id": "sunken-colonnade",
+  "name": "Sunken colonnade",
+  "type": "surface",
+  "space": "sunken-colonnade",
+  "shape": "box",
+  "at": [1800.0, 10.0, 1860.0],
+  "size": [260.0, 320.0],
+  "turn": 15.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "stilt-village-1",
+  "name": "Stilt village 1",
+  "masses": ["stilt-village"],
+  "at": [1398.0, 11.5, 2739.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["lizardfolk", "melee", "caster"],
+  "note": "the village's fire",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:53Z"
+  }
+}

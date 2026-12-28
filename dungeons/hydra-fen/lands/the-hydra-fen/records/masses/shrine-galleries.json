@@ -1,0 +1,15 @@
+{
+  "id": "shrine-galleries",
+  "name": "North hall",
+  "space": "shrine-galleries",
+  "structure": "Drowned Shrine",
+  "shape": "box",
+  "at": [2850.0, 11.4, 1501.0],
+  "size": [220.0, 88.0],
+  "height": 24.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:33Z"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pilgrim-laid-to-rest",
+  "name": "Pilgrim laid to rest",
+  "when": {
+    "groupDead": "the-drowned-pilgrim"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:03:13Z"
+  }
+}

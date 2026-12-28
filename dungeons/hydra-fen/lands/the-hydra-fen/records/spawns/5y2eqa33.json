@@ -1,0 +1,12 @@
+{
+  "id": "5y2eqa33",
+  "creature": "stock-gameplay:eel",
+  "at": [2525.8, null, 2893.3],
+  "yaw": 63.0,
+  "group": "rotting-boats-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:50Z"
+  }
+}

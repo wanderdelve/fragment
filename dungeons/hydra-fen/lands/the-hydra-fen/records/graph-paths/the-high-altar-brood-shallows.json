@@ -1,0 +1,10 @@
+{
+  "id": "the-high-altar-brood-shallows",
+  "between": ["the-high-altar", "brood-shallows"],
+  "gate": true,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

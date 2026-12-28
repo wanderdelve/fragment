@@ -1,0 +1,11 @@
+{
+  "id": "reedmother-slain",
+  "name": "Reedmother slain",
+  "when": {
+    "groupDead": "the-reedmother"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:03:13Z"
+  }
+}

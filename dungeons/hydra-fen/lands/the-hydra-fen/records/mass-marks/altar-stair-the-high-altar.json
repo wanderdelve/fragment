@@ -1,0 +1,18 @@
+{
+  "id": "altar-stair-the-high-altar",
+  "kind": "stairs",
+  "path": "shrine-galleries-the-high-altar",
+  "from": {
+    "mass": "altar-stair",
+    "at": [2810.0, 11.9, 1415.0]
+  },
+  "to": {
+    "mass": "the-high-altar",
+    "at": [2846.0, 35.9, 1415.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:37Z"
+  }
+}

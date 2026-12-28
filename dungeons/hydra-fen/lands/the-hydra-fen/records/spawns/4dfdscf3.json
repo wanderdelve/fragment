@@ -1,0 +1,12 @@
+{
+  "id": "4dfdscf3",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [1706.7, null, 3001.7],
+  "yaw": 101.0,
+  "group": "causeway-3",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:42Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "stilt-village-3",
+  "name": "Stilt village 3",
+  "masses": ["stilt-village"],
+  "at": [1563.0, 11.25, 2618.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "healer", "melee"],
+  "note": "a shaman and her guards",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:53Z"
+  }
+}

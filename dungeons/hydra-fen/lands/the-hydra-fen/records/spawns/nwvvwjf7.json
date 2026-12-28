@@ -1,0 +1,12 @@
+{
+  "id": "nwvvwjf7",
+  "creature": "stock-gameplay:hydra-brood",
+  "at": [2671.0, null, 1024.5],
+  "yaw": 64.0,
+  "group": "brood-shallows-patrol-1",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:03Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "3ylxz2zj",
+  "creature": "stock-gameplay:lizardfolk-hunter",
+  "at": [2919.0, 11.4, 1388.3],
+  "yaw": 185.0,
+  "group": "shrine-galleries-3",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:59Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "extf64k7",
+  "creature": "stock-gameplay:lizardfolk-hunter",
+  "at": [1717.7, null, 2990.8],
+  "yaw": 62.0,
+  "group": "causeway-3",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:41Z"
+  }
+}

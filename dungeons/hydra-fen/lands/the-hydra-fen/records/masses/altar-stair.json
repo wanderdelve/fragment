@@ -1,0 +1,15 @@
+{
+  "id": "altar-stair",
+  "name": "Altar stair",
+  "space": "the-high-altar",
+  "structure": "Drowned Shrine",
+  "shape": "box",
+  "at": [2850.0, 11.4, 1415.0],
+  "size": [110.0, 80.0],
+  "height": 24.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:33Z"
+  }
+}

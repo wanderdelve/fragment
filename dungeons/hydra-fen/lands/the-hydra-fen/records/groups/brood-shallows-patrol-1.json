@@ -1,0 +1,18 @@
+{
+  "id": "brood-shallows-patrol-1",
+  "name": "Brood shallows patrol 1",
+  "masses": ["brood-shallows"],
+  "at": [2680.0, 10.0, 1025.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["hydras", "lizardfolk", "mixed"],
+  "path": [
+    [2575.0, 10.0, 1006.0]
+  ],
+  "note": "keepers driving the brood",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:57Z"
+  }
+}

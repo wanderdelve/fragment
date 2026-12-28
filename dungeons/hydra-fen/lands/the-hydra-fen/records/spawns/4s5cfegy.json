@@ -1,0 +1,12 @@
+{
+  "id": "4s5cfegy",
+  "creature": "stock-gameplay:lizardfolk-warrior",
+  "at": [2910.5, 11.4, 1522.8],
+  "yaw": 185.0,
+  "group": "shrine-galleries-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:57Z"
+  }
+}

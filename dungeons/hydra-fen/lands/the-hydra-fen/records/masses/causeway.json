@@ -1,0 +1,15 @@
+{
+  "id": "causeway",
+  "name": "Causeway",
+  "type": "surface",
+  "space": "causeway",
+  "shape": "box",
+  "at": [1800.0, 10.0, 3120.0],
+  "size": [120.0, 520.0],
+  "turn": -38.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

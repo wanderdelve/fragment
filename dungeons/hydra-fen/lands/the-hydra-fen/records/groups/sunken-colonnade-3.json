@@ -1,0 +1,15 @@
+{
+  "id": "sunken-colonnade-3",
+  "name": "Sunken colonnade 3",
+  "masses": ["sunken-colonnade"],
+  "at": [1869.0, 10.84375, 1779.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["bog-bodies", "tough"],
+  "note": "a bog body half out of the mud",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:55Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "shrine-steps-brood-shallows",
+  "kind": "gap",
+  "path": "the-high-altar-brood-shallows",
+  "from": {
+    "mass": "shrine-steps",
+    "at": [2838.0, 11.9, 1335.0]
+  },
+  "to": {
+    "mass": "brood-shallows",
+    "at": [2751.0, 10.5, 1301.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:03:06Z"
+  }
+}

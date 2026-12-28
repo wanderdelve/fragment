@@ -1,0 +1,15 @@
+{
+  "id": "west-wing",
+  "name": "West wing",
+  "space": "shrine-galleries",
+  "structure": "Drowned Shrine",
+  "shape": "box",
+  "at": [2766.5, 11.4, 1422.5],
+  "size": [53.0, 95.0],
+  "height": 24.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:33Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dwy3gd6f",
+  "creature": "stock-gameplay:amphen-spearthrower",
+  "at": [1703.2, null, 2986.1],
+  "yaw": 316.0,
+  "group": "causeway-3",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:42Z"
+  }
+}

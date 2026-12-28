@@ -1,0 +1,12 @@
+{
+  "id": "trf7e290",
+  "creature": "stock-gameplay:banded-lizard",
+  "at": [2333.0, null, 840.7],
+  "yaw": 222.0,
+  "group": "bone-shore-1",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:04Z"
+  }
+}

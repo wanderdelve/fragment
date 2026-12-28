@@ -1,0 +1,16 @@
+{
+  "id": "ngn67w8o",
+  "creature": "stock-gameplay:bog-body",
+  "at": [2375.0, null, 1930.0],
+  "yaw": 86.0,
+  "group": "the-drowned-pilgrim",
+  "levels": [14, 14],
+  "kind": "the-drowned-pilgrim",
+  "spots": {
+    "pool": [2300, 7.25, 1930]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:07:12Z"
+  }
+}

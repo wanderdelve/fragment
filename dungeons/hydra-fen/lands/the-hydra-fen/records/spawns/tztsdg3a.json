@@ -1,0 +1,12 @@
+{
+  "id": "tztsdg3a",
+  "creature": "stock-gameplay:lizardfolk-shaman",
+  "at": [1745.0, null, 1831.2],
+  "yaw": 128.0,
+  "group": "sunken-colonnade-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:54Z"
+  }
+}

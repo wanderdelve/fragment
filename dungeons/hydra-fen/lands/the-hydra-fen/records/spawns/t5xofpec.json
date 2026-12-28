@@ -1,0 +1,12 @@
+{
+  "id": "t5xofpec",
+  "creature": "stock-gameplay:lizardfolk-javelineer",
+  "at": [1884.0, null, 3229.6],
+  "yaw": 336.0,
+  "group": "causeway-1",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:40Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "causeway-2",
+  "name": "Causeway 2",
+  "masses": ["causeway"],
+  "at": [1793.0, 10.0, 3126.0],
+  "radius": 40.0,
+  "difficulty": "easy",
+  "tags": ["crocodiles"],
+  "note": "a crocodile basking in the reeds",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:52Z"
+  }
+}

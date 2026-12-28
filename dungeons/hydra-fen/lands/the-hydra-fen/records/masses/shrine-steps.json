@@ -1,0 +1,14 @@
+{
+  "id": "shrine-steps",
+  "name": "Shrine steps",
+  "type": "surface",
+  "shape": "round",
+  "at": [2850.0, 11.4, 1350.0],
+  "lifted": true,
+  "radius": 22.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:03:06Z"
+  }
+}

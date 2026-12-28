@@ -1,0 +1,16 @@
+{
+  "id": "the-drowned-pilgrim",
+  "name": "The Drowned Pilgrim",
+  "named": true,
+  "masses": ["pilgrim-s-pool"],
+  "at": [2375.0, 11.5, 1930.0],
+  "radius": 60.0,
+  "difficulty": "deadly",
+  "tags": ["bog-bodies", "drowned", "solo"],
+  "note": "the Drowned Pilgrim rises from the pool",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:58Z"
+  }
+}

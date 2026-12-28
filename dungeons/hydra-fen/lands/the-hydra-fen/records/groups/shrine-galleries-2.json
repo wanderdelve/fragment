@@ -1,0 +1,15 @@
+{
+  "id": "shrine-galleries-2",
+  "name": "North hall 1",
+  "masses": ["shrine-galleries"],
+  "at": [2915.0, 11.4, 1515.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "melee", "archer"],
+  "note": "temple guards",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:36Z"
+  }
+}

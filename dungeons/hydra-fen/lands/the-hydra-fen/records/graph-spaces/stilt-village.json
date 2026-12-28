@@ -1,0 +1,11 @@
+{
+  "id": "stilt-village",
+  "name": "Stilt village",
+  "kind": "plain",
+  "encounters": 3,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:56:12Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "causeway-stilt-village",
+  "kind": "gap",
+  "path": "causeway-stilt-village",
+  "from": {
+    "mass": "causeway",
+    "at": [1762.0, 10.5, 3078.0]
+  },
+  "to": {
+    "mass": "stilt-village",
+    "at": [1619.0, 10.5, 2919.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

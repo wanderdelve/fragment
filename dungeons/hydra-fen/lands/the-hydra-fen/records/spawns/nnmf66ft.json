@@ -1,0 +1,12 @@
+{
+  "id": "nnmf66ft",
+  "creature": "stock-gameplay:hydra-brood",
+  "at": [2527.0, null, 1096.0],
+  "yaw": 200.0,
+  "group": "brood-shallows-2",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:01Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "q8knccrn",
+  "creature": "stock-gameplay:lizardfolk-shaman",
+  "at": [1571.7, null, 2620.4],
+  "yaw": 65.0,
+  "group": "stilt-village-3",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:46Z"
+  }
+}

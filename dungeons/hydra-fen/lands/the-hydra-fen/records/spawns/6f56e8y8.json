@@ -1,0 +1,12 @@
+{
+  "id": "6f56e8y8",
+  "creature": "stock-gameplay:lizardfolk-priestess",
+  "at": [2788.9, 11.4, 1406.6],
+  "yaw": 3.0,
+  "group": "shrine-galleries-1",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:55Z"
+  }
+}

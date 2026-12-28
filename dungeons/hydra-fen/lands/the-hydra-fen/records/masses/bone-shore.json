@@ -1,0 +1,14 @@
+{
+  "id": "bone-shore",
+  "name": "Bone shore",
+  "type": "surface",
+  "space": "bone-shore",
+  "shape": "round",
+  "at": [2280.0, 10.0, 800.0],
+  "radius": 170.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "creatureType": "undead",
+  "look": {
+    "body": "bog-body",
+    "scale": 1.35
+  },
+  "reaction": "hostile",
+  "name": "The Drowned Pilgrim",
+  "id": "the-drowned-pilgrim",
+  "family": "bog-bodies",
+  "classification": "boss",
+  "levels": [14, 14],
+  "attack": {
+    "speed": 2.6
+  },
+  "health": 0.85,
+  "damage": 0.7,
+  "armor": 0.6,
+  "tags": ["melee"],
+  "abilities": ["stock-gameplay:undead/touch", "stock-gameplay:undead/brineGrasp"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:undead/brineGrasp", "stock-gameplay:undead/touch"]
+  },
+  "intermissions": [
+    {
+      "name": "Under the pool",
+      "starts": {
+        "healthBelow": 60
+      },
+      "ends": {
+        "addsDead": true,
+        "phaseSeconds": 20
+      },
+      "enter": "fen/raiseDrowned",
+      "spot": "pool",
+      "away": true
+    }
+  ],
+  "phases": [
+    {
+      "name": "Last breath",
+      "starts": {
+        "healthBelow": 25
+      },
+      "enter": "stock-gameplay:undead/wail",
+      "untouchable": 2
+    }
+  ],
+  "bossTrack": "stock-audio:drowned-bells",
+  "notes": "A pilgrim drowned in the shrine's pool long ago, risen. Its grasp drags at you and its touch leaves disease. At 60% it sinks into the pool out of reach while two pool drowned climb out, and rises when they're dead or 20 s pass. At 25% it wails, scattering whoever's near.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:12:36Z"
+  }
+}

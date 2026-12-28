@@ -1,0 +1,15 @@
+{
+  "id": "bone-shore-1",
+  "name": "Bone shore 1",
+  "masses": ["bone-shore"],
+  "at": [2339.0, 11.5, 834.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["lizardfolk", "lizards", "mixed"],
+  "note": "scavengers picking the bones",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:39Z"
+  }
+}

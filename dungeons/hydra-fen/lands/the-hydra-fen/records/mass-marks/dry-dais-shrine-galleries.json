@@ -1,0 +1,18 @@
+{
+  "id": "dry-dais-shrine-galleries",
+  "kind": "door",
+  "path": "dry-dais-shrine-galleries",
+  "from": {
+    "mass": "dry-dais",
+    "at": [2734.0, 11.9, 1500.0]
+  },
+  "to": {
+    "mass": "shrine-galleries",
+    "at": [2746.0, 11.9, 1500.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:54:14Z"
+  }
+}

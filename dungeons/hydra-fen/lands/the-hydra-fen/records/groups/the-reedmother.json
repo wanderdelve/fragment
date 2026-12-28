@@ -1,0 +1,16 @@
+{
+  "id": "the-reedmother",
+  "name": "The Reedmother",
+  "named": true,
+  "masses": ["the-high-altar"],
+  "at": [2885.0, 35.4, 1430.0],
+  "radius": 60.0,
+  "difficulty": "deadly",
+  "tags": ["lizardfolk", "healer", "solo"],
+  "note": "the Reedmother at her altar",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:59:59Z"
+  }
+}

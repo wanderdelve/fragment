@@ -1,0 +1,12 @@
+{
+  "id": "yn14kwib",
+  "creature": "stock-gameplay:lizardfolk-warrior",
+  "at": [2771.1, 11.4, 1403.5],
+  "yaw": 319.0,
+  "group": "shrine-galleries-1",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:56Z"
+  }
+}

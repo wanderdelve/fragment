@@ -1,0 +1,18 @@
+{
+  "id": "crocodile-pens-sunken-colonnade",
+  "kind": "gap",
+  "path": "crocodile-pens-sunken-colonnade",
+  "from": {
+    "mass": "crocodile-pens",
+    "at": [1507.0, 10.5, 2035.0]
+  },
+  "to": {
+    "mass": "sunken-colonnade",
+    "at": [1692.0, 10.5, 1924.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "eppmriuc",
+  "creature": "stock-gameplay:lizardfolk-hunter",
+  "at": [2347.9, null, 835.6],
+  "yaw": 325.0,
+  "group": "bone-shore-1",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:03Z"
+  }
+}

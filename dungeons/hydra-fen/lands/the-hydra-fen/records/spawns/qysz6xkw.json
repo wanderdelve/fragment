@@ -1,0 +1,12 @@
+{
+  "id": "qysz6xkw",
+  "creature": "stock-gameplay:hydra-brood",
+  "at": [2222.7, null, 759.7],
+  "yaw": 1.0,
+  "group": "bone-shore-2",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:05Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cs6xairs",
+  "creature": "stock-gameplay:river-crocodile",
+  "at": [2511.9, null, 2887.6],
+  "yaw": 80.0,
+  "group": "rotting-boats-2",
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:51Z"
+  }
+}

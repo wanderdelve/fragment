@@ -1,0 +1,25 @@
+{
+  "creatureType": "undead",
+  "look": {
+    "body": "drowned"
+  },
+  "reaction": "hostile",
+  "name": "Pool Drowned",
+  "id": "pool-drowned",
+  "family": "drowned",
+  "levels": [13, 13],
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 0.8,
+  "damage": 0.6,
+  "armor": 1.0,
+  "tags": ["melee"],
+  "abilities": ["stock-gameplay:undead/brineGrasp"],
+  "notes": "Pilgrims drowned beside the Drowned Pilgrim, called up out of the shrine pool when it sinks. Weaker than the fen's other drowned, since they come in a boss fight.",
+  "classification": "trivial",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:11:57Z"
+  }
+}

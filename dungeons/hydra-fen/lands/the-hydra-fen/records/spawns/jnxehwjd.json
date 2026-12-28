@@ -1,0 +1,13 @@
+{
+  "id": "jnxehwjd",
+  "creature": "stock-gameplay:lizardfolk-tamer",
+  "at": [1338.6, null, 2110.6],
+  "yaw": 132.0,
+  "group": "mudscale",
+  "levels": [14, 14],
+  "kind": "mudscale",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T17:06:13Z"
+  }
+}

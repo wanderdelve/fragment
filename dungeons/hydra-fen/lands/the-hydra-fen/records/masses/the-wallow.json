@@ -1,0 +1,14 @@
+{
+  "id": "the-wallow",
+  "name": "The Wallow",
+  "type": "surface",
+  "space": "the-wallow",
+  "shape": "round",
+  "at": [1790.0, 10.0, 1010.0],
+  "radius": 320.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

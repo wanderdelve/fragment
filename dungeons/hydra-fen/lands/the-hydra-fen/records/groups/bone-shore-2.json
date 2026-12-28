@@ -1,0 +1,15 @@
+{
+  "id": "bone-shore-2",
+  "name": "Bone shore 2",
+  "masses": ["bone-shore"],
+  "at": [2214.0, 11.5, 762.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["hydras", "crocodiles", "mixed"],
+  "note": "the brood's guardians",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:57Z"
+  }
+}

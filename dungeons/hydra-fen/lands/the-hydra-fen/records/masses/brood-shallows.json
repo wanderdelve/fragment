@@ -1,0 +1,14 @@
+{
+  "id": "brood-shallows",
+  "name": "Brood shallows",
+  "type": "surface",
+  "space": "brood-shallows",
+  "shape": "round",
+  "at": [2620.0, 10.0, 1130.0],
+  "radius": 220.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

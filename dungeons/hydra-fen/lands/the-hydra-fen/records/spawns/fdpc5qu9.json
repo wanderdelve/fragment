@@ -1,0 +1,12 @@
+{
+  "id": "fdpc5qu9",
+  "creature": "stock-gameplay:lizardfolk-tamer",
+  "at": [2689.0, null, 1024.1],
+  "yaw": 181.0,
+  "group": "brood-shallows-patrol-1",
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:01:02Z"
+  }
+}

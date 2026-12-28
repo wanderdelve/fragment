@@ -1,0 +1,15 @@
+{
+  "id": "dry-dais",
+  "name": "Dry dais",
+  "type": "surface",
+  "space": "dry-dais",
+  "shape": "round",
+  "at": [2680.0, 11.4, 1500.0],
+  "lifted": true,
+  "radius": 60.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:54:14Z"
+  }
+}

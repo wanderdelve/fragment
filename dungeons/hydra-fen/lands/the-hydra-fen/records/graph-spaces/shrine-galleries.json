@@ -1,0 +1,11 @@
+{
+  "id": "shrine-galleries",
+  "name": "Shrine galleries",
+  "kind": "plain",
+  "encounters": 3,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

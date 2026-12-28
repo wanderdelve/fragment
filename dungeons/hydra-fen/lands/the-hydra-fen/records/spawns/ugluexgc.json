@@ -1,0 +1,12 @@
+{
+  "id": "ugluexgc",
+  "creature": "stock-gameplay:drowned",
+  "at": [2329.3, null, 2836.7],
+  "yaw": 68.0,
+  "group": "rotting-boats-1",
+  "levels": [12, 12],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T16:00:49Z"
+  }
+}

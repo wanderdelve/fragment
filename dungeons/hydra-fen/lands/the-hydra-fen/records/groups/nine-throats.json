@@ -1,0 +1,16 @@
+{
+  "id": "nine-throats",
+  "name": "Nine-Throats",
+  "named": true,
+  "masses": ["the-wallow"],
+  "at": [1790.0, 7.3125, 1010.0],
+  "radius": 60.0,
+  "difficulty": "deadly",
+  "tags": ["hydras", "solo", "large"],
+  "note": "Nine-Throats",
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:55:58Z"
+  }
+}

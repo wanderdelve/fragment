@@ -1,0 +1,11 @@
+{
+  "id": "the-wallow",
+  "name": "The Wallow",
+  "order": 3,
+  "spaces": ["brood-shallows", "bone-shore", "the-wallow"],
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

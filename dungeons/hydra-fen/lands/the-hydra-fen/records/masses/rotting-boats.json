@@ -1,0 +1,14 @@
+{
+  "id": "rotting-boats",
+  "name": "Rotting boats",
+  "type": "surface",
+  "space": "rotting-boats",
+  "shape": "round",
+  "at": [2420.0, 10.0, 2860.0],
+  "radius": 230.0,
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}

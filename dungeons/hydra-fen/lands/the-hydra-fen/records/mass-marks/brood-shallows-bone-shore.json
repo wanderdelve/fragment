@@ -1,0 +1,18 @@
+{
+  "id": "brood-shallows-bone-shore",
+  "kind": "gap",
+  "path": "brood-shallows-bone-shore",
+  "from": {
+    "mass": "brood-shallows",
+    "at": [2465.0, 10.5, 980.0]
+  },
+  "to": {
+    "mass": "bone-shore",
+    "at": [2399.0, 10.5, 916.0]
+  },
+  "flow": "the-hydra-fen",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T15:23:18Z"
+  }
+}
