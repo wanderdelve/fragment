@@ -1431,6 +1431,46 @@
       "hash": "06c1291e8dae0730fd88fca38c9a47809ce5a549531d33f79e1118962eeadf1f",
       "size": 729175,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.22/fragment-0.22-06c1291e.zip"
+    },
+    {
+      "manifest": {
+        "slug": "hydra-fen",
+        "name": "The Hydra Fen",
+        "version": "0.1",
+        "format": "2.0",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.18"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.12"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.21"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.1"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-hydra-fen"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "026067cbc74be56bdd78dfea4da099723756992e1d724a393bf9ff0bac99c2a9",
+      "size": 180172,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/hydra-fen-0.1/hydra-fen-0.1-026067cb.zip"
     }
   ]
 }
