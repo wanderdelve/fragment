@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.22",
+  "version": "0.23",
   "format": "2.0",
   "dependencies": [
     {
@@ -15,12 +15,13 @@
     },
     {
       "slug": "hydra-fen",
-      "version": "0.1"
+      "version": "0.1",
+      "hash": "026067cbc74be56bdd78dfea4da099723756992e1d724a393bf9ff0bac99c2a9"
     },
     {
       "slug": "stock-objects",
-      "version": "1.11",
-      "hash": "25dcd65d851f798f18b0319187935b8a9f4ffba6fc5aef7a516fda7297f37916"
+      "version": "1.12",
+      "hash": "1747228a922de27200bf97bc759b1d7b8b423d101158408d2ed41745a09c6a11"
     },
     {
       "slug": "stock-audio",
