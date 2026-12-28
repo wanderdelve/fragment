@@ -14,6 +14,10 @@
       "hash": "78bfa0f3eb526f4195f58dbaa23cd9c23f4811d7bae4e8cf7a0d55a78beb23da"
     },
     {
+      "slug": "hydra-fen",
+      "version": "0.1"
+    },
+    {
       "slug": "stock-objects",
       "version": "1.11",
       "hash": "25dcd65d851f798f18b0319187935b8a9f4ffba6fc5aef7a516fda7297f37916"
