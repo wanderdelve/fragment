@@ -1,8 +1,8 @@
 {
   "slug": "wizards-castle",
   "name": "The Wizard's Castle",
-  "version": "0.4",
-  "format": "1.9",
+  "version": "0.5",
+  "format": "2.0",
   "dependencies": [
     {
       "slug": "stock-gameplay",
