@@ -1,0 +1,10 @@
+{
+  "slug": "cellars",
+  "box": [1512, -204, 1372, 2664, -28, 2456],
+  "roughed": true,
+  "theme": "stock-grounds:volcanic",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:51:38Z"
+  }
+}

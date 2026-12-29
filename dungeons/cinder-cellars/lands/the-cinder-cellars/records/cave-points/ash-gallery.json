@@ -1,0 +1,11 @@
+{
+  "id": "ash-gallery",
+  "net": "cellars",
+  "at": [1830.0, -82.0, 1680.0],
+  "mass": "ash-gallery",
+  "space": "ash-gallery",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:51:38Z"
+  }
+}

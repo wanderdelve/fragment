@@ -26,5 +26,31 @@
       "time": "afternoon",
       "scenery": "plain"
     }
+  },
+  "biomePicks": {
+    "cold": {
+      "flat": "stock-objects:snowy-forest",
+      "steep": "stock-objects:rocky",
+      "high": "stock-objects:snowfield"
+    },
+    "temperate": {
+      "flat": "stock-objects:forest",
+      "steep": "stock-objects:rocky",
+      "wet": "stock-objects:swamp",
+      "shore": "stock-objects:sandy-beach",
+      "high": "stock-objects:glacier"
+    },
+    "hot": {
+      "flat": "stock-objects:savanna",
+      "steep": "stock-objects:red-canyon",
+      "wet": "stock-objects:mangrove",
+      "shore": "stock-objects:tropical-coast"
+    },
+    "dry": {
+      "flat": "stock-objects:dunes",
+      "steep": "stock-objects:rocky",
+      "wet": "stock-objects:salt-flats",
+      "shore": "stock-objects:sandy-beach"
+    }
   }
 }

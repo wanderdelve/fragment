@@ -1,0 +1,11 @@
+{
+  "id": "the-quarry",
+  "net": "cellars",
+  "at": [2050.0, -96.0, 1480.0],
+  "mass": "the-quarry",
+  "space": "the-quarry",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:51:38Z"
+  }
+}
