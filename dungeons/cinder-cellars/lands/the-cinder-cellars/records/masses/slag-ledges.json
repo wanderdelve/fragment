@@ -3,7 +3,7 @@
   "name": "Slag ledges",
   "type": "cave",
   "space": "slag-ledges",
-  "cavern": "chasm",
+  "cavern": "funnel",
   "shape": "round",
   "at": [1830.0, -184.0, 2330.0],
   "radius": 75.0,
@@ -11,6 +11,6 @@
   "flow": "the-cinder-cellars",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-29T17:43:11Z"
+    "at": "2026-12-29T17:51:36Z"
   }
 }
