@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.28",
+  "version": "0.29",
   "format": "2.5",
   "dependencies": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "slug": "stock-grounds",
-      "version": "1.4",
-      "hash": "30f5b6fe931098e8c2c700029908f6a83b64c2f4c6bbb51824df805b07916f02"
+      "version": "1.5",
+      "hash": "ee1d1f71b0f72c788d59a6a5047a32deecb91a7a0e75d43d5cf2a23f290ba86d"
     },
     {
       "slug": "stock-models",
