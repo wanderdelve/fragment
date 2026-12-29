@@ -1,17 +1,17 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.26",
+  "version": "0.27",
   "format": "2.5",
   "dependencies": [
     {
       "slug": "stock-gameplay",
-      "version": "1.6"
+      "version": "1.19"
     },
     {
       "slug": "wizards-castle",
-      "version": "0.5",
-      "hash": "78bfa0f3eb526f4195f58dbaa23cd9c23f4811d7bae4e8cf7a0d55a78beb23da"
+      "version": "0.6",
+      "hash": "fdec508a5021c5b3c1ff44e39dba2e83a5dede7c639dd63b86afa6d9c2972d6c"
     },
     {
       "slug": "hydra-fen",
@@ -20,8 +20,8 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.13",
-      "hash": "25115a2ec7c21e72c06290548d66a7b79c9b890a23ae59824b841557ca81a6d1"
+      "version": "1.14",
+      "hash": "72bbad05c2fa481939eaa85d9a9fc460beb4b2ae4d73d2670f5399e15a49e511"
     },
     {
       "slug": "stock-audio",
