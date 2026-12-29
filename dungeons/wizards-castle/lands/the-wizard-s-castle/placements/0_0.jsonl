@@ -573,6 +573,7 @@
 {"kind":"stock-objects:b0zb7on0","at":[2016.0,172.0,1781.5],"turn":230.625,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b1rsi7kg","at":[2014.75,-65.0,1782.5],"turn":298.125,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:mdlwbffx","at":[2018.75,-65.0,1782.75],"turn":129.375,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:ah9nwkng","at":[1973.0,172.0,1783.0],"turn":0.0,"scale":1.0,"byHand":true,"id":"objl1sxp","settings":{"present":{"off":["cinderwick-slain"]}}}
 {"kind":"stock-objects:0uv0fi55","at":[2028.5,145.0,1784.5],"turn":196.875,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:b0zb7on0","at":[1953.5,145.0,1785.25],"turn":140.625,"scale":1.0,"byHand":true}
 {"kind":"stock-objects:0uv0fi55","at":[1848.0,145.0,1785.5],"turn":270.0,"scale":1.0,"byHand":true}
