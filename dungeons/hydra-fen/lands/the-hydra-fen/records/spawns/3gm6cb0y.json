@@ -5,8 +5,9 @@
   "yaw": 264.0,
   "group": "rotting-boats-2",
   "levels": [13, 13],
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-28T16:00:50Z"
+    "at": "2026-12-28T23:00:12Z"
   }
 }

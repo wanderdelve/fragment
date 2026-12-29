@@ -5,8 +5,9 @@
   "yaw": 71.0,
   "group": "stilt-village-1",
   "levels": [12, 13],
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-28T16:00:44Z"
+    "at": "2026-12-28T23:00:12Z"
   }
 }

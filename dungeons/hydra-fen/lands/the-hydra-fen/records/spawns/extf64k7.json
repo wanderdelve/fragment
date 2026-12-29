@@ -5,8 +5,9 @@
   "yaw": 62.0,
   "group": "causeway-3",
   "levels": [12, 12],
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-28T16:00:41Z"
+    "at": "2026-12-28T23:00:12Z"
   }
 }

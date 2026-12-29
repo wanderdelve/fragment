@@ -5,8 +5,10 @@
   "yaw": 213.0,
   "group": "shrine-galleries-2",
   "levels": [13, 13],
+  "classification": "elite",
+  "seesStealth": true,
   "$written": {
     "build": "unknown",
-    "at": "2026-12-28T16:00:57Z"
+    "at": "2026-12-29T00:07:22Z"
   }
 }
