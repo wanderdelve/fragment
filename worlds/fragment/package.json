@@ -1,8 +1,8 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.23",
-  "format": "2.0",
+  "version": "0.24",
+  "format": "2.5",
   "dependencies": [
     {
       "slug": "stock-gameplay",
@@ -15,8 +15,8 @@
     },
     {
       "slug": "hydra-fen",
-      "version": "0.1",
-      "hash": "026067cbc74be56bdd78dfea4da099723756992e1d724a393bf9ff0bac99c2a9"
+      "version": "0.2",
+      "hash": "1de8848d2dede3e32ffa372a9ba914b54426834146329ee9d5b6db5f9ce386e1"
     },
     {
       "slug": "stock-objects",
