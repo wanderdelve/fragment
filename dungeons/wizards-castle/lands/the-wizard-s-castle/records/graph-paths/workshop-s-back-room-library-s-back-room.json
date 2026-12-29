@@ -1,9 +1,7 @@
 {
   "id": "workshop-s-back-room-library-s-back-room",
-  "between": [
-    "workshop-s-back-room",
-    "library-s-back-room"
-  ],
+  "between": ["workshop-s-back-room", "library-s-back-room"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

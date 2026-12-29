@@ -2,18 +2,9 @@
   "id": "the-main-floor",
   "name": "The main floor",
   "order": 1,
-  "spaces": [
-    "gatehouse",
-    "guardhouse",
-    "west-wall-hall",
-    "barracks",
-    "courtyard",
-    "east-wall-hall",
-    "cells",
-    "kitchens",
-    "great-hall"
-  ],
+  "spaces": ["gatehouse", "guardhouse", "west-wall-hall", "barracks", "courtyard", "east-wall-hall", "cells", "kitchens", "great-hall"],
   "note": "The goblins' squat. Ends at the goblin chief in the great hall.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

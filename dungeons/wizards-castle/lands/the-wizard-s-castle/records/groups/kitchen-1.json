@@ -1,20 +1,12 @@
 {
   "id": "kitchen-1",
   "name": "Kitchen 1",
-  "masses": [
-    "kitchen"
-  ],
-  "at": [
-    2244.0,
-    10.0,
-    2229.0
-  ],
+  "masses": ["kitchen"],
+  "at": [2244.0, 10.0, 2229.0],
   "radius": 25.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "large"
-  ],
+  "tags": ["goblins", "large"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:22Z"

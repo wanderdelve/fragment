@@ -1,20 +1,14 @@
 {
   "id": "taphlqbb",
   "creature": "stock-gameplay:goblin-hexer",
-  "at": [
-    2297.1,
-    10.0,
-    2323.6
-  ],
+  "at": [2297.1, 10.0, 2323.6],
   "yaw": 217.0,
   "group": "east-wall-hall-the-bend-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "east-wall-hall-the-bend-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:33Z"
+    "at": "2026-12-29T08:13:46Z"
   }
 }

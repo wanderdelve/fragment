@@ -1,23 +1,13 @@
 {
   "id": "courtyard-5",
   "name": "Courtyard 5",
-  "masses": [
-    "courtyard"
-  ],
-  "at": [
-    2098.0,
-    10.0,
-    2294.0
-  ],
+  "masses": ["courtyard"],
+  "at": [2098.0, 10.0, 2294.0],
   "radius": 20.0,
   "difficulty": "hard",
-  "tags": [
-    "imps",
-    "goblins",
-    "dangerous",
-    "mixed"
-  ],
+  "tags": ["imps", "goblins", "dangerous", "mixed"],
   "note": "A loose imp, the first sign of the demons, with goblins showing off round it.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T20:16:44Z"

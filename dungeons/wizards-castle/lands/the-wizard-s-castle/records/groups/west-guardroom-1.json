@@ -1,23 +1,12 @@
 {
   "id": "west-guardroom-1",
   "name": "West guardroom 1",
-  "masses": [
-    "west-guardroom"
-  ],
-  "at": [
-    1997.0,
-    10.0,
-    2419.0
-  ],
+  "masses": ["west-guardroom"],
+  "at": [1997.0, 10.0, 2419.0],
   "radius": 18.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "melee",
-    "archer",
-    "caster",
-    "varied"
-  ],
+  "tags": ["goblins", "melee", "archer", "caster", "varied"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T20:16:24Z"

@@ -1,20 +1,12 @@
 {
   "id": "courtyard-4",
   "name": "Courtyard 4",
-  "masses": [
-    "courtyard"
-  ],
-  "at": [
-    2158.0,
-    10.0,
-    2119.0
-  ],
+  "masses": ["courtyard"],
+  "at": [2158.0, 10.0, 2119.0],
   "radius": 25.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "archer"
-  ],
+  "tags": ["goblins", "archer"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:21Z"

@@ -1,20 +1,14 @@
 {
   "id": "4e8y77sa",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [
-    2150.4,
-    10.0,
-    2392.8
-  ],
+  "at": [2150.4, 10.0, 2392.8],
   "yaw": 157.0,
   "group": "east-wall-hall-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "east-wall-hall-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:31Z"
+    "at": "2026-12-29T08:13:39Z"
   }
 }

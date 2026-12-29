@@ -3,17 +3,14 @@
   "name": "Study, behind the hearth",
   "space": "study-s-back-room",
   "shape": "round",
-  "at": [
-    1938.0,
-    172.0,
-    1816.0
-  ],
+  "at": [1938.0, 172.0, 1816.0],
   "radius": 98.0,
   "height": 27.0,
   "cut": {
     "toward": 0.0,
     "at": -34.0
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T17:55:10Z"

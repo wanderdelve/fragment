@@ -3,17 +3,14 @@
   "name": "Library",
   "space": "library",
   "shape": "round",
-  "at": [
-    1938.0,
-    37.0,
-    1816.0
-  ],
+  "at": [1938.0, 37.0, 1816.0],
   "radius": 98.0,
   "height": 21.0,
   "cut": {
     "toward": 180.0,
     "at": 32.0
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T17:55:10Z"

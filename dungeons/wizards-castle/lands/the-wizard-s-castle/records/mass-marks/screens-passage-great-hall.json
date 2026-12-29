@@ -4,20 +4,13 @@
   "path": "kitchens-great-hall",
   "from": {
     "mass": "screens-passage",
-    "at": [
-      2139.5,
-      10.0,
-      2019.0
-    ]
+    "at": [2139.5, 10.0, 2019.0]
   },
   "to": {
     "mass": "great-hall",
-    "at": [
-      2136.5,
-      10.0,
-      2019.0
-    ]
+    "at": [2136.5, 10.0, 2019.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

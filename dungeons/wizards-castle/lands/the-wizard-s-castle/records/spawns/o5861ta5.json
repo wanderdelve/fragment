@@ -1,20 +1,14 @@
 {
   "id": "o5861ta5",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [
-    1835.9,
-    10.0,
-    2133.2
-  ],
+  "at": [1835.9, 10.0, 2133.2],
   "yaw": 337.0,
   "group": "barracks-north-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "barracks-north-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:06Z"
+    "at": "2026-12-29T08:13:45Z"
   }
 }

@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "old-crypt",
-    "at": [
-      1996.5,
-      -65.0,
-      1916.0
-    ]
+    "at": [1996.5, -65.0, 1916.0]
   },
   "to": {
     "mass": "tunnel-under-the-hall",
-    "at": [
-      1999.5,
-      -65.0,
-      1916.0
-    ]
+    "at": [1999.5, -65.0, 1916.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

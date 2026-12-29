@@ -1,20 +1,14 @@
 {
   "id": "vc7388ga",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [
-    1856.3,
-    10.0,
-    2261.8
-  ],
+  "at": [1856.3, 10.0, 2261.8],
   "yaw": 337.0,
   "group": "barracks-south-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "barracks-south-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:11Z"
+    "at": "2026-12-29T08:13:46Z"
   }
 }

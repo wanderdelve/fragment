@@ -1,20 +1,12 @@
 {
   "id": "observatory-2",
   "name": "Observatory 2",
-  "masses": [
-    "observatory"
-  ],
-  "at": [
-    1978.0,
-    145.0,
-    1829.0
-  ],
+  "masses": ["observatory"],
+  "at": [1978.0, 145.0, 1829.0],
   "radius": 25.0,
   "difficulty": "hard",
-  "tags": [
-    "goblins",
-    "archer"
-  ],
+  "tags": ["goblins", "archer"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:24Z"

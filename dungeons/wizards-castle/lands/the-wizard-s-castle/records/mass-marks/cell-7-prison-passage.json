@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "cell-7",
-    "at": [
-      2058.0,
-      -11.0,
-      2430.5
-    ]
+    "at": [2058.0, -11.0, 2430.5]
   },
   "to": {
     "mass": "prison-passage",
-    "at": [
-      2058.0,
-      -11.0,
-      2427.5
-    ]
+    "at": [2058.0, -11.0, 2427.5]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

@@ -4,6 +4,7 @@
   "kind": "plain",
   "encounters": 5,
   "note": "The goblins' camp. Tents and refuse block the middle, so the way goes round its edge, with a few wiggles, past packs and patrols.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

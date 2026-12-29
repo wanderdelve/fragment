@@ -3,16 +3,10 @@
   "name": "Service passage",
   "space": "kitchens",
   "shape": "box",
-  "at": [
-    2213.0,
-    10.0,
-    2079.0
-  ],
-  "size": [
-    148.0,
-    18.0
-  ],
+  "at": [2213.0, 10.0, 2079.0],
+  "size": [148.0, 18.0],
   "height": 27.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

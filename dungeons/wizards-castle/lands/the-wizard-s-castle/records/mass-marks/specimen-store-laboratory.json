@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "specimen-store",
-    "at": [
-      1886.5,
-      -65.0,
-      2142.0
-    ]
+    "at": [1886.5, -65.0, 2142.0]
   },
   "to": {
     "mass": "laboratory",
-    "at": [
-      1889.5,
-      -65.0,
-      2142.0
-    ]
+    "at": [1889.5, -65.0, 2142.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

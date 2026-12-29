@@ -1,21 +1,12 @@
 {
   "id": "barracks-north-1",
   "name": "Barracks, north 1",
-  "masses": [
-    "barracks-north"
-  ],
-  "at": [
-    1832.0,
-    10.0,
-    2124.0
-  ],
+  "masses": ["barracks-north"],
+  "at": [1832.0, 10.0, 2124.0],
   "radius": 25.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "melee",
-    "large"
-  ],
+  "tags": ["goblins", "melee", "large"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:20Z"

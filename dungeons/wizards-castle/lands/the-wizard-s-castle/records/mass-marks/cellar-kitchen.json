@@ -3,20 +3,13 @@
   "kind": "stairs",
   "from": {
     "mass": "cellar",
-    "at": [
-      2280.0,
-      -11.0,
-      2215.0
-    ]
+    "at": [2280.0, -11.0, 2215.0]
   },
   "to": {
     "mass": "kitchen",
-    "at": [
-      2280.0,
-      10.0,
-      2241.0
-    ]
+    "at": [2280.0, 10.0, 2241.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

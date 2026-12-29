@@ -1,20 +1,11 @@
 {
   "id": "apk5wyk8",
-  "creature": "stock-gameplay:goblin-boss",
-  "at": [
-    2013.0,
-    -65.0,
-    2086.0
-  ],
+  "creature": "the-possessed-goblin",
+  "at": [2013.0, -65.0, 2086.0],
   "yaw": 337.0,
   "group": "laboratory-1",
-  "levels": [
-    12,
-    12
-  ],
-  "pack": "laboratory-1",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:42Z"
+    "at": "2026-12-29T08:02:53Z"
   }
 }

@@ -2,16 +2,10 @@
   "id": "old-crypt",
   "name": "Old crypt",
   "shape": "box",
-  "at": [
-    1943.0,
-    -65.0,
-    1916.5
-  ],
-  "size": [
-    108.0,
-    73.0
-  ],
+  "at": [1943.0, -65.0, 1916.5],
+  "size": [108.0, 73.0],
   "height": 21.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

@@ -1,0 +1,134 @@
+{
+  "id": "castle-tower",
+  "name": "Wizard's tower",
+  "walls": {
+    "outside": {
+      "color": "#a29a8d",
+      "tile": {
+        "image": "bistone0",
+        "every": 3.0,
+        "jitter": 0.06
+      }
+    },
+    "inside": {
+      "color": "#a49682",
+      "tile": {
+        "image": "biblock0",
+        "every": 3.5,
+        "jitter": 0.06
+      }
+    }
+  },
+  "floor": {
+    "preset": "floorboards",
+    "color": "#6e4a2e"
+  },
+  "ceiling": {
+    "color": "#5a4028",
+    "tile": {
+      "image": "biplank0",
+      "every": 3.0,
+      "jitter": 0.12
+    }
+  },
+  "roof": {
+    "color": "#5e6670",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#b0a898",
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.05
+      }
+    },
+    "corners": true,
+    "sills": true,
+    "base": {
+      "color": "#857d72",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.08
+      }
+    }
+  },
+  "door": "keep-gate",
+  "window": "plain",
+  "light": "sconce",
+  "thickness": {
+    "wall": 3,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:b0b7405w",
+      "stock-objects:b1doh7fl",
+      "stock-objects:b1s0j2wg"
+    ],
+    "furnishing": [
+      "stock-objects:b1kcy510",
+      "stock-objects:b0pvyeh8",
+      "stock-objects:b0i1ucon",
+      "stock-objects:b1ua51ld",
+      "stock-objects:b0kuynca",
+      "stock-objects:bband006",
+      "stock-objects:b1u21b88",
+      "stock-objects:b1p7h1g0",
+      "stock-objects:b0hkdxy2",
+      "stock-objects:b1vsor82",
+      "stock-objects:b05zskmq",
+      "stock-objects:b1oprcgf",
+      "stock-objects:bvill001",
+      "stock-objects:bfort008"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "cracks": 0.2,
+      "soot": 0.25,
+      "cobwebs": 0.4,
+      "scrawl": 0.15
+    },
+    "floors": {
+      "stains": 0.3,
+      "scorch": 0.2,
+      "straw": 0.15
+    },
+    "ceilings": {
+      "cobwebs": 0.5,
+      "soot": 0.2
+    }
+  }
+}

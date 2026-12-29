@@ -4,6 +4,7 @@
   "kind": "plain",
   "encounters": 2,
   "note": "It bends so its end can't be seen until a few packs are cleared. A chest of crafting materials sometimes waits at the dead end. Stairs down to the cells at the bend.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

@@ -1,25 +1,18 @@
 {
   "id": "solar-behind-the-hearth-library-behind-the-hearth",
-  "kind": "stairs",
+  "kind": "ladder",
   "path": "library-s-back-room-the-stair-down",
   "from": {
     "mass": "solar-behind-the-hearth",
-    "at": [
-      1958.0,
-      10.0,
-      1778.0
-    ]
+    "at": [1958.0, 10.0, 1778.0]
   },
   "to": {
     "mass": "library-behind-the-hearth",
-    "at": [
-      1982.0,
-      37.0,
-      1778.0
-    ]
+    "at": [1982.0, 37.0, 1778.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T04:48:02Z"
+    "at": "2026-12-29T07:14:57Z"
   }
 }

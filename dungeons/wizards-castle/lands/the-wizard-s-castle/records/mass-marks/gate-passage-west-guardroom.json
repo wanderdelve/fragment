@@ -4,20 +4,13 @@
   "path": "gatehouse-guardhouse",
   "from": {
     "mass": "gate-passage",
-    "at": [
-      2019.5,
-      10.0,
-      2419.0
-    ]
+    "at": [2019.5, 10.0, 2419.0]
   },
   "to": {
     "mass": "west-guardroom",
-    "at": [
-      2016.5,
-      10.0,
-      2419.0
-    ]
+    "at": [2016.5, 10.0, 2419.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

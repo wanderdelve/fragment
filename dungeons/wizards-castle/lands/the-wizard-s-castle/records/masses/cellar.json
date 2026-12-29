@@ -2,16 +2,10 @@
   "id": "cellar",
   "name": "Cellar",
   "shape": "box",
-  "at": [
-    2263.0,
-    -11.0,
-    2169.0
-  ],
-  "size": [
-    48.0,
-    148.0
-  ],
+  "at": [2263.0, -11.0, 2169.0],
+  "size": [48.0, 148.0],
   "height": 18.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

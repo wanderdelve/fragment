@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "east-wall-hall",
-    "at": [
-      2101.5,
-      10.0,
-      2399.0
-    ]
+    "at": [2101.5, 10.0, 2399.0]
   },
   "to": {
     "mass": "east-guardroom",
-    "at": [
-      2098.5,
-      10.0,
-      2399.0
-    ]
+    "at": [2098.5, 10.0, 2399.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

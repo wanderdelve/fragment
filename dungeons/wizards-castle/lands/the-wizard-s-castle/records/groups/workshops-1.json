@@ -1,20 +1,12 @@
 {
   "id": "workshops-1",
   "name": "Workshops 1",
-  "masses": [
-    "workshops"
-  ],
-  "at": [
-    1898.0,
-    91.0,
-    1854.0
-  ],
+  "masses": ["workshops"],
+  "at": [1898.0, 91.0, 1854.0],
   "radius": 25.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "melee"
-  ],
+  "tags": ["goblins", "melee"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:23Z"

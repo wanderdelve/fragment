@@ -1,20 +1,14 @@
 {
   "id": "xgbkk8qm",
   "creature": "stock-gameplay:hobgoblin-warrior",
-  "at": [
-    1800.0,
-    10.0,
-    2303.0
-  ],
+  "at": [1800.0, 10.0, 2303.0],
   "yaw": 97.0,
   "group": "armoury-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "armoury-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:06Z"
+    "at": "2026-12-29T08:13:39Z"
   }
 }

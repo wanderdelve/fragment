@@ -1,20 +1,14 @@
 {
   "id": "v9yq317o",
   "creature": "stock-gameplay:goblin-trapper",
-  "at": [
-    2163.1,
-    10.0,
-    2112.2
-  ],
+  "at": [2163.1, 10.0, 2112.2],
   "yaw": 217.0,
   "group": "courtyard-4",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "courtyard-4",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:24Z"
+    "at": "2026-12-29T08:13:42Z"
   }
 }

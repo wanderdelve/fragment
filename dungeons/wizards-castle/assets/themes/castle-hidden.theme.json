@@ -1,0 +1,135 @@
+{
+  "id": "castle-hidden",
+  "name": "Castle's hidden ways",
+  "walls": {
+    "outside": {
+      "color": "#a29a8d",
+      "tile": {
+        "image": "bistone0",
+        "every": 3.0,
+        "jitter": 0.06
+      }
+    },
+    "inside": {
+      "color": "#6c6862",
+      "tile": {
+        "image": "birock00",
+        "every": 5.0,
+        "jitter": 0.18
+      }
+    }
+  },
+  "floor": {
+    "preset": "flagstones",
+    "color": "#5d574f"
+  },
+  "ceiling": {
+    "color": "#4a4640",
+    "tile": {
+      "image": "birock00",
+      "every": 5.0,
+      "jitter": 0.2
+    }
+  },
+  "roof": {
+    "color": "#5e6670",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#b0a898",
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.05
+      }
+    },
+    "corners": true,
+    "sills": true,
+    "base": {
+      "color": "#857d72",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.08
+      }
+    }
+  },
+  "door": "keep-gate",
+  "window": "plain",
+  "light": "candle",
+  "thickness": {
+    "wall": 3,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:b0b7405w",
+      "stock-objects:b1doh7fl",
+      "stock-objects:b1s0j2wg"
+    ],
+    "furnishing": [
+      "stock-objects:b1kcy510",
+      "stock-objects:b0pvyeh8",
+      "stock-objects:b0i1ucon",
+      "stock-objects:b1ua51ld",
+      "stock-objects:b0kuynca",
+      "stock-objects:bband006",
+      "stock-objects:b1u21b88",
+      "stock-objects:b1p7h1g0",
+      "stock-objects:b0hkdxy2",
+      "stock-objects:b1vsor82",
+      "stock-objects:b05zskmq",
+      "stock-objects:b1oprcgf",
+      "stock-objects:bvill001",
+      "stock-objects:bfort008"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "damp": 0.6,
+      "cracks": 0.5,
+      "cobwebs": 0.9,
+      "moss": 0.2,
+      "scrawl": 0.15
+    },
+    "floors": {
+      "cracks": 0.4,
+      "stains": 0.3,
+      "scorch": 0.15
+    },
+    "ceilings": {
+      "cobwebs": 1.0,
+      "damp": 0.5
+    }
+  }
+}

@@ -9,7 +9,7 @@
   "id": "goblin-chief",
   "family": "goblins",
   "classification": "boss",
-  "levels": [12, 12],
+  "levels": [10, 10],
   "attack": {
     "speed": 2.2
   },
@@ -20,11 +20,11 @@
   },
   "tags": ["melee"],
   "health": 1.0,
-  "damage": 0.95,
+  "damage": 0.85,
   "armor": 1.3,
   "notes": "Holds the great hall of the wizard's castle from a throne of bones. Bellows its guards into a faster fury every 30 s, so kill them first or drag it clear of them; swings a plank that knocks you back 14 ft every 12 s, and strikes hard every 8 s. Frenzies under 30%.",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-27T13:32:45Z"
+    "at": "2026-12-29T08:08:21Z"
   }
 }

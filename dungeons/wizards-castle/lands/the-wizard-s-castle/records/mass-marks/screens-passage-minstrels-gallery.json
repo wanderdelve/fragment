@@ -3,20 +3,13 @@
   "kind": "stairs",
   "from": {
     "mass": "screens-passage",
-    "at": [
-      2169.0,
-      10.0,
-      1986.0
-    ]
+    "at": [2169.0, 10.0, 1986.0]
   },
   "to": {
     "mass": "minstrels-gallery",
-    "at": [
-      2169.0,
-      37.0,
-      1955.0
-    ]
+    "at": [2169.0, 37.0, 1955.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

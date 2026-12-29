@@ -20,6 +20,33 @@
       [2228.0, 1422.0],
       [2390.0, 1557.0],
       [2479.0, 1792.0]
-    ]
+    ],
+    "respawn": 18000.0
+  },
+  "biomePicks": {
+    "cold": {
+      "flat": "stock-objects:taiga",
+      "steep": "stock-objects:rocky",
+      "high": "stock-objects:snowfield"
+    },
+    "temperate": {
+      "flat": "stock-objects:forest",
+      "steep": "stock-objects:rocky",
+      "wet": "stock-objects:fen",
+      "shore": "stock-objects:sandy-beach",
+      "high": "stock-objects:highlands"
+    },
+    "hot": {
+      "flat": "stock-objects:jungle",
+      "steep": "stock-objects:red-canyon",
+      "wet": "stock-objects:swamp",
+      "shore": "stock-objects:sandy-beach"
+    },
+    "dry": {
+      "flat": "stock-objects:sand-desert",
+      "steep": "stock-objects:rocky",
+      "wet": "stock-objects:salt-flats",
+      "shore": "stock-objects:sandy-beach"
+    }
   }
 }

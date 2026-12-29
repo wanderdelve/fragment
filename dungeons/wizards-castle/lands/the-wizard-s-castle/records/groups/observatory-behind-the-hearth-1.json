@@ -1,20 +1,12 @@
 {
   "id": "observatory-behind-the-hearth-1",
   "name": "Observatory, behind the hearth 1",
-  "masses": [
-    "observatory-behind-the-hearth"
-  ],
-  "at": [
-    1938.0,
-    145.0,
-    1750.0
-  ],
+  "masses": ["observatory-behind-the-hearth"],
+  "at": [1938.0, 145.0, 1750.0],
   "radius": 20.0,
   "difficulty": "normal",
-  "tags": [
-    "imps",
-    "caster"
-  ],
+  "tags": ["imps", "caster"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:24Z"

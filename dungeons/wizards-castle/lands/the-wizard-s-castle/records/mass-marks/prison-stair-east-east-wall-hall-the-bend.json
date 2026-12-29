@@ -4,20 +4,13 @@
   "path": "cells-east-wall-hall",
   "from": {
     "mass": "prison-stair-east",
-    "at": [
-      2301.0,
-      -11.0,
-      2353.0
-    ]
+    "at": [2301.0, -11.0, 2353.0]
   },
   "to": {
     "mass": "east-wall-hall-the-bend",
-    "at": [
-      2301.0,
-      10.0,
-      2327.0
-    ]
+    "at": [2301.0, 10.0, 2327.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

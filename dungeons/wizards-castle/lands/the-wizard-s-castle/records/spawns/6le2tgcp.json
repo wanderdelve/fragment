@@ -1,20 +1,14 @@
 {
   "id": "6le2tgcp",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [
-    1914.1,
-    10.0,
-    2109.8
-  ],
+  "at": [1914.1, 10.0, 2109.8],
   "yaw": 157.0,
   "group": "courtyard-3",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "courtyard-3",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:22Z"
+    "at": "2026-12-29T08:13:41Z"
   }
 }

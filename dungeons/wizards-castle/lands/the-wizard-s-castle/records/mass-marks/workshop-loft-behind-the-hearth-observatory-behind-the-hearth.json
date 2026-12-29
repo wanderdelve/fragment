@@ -1,25 +1,18 @@
 {
   "id": "workshop-loft-behind-the-hearth-observatory-behind-the-hearth",
-  "kind": "stairs",
+  "kind": "ladder",
   "path": "observatory-s-back-room-workshop-s-back-room",
   "from": {
     "mass": "workshop-loft-behind-the-hearth",
-    "at": [
-      1958.0,
-      118.0,
-      1778.0
-    ]
+    "at": [1958.0, 118.0, 1778.0]
   },
   "to": {
     "mass": "observatory-behind-the-hearth",
-    "at": [
-      1982.0,
-      145.0,
-      1778.0
-    ]
+    "at": [1982.0, 145.0, 1778.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T04:48:02Z"
+    "at": "2026-12-29T07:14:57Z"
   }
 }

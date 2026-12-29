@@ -3,16 +3,10 @@
   "name": "Courtyard, by the hall",
   "space": "courtyard",
   "shape": "box",
-  "at": [
-    2007.0,
-    10.0,
-    2082.0
-  ],
-  "size": [
-    260.0,
-    24.0
-  ],
+  "at": [2007.0, 10.0, 2082.0],
+  "size": [260.0, 24.0],
   "height": 60.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

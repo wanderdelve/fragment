@@ -3,20 +3,13 @@
   "kind": "stairs",
   "from": {
     "mass": "east-guardroom",
-    "at": [
-      2093.0,
-      10.0,
-      2414.0
-    ]
+    "at": [2093.0, 10.0, 2414.0]
   },
   "to": {
     "mass": "guard-room",
-    "at": [
-      2093.0,
-      37.0,
-      2441.0
-    ]
+    "at": [2093.0, 37.0, 2441.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

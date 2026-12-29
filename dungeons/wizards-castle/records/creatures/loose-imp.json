@@ -1,0 +1,36 @@
+{
+  "creatureType": "demon",
+  "look": {
+    "body": "imp",
+    "coloration": "imp 4",
+    "scale": 0.9
+  },
+  "reaction": "hostile",
+  "name": "Loose Imp",
+  "id": "loose-imp",
+  "family": "imps",
+  "levels": [9, 9],
+  "attack": {
+    "speed": 1.8,
+    "range": 90,
+    "school": "fire"
+  },
+  "abilities": [
+    {
+      "id": "stock-gameplay:demon/bolt",
+      "params": {
+        "cooldown": 6.0,
+        "damage": 6.0
+      }
+    }
+  ],
+  "tags": ["caster"],
+  "health": 0.3,
+  "damage": 0.5,
+  "armor": 0.6,
+  "notes": "Lives in: the Wizard's Castle, loose since the wizard went. Small and weak alone; the castle's demons call them in.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T08:09:54Z"
+  }
+}

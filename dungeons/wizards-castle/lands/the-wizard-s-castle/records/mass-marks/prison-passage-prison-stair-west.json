@@ -3,20 +3,13 @@
   "kind": "gap",
   "from": {
     "mass": "prison-passage",
-    "at": [
-      1802.0,
-      -11.0,
-      2403.5
-    ]
+    "at": [1802.0, -11.0, 2403.5]
   },
   "to": {
     "mass": "prison-stair-west",
-    "at": [
-      1802.0,
-      -11.0,
-      2400.5
-    ]
+    "at": [1802.0, -11.0, 2400.5]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

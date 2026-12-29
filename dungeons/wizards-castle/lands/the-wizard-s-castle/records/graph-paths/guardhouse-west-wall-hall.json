@@ -1,9 +1,7 @@
 {
   "id": "guardhouse-west-wall-hall",
-  "between": [
-    "guardhouse",
-    "west-wall-hall"
-  ],
+  "between": ["guardhouse", "west-wall-hall"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

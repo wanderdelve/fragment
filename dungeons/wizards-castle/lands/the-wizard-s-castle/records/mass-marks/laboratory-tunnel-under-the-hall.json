@@ -4,20 +4,13 @@
   "path": "the-stair-down-laboratory",
   "from": {
     "mass": "laboratory",
-    "at": [
-      2013.0,
-      -65.0,
-      1980.5
-    ]
+    "at": [2013.0, -65.0, 1980.5]
   },
   "to": {
     "mass": "tunnel-under-the-hall",
-    "at": [
-      2013.0,
-      -65.0,
-      1977.5
-    ]
+    "at": [2013.0, -65.0, 1977.5]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

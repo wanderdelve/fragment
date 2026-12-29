@@ -1,20 +1,14 @@
 {
   "id": "7byrmag6",
   "creature": "stock-gameplay:hobgoblin-warrior",
-  "at": [
-    2030.1,
-    10.0,
-    1977.2
-  ],
+  "at": [2095.1, 10.0, 1977.2],
   "yaw": 217.0,
   "group": "great-hall-1",
-  "levels": [
-    10,
-    12
-  ],
-  "pack": "great-hall-1",
+  "levels": [11, 11],
+  "pack": "great-hall-guards",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:40Z"
+    "at": "2026-12-29T08:13:42Z"
   }
 }

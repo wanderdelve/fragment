@@ -1,20 +1,14 @@
 {
   "id": "0b736o9c",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [
-    2155.4,
-    -11.0,
-    2409.8
-  ],
+  "at": [2155.4, -11.0, 2409.8],
   "yaw": 157.0,
   "group": "prison-passage-2",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "prison-passage-2",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:51Z"
+    "at": "2026-12-29T08:13:36Z"
   }
 }

@@ -1,20 +1,12 @@
 {
   "id": "west-wall-hall-2",
   "name": "West wall hall 2",
-  "masses": [
-    "west-wall-hall"
-  ],
-  "at": [
-    1948.0,
-    10.0,
-    2399.0
-  ],
+  "masses": ["west-wall-hall"],
+  "at": [1948.0, 10.0, 2399.0],
   "radius": 15.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "archer"
-  ],
+  "tags": ["goblins", "archer"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:20Z"

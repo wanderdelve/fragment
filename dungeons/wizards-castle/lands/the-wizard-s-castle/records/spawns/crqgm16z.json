@@ -1,20 +1,14 @@
 {
   "id": "crqgm16z",
   "creature": "stock-gameplay:goblin-hexer",
-  "at": [
-    1989.0,
-    10.0,
-    2418.0
-  ],
+  "at": [1989.0, 10.0, 2418.0],
   "yaw": 97.0,
   "group": "west-guardroom-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "west-guardroom-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:58Z"
+    "at": "2026-12-29T08:13:41Z"
   }
 }

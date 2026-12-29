@@ -1,20 +1,14 @@
 {
   "id": "zeqzfqag",
   "creature": "stock-gameplay:goblin-trapper",
-  "at": [
-    1945.4,
-    10.0,
-    2392.8
-  ],
+  "at": [1945.4, 10.0, 2392.8],
   "yaw": 157.0,
   "group": "west-wall-hall-2",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "west-wall-hall-2",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:16:00Z"
+    "at": "2026-12-29T08:13:38Z"
   }
 }

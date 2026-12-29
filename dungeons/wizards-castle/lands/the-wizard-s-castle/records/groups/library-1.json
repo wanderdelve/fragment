@@ -1,20 +1,12 @@
 {
   "id": "library-1",
   "name": "Library 1",
-  "masses": [
-    "library"
-  ],
-  "at": [
-    1898.0,
-    37.0,
-    1854.0
-  ],
+  "masses": ["library"],
+  "at": [1898.0, 37.0, 1854.0],
   "radius": 25.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "caster"
-  ],
+  "tags": ["goblins", "caster"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:23Z"

@@ -3,16 +3,10 @@
   "name": "Barracks, south",
   "space": "barracks",
   "shape": "box",
-  "at": [
-    1832.0,
-    10.0,
-    2281.5
-  ],
-  "size": [
-    86.0,
-    203.0
-  ],
+  "at": [1832.0, 10.0, 2281.5],
+  "size": [86.0, 203.0],
   "height": 27.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

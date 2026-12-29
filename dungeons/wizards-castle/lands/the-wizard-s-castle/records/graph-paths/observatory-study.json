@@ -1,9 +1,7 @@
 {
   "id": "observatory-study",
-  "between": [
-    "observatory",
-    "study"
-  ],
+  "between": ["observatory", "study"],
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

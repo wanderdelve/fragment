@@ -1,40 +1,22 @@
 {
   "id": "v5zcvgf7",
   "creature": "stock-gameplay:goblin-lantern-scout",
-  "at": [
-    1829.9,
-    10.0,
-    2159.0
-  ],
+  "at": [1829.9, 10.0, 2159.0],
   "yaw": 157.0,
   "group": "barracks-north-courtyard-patrol-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "barracks-north-courtyard-patrol-1",
   "patrol": {
     "points": [
-      [
-        1832.0,
-        2164.0
-      ],
-      [
-        1832.0,
-        2087.0
-      ],
-      [
-        1886.0,
-        2087.0
-      ],
-      [
-        1938.0,
-        2164.0
-      ]
+      [1832.0, 2164.0],
+      [1832.0, 2087.0],
+      [1886.0, 2087.0],
+      [1938.0, 2164.0]
     ]
   },
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:16:45Z"
+    "at": "2026-12-29T08:13:35Z"
   }
 }

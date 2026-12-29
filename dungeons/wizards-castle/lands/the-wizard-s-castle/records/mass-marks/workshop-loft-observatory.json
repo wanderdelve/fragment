@@ -4,20 +4,13 @@
   "path": "workshop-observatory",
   "from": {
     "mass": "workshop-loft",
-    "at": [
-      1868.0,
-      118.0,
-      1832.0
-    ]
+    "at": [1868.0, 118.0, 1832.0]
   },
   "to": {
     "mass": "observatory",
-    "at": [
-      1868.0,
-      145.0,
-      1800.0
-    ]
+    "at": [1868.0, 145.0, 1800.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T17:56:14Z"

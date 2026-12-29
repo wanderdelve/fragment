@@ -3,16 +3,10 @@
   "name": "Great hall",
   "space": "great-hall",
   "shape": "box",
-  "at": [
-    2025.5,
-    10.0,
-    2005.5
-  ],
-  "size": [
-    223.0,
-    125.0
-  ],
+  "at": [2025.5, 10.0, 2005.5],
+  "size": [223.0, 125.0],
   "height": 27.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

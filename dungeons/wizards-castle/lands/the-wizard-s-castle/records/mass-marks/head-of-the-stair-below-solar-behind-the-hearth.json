@@ -3,20 +3,13 @@
   "kind": "gap",
   "from": {
     "mass": "head-of-the-stair-below",
-    "at": [
-      1938.0,
-      10.0,
-      1715.356
-    ]
+    "at": [1938.0, 10.0, 1715.356]
   },
   "to": {
     "mass": "solar-behind-the-hearth",
-    "at": [
-      1938.0,
-      10.0,
-      1718.356
-    ]
+    "at": [1938.0, 10.0, 1718.356]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

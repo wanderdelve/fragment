@@ -1,20 +1,14 @@
 {
   "id": "vpje85en",
   "creature": "stock-gameplay:goblin-warlock",
-  "at": [
-    1895.3,
-    37.0,
-    1847.6
-  ],
+  "at": [1895.3, 37.0, 1847.6],
   "yaw": 157.0,
   "group": "library-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "library-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:43Z"
+    "at": "2026-12-29T08:13:44Z"
   }
 }

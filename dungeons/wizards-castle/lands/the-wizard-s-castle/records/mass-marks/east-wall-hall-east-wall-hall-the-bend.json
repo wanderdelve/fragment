@@ -3,20 +3,13 @@
   "kind": "gap",
   "from": {
     "mass": "east-wall-hall",
-    "at": [
-      2293.0,
-      10.0,
-      2385.5
-    ]
+    "at": [2293.0, 10.0, 2385.5]
   },
   "to": {
     "mass": "east-wall-hall-the-bend",
-    "at": [
-      2293.0,
-      10.0,
-      2382.5
-    ]
+    "at": [2293.0, 10.0, 2382.5]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

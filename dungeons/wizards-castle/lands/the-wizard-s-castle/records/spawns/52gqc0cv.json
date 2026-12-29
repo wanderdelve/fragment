@@ -1,20 +1,14 @@
 {
   "id": "52gqc0cv",
   "creature": "stock-gameplay:goblin-archer",
-  "at": [
-    1950.6,
-    10.0,
-    2405.2
-  ],
+  "at": [1950.6, 10.0, 2405.2],
   "yaw": 337.0,
   "group": "west-wall-hall-2",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "west-wall-hall-2",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:59Z"
+    "at": "2026-12-29T08:13:38Z"
   }
 }

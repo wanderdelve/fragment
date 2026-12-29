@@ -1,20 +1,14 @@
 {
   "id": "44n374kj",
   "creature": "stock-gameplay:goblin-archer",
-  "at": [
-    1858.1,
-    10.0,
-    2247.2
-  ],
+  "at": [1858.1, 10.0, 2247.2],
   "yaw": 217.0,
   "group": "barracks-south-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "barracks-south-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:12Z"
+    "at": "2026-12-29T08:13:46Z"
   }
 }

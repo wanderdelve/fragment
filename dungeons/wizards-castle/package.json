@@ -10,7 +10,11 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.9"
+      "version": "1.12"
+    },
+    {
+      "slug": "stock-audio",
+      "version": "1.2"
     }
   ]
 }

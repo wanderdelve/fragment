@@ -1,20 +1,14 @@
 {
   "id": "x7gnlkyi",
   "creature": "stock-gameplay:imp",
-  "at": [
-    1940.7,
-    172.0,
-    1756.4
-  ],
+  "at": [1940.7, 172.0, 1756.4],
   "yaw": 337.0,
   "group": "study-behind-the-hearth-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "study-behind-the-hearth-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:53Z"
+    "at": "2026-12-29T08:13:36Z"
   }
 }

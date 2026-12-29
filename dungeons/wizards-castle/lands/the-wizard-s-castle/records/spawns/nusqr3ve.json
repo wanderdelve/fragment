@@ -1,20 +1,14 @@
 {
   "id": "nusqr3ve",
   "creature": "stock-gameplay:goblin-cutthroat",
-  "at": [
-    2149.6,
-    10.0,
-    2353.0
-  ],
+  "at": [2149.6, 10.0, 2353.0],
   "yaw": 97.0,
   "group": "courtyard-2",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "courtyard-2",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:20Z"
+    "at": "2026-12-29T08:13:44Z"
   }
 }

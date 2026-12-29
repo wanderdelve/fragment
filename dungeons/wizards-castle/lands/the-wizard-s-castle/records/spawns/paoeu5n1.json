@@ -1,20 +1,14 @@
 {
   "id": "paoeu5n1",
   "creature": "stock-gameplay:hobgoblin-warrior",
-  "at": [
-    2016.6,
-    10.0,
-    1983.0
-  ],
+  "at": [2081.6, 10.0, 1983.0],
   "yaw": 97.0,
   "group": "great-hall-1",
-  "levels": [
-    10,
-    12
-  ],
-  "pack": "great-hall-1",
+  "levels": [11, 11],
+  "pack": "great-hall-guards",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:40Z"
+    "at": "2026-12-29T08:13:42Z"
   }
 }

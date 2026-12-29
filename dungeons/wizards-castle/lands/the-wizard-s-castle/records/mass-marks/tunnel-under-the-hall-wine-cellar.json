@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "tunnel-under-the-hall",
-    "at": [
-      2026.5,
-      -65.0,
-      1899.0
-    ]
+    "at": [2026.5, -65.0, 1899.0]
   },
   "to": {
     "mass": "wine-cellar",
-    "at": [
-      2029.5,
-      -65.0,
-      1899.0
-    ]
+    "at": [2029.5, -65.0, 1899.0]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

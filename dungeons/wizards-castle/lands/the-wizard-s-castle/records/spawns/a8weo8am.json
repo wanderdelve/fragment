@@ -1,20 +1,14 @@
 {
   "id": "a8weo8am",
   "creature": "stock-gameplay:goblin-archer",
-  "at": [
-    2001.9,
-    10.0,
-    2412.5
-  ],
+  "at": [2001.9, 10.0, 2412.5],
   "yaw": 217.0,
   "group": "west-guardroom-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "west-guardroom-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:57Z"
+    "at": "2026-12-29T08:13:41Z"
   }
 }

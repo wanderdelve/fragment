@@ -1,20 +1,13 @@
 {
   "id": "buttery-1",
   "name": "Buttery 1",
-  "masses": [
-    "buttery"
-  ],
-  "at": [
-    2232.0,
-    10.0,
-    2039.0
-  ],
+  "masses": ["buttery"],
+  "at": [2232.0, 10.0, 2039.0],
   "radius": 18.0,
   "difficulty": "easy",
-  "tags": [
-    "goblins"
-  ],
+  "tags": ["goblins"],
   "note": "Scared cooks.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:22Z"

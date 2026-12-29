@@ -1,0 +1,97 @@
+{
+  "creatureType": "demon",
+  "look": {
+    "body": "imp",
+    "scale": 1.9,
+    "coloration": "imp 4"
+  },
+  "reaction": "hostile",
+  "name": "The Bound Imp",
+  "id": "the-bound-imp",
+  "family": "imps",
+  "classification": "boss",
+  "levels": [11, 11],
+  "attack": {
+    "speed": 1.8,
+    "range": 90,
+    "school": "fire"
+  },
+  "health": 0.85,
+  "damage": 0.7,
+  "armor": 0.85,
+  "notes": "Bound in a rune circle in the wizard's study, between you and the smashed painting, and it can't leave the circle. Throws fire bolts, breaks your casting with a shriek, and laughs you in close, where flames burst round it every 12 s: step back out past the circle's edge. At 65% loose imps answer its call. At 30% it strains at the binding, hitting harder and faster. Past 4 minutes it breaks free.",
+  "tags": ["caster"],
+  "abilities": [
+    {
+      "id": "stock-gameplay:demon/bolt",
+      "params": {
+        "castTime": 1.8,
+        "cooldown": 3.5,
+        "damage": 12.0,
+        "range": 110.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/flames",
+      "params": {
+        "cooldown": 12.0,
+        "radius": 18.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/mockingLaugh",
+      "params": {
+        "cooldown": 16.0,
+        "range": 60.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/shriek",
+      "params": {
+        "cooldown": 14.0
+      }
+    }
+  ],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:demon/flames", "stock-gameplay:demon/mockingLaugh", "stock-gameplay:demon/shriek", "stock-gameplay:demon/bolt"]
+  },
+  "phases": [
+    {
+      "name": "Bound",
+      "starts": {
+        "fightSeconds": 0
+      },
+      "spot": "circle"
+    },
+    {
+      "name": "The circle frays",
+      "starts": {
+        "healthBelow": 65
+      },
+      "enter": "castle/callImps",
+      "spot": "circle"
+    },
+    {
+      "name": "Straining at the binding",
+      "starts": {
+        "healthBelow": 30
+      },
+      "enter": "castle/fray",
+      "spot": "circle"
+    },
+    {
+      "name": "Unbound",
+      "starts": {
+        "fightSeconds": 240
+      },
+      "enter": "castle/unbind",
+      "spot": "circle"
+    }
+  ],
+  "bossTrack": "stock-audio:burning-wings",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T08:17:35Z"
+  }
+}

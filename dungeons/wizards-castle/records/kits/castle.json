@@ -1,0 +1,231 @@
+{
+  "id": "castle",
+  "statuses": [
+    {
+      "id": "castle/fraying",
+      "name": "Fraying Binding",
+      "kind": "buff",
+      "description": "Straining at its circle: hitting 20% harder and acting 25% faster.",
+      "duration": 0,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.2
+        },
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.25
+        }
+      ]
+    },
+    {
+      "id": "castle/surfacing",
+      "name": "The Demon Surfaces",
+      "kind": "buff",
+      "description": "The demon in it shows through: hitting 25% harder.",
+      "duration": 0,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.25
+        }
+      ]
+    },
+    {
+      "id": "castle/unbound",
+      "name": "Unbound",
+      "kind": "buff",
+      "description": "Nothing holds it back now: hitting twice as hard and fast.",
+      "duration": 0,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 2.0
+        },
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.5
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "id": "callImps",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 0,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "count": {
+          "name": "Count",
+          "default": 2,
+          "min": 1,
+          "max": 6,
+          "at": ["effects.0.count"]
+        }
+      },
+      "ability": {
+        "name": "Call the Loose Imps",
+        "description": "Shrieks through the binding, and imps loose in the castle answer it.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "castTime": 1.5,
+        "effects": [
+          {
+            "type": "summon",
+            "creature": "loose-imp",
+            "count": 2,
+            "radius": 16
+          }
+        ],
+        "animation": "castBig",
+        "visuals": [
+          {
+            "effect": "shockwave",
+            "when": "impact",
+            "colors": ["#3a0a0a", "#ff7a30"],
+            "on": "caster",
+            "at": "feet",
+            "facing": "ground",
+            "sizeEnd": 30,
+            "lifetime": 0.6,
+            "opacity": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:shadow",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "fray",
+      "params": {},
+      "ability": {
+        "name": "Strain at the Circle",
+        "description": "Throws itself against its binding, and the circle's runes flicker.",
+        "target": "self",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "castle/fraying"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#3a0a0a", "#ff7a30"],
+            "on": "caster",
+            "scale": 2.2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.4,
+            "pitchVariation": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "surface",
+      "params": {},
+      "ability": {
+        "name": "The Demon Surfaces",
+        "description": "Its goblin face slackens, and something else looks out of it.",
+        "target": "self",
+        "school": "shadow",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "castle/surfacing"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "swirl",
+            "when": "impact",
+            "colors": ["#2a0a3a", "#b060e0"],
+            "on": "caster",
+            "scale": 1.6,
+            "opacity": 0.6,
+            "duration": 1.2
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.45,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "unbind",
+      "params": {},
+      "ability": {
+        "name": "Unbound",
+        "description": "Whatever held it back gives way.",
+        "target": "self",
+        "school": "shadow",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "castle/unbound"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#1a0a10", "#ff3a20"],
+            "on": "caster",
+            "scale": 2.6,
+            "opacity": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.5,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    }
+  ]
+}

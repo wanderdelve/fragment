@@ -1,0 +1,98 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "goblin-warlock",
+    "scale": 2.0,
+    "coloration": "grey"
+  },
+  "reaction": "hostile",
+  "name": "The Possessed Goblin",
+  "id": "the-possessed-goblin",
+  "family": "goblins",
+  "classification": "boss",
+  "levels": [11, 11],
+  "attack": {
+    "speed": 2.4
+  },
+  "health": 0.9,
+  "damage": 0.56,
+  "armor": 1.1,
+  "notes": "The goblin who found the wizard's ritual implements and called something up, and now it wears him. Fights in the laboratory's summoning circle: swings hard, withers you with a curse, and grips you in a stun every 22 s. At 70% the demon surfaces: it hits harder and lashes you in with its tongue. At 45% it calls loose imps. At 20% it speaks with two voices, silencing you and bursting flames round itself: stay out of reach between blows. Past four and a half minutes it comes all the way through.",
+  "tags": ["melee"],
+  "abilities": [
+    "stock-gameplay:humanoid/strike",
+    "stock-gameplay:demon/crush",
+    {
+      "id": "stock-gameplay:demon/curse",
+      "params": {
+        "cooldown": 16.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/tongueLash",
+      "params": {
+        "cooldown": 14.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/flames",
+      "params": {
+        "cooldown": 12.0,
+        "radius": 16.0
+      }
+    },
+    {
+      "id": "stock-gameplay:demon/manyVoices",
+      "params": {
+        "cooldown": 30.0
+      }
+    }
+  ],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:demon/curse", "stock-gameplay:demon/crush", "stock-gameplay:humanoid/strike"]
+  },
+  "phases": [
+    {
+      "name": "The demon surfaces",
+      "starts": {
+        "healthBelow": 70
+      },
+      "enter": "castle/surface",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["stock-gameplay:demon/tongueLash", "stock-gameplay:demon/curse", "stock-gameplay:demon/crush", "stock-gameplay:humanoid/strike"]
+      }
+    },
+    {
+      "name": "It calls its kin",
+      "starts": {
+        "healthBelow": 45
+      },
+      "enter": "castle/callImps"
+    },
+    {
+      "name": "Two voices",
+      "starts": {
+        "healthBelow": 20
+      },
+      "enter": "stock-gameplay:demon/manyVoices",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["stock-gameplay:demon/flames", "stock-gameplay:demon/manyVoices", "stock-gameplay:demon/tongueLash", "stock-gameplay:demon/crush", "stock-gameplay:humanoid/strike"]
+      }
+    },
+    {
+      "name": "Unbound",
+      "starts": {
+        "fightSeconds": 270
+      },
+      "enter": "castle/unbind"
+    }
+  ],
+  "bossTrack": "stock-audio:from-the-pit",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T08:17:36Z"
+  }
+}

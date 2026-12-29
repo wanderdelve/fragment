@@ -4,6 +4,7 @@
   "kind": "plain",
   "encounters": 1,
   "note": "Behind the hearth, through the smashed painting.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:05Z"

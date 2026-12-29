@@ -1,20 +1,14 @@
 {
   "id": "4wtdoa34",
   "creature": "stock-gameplay:goblin-sapper",
-  "at": [
-    1940.7,
-    91.0,
-    1756.4
-  ],
+  "at": [1940.7, 91.0, 1756.4],
   "yaw": 337.0,
   "group": "workshops-behind-the-hearth-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [11, 11],
   "pack": "workshops-behind-the-hearth-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:16:02Z"
+    "at": "2026-12-29T08:13:41Z"
   }
 }

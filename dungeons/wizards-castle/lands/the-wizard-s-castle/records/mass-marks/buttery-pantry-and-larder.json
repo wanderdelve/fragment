@@ -3,20 +3,13 @@
   "kind": "door",
   "from": {
     "mass": "buttery",
-    "at": [
-      2233.0,
-      10.0,
-      2010.5
-    ]
+    "at": [2233.0, 10.0, 2010.5]
   },
   "to": {
     "mass": "pantry-and-larder",
-    "at": [
-      2233.0,
-      10.0,
-      2007.5
-    ]
+    "at": [2233.0, 10.0, 2007.5]
   },
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:02Z"

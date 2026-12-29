@@ -1,33 +1,17 @@
 {
   "id": "courtyard-patrol-1",
   "name": "Courtyard patrol 1",
-  "masses": [
-    "courtyard"
-  ],
-  "at": [
-    1918.0,
-    10.0,
-    2364.0
-  ],
+  "masses": ["courtyard"],
+  "at": [1918.0, 10.0, 2364.0],
   "radius": 15.0,
   "difficulty": "normal",
-  "tags": [
-    "goblins",
-    "melee"
-  ],
+  "tags": ["goblins", "melee"],
   "path": [
-    [
-      2158.0,
-      10.0,
-      2364.0
-    ],
-    [
-      2173.0,
-      10.0,
-      2114.0
-    ]
+    [2158.0, 10.0, 2364.0],
+    [2173.0, 10.0, 2114.0]
   ],
   "note": "Round the camp's edge.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T16:11:26Z"

@@ -3,16 +3,10 @@
   "name": "Scullery",
   "space": "kitchens",
   "shape": "box",
-  "at": [
-    2244.0,
-    10.0,
-    2127.5
-  ],
-  "size": [
-    86.0,
-    75.0
-  ],
+  "at": [2244.0, 10.0, 2127.5],
+  "size": [86.0, 75.0],
   "height": 27.0,
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-26T04:48:01Z"

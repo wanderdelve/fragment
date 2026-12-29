@@ -4,6 +4,7 @@
   "kind": "boss",
   "encounters": 1,
   "note": "The goblin chief, with its guards.",
+  "flow": "the-wizard-s-castle",
   "$written": {
     "build": "unknown",
     "at": "2026-12-25T23:10:14Z"

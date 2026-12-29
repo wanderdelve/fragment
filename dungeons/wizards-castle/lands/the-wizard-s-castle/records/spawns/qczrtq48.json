@@ -1,20 +1,14 @@
 {
   "id": "qczrtq48",
   "creature": "stock-gameplay:goblin-cutthroat",
-  "at": [
-    1889.6,
-    145.0,
-    1853.0
-  ],
+  "at": [1889.6, 145.0, 1853.0],
   "yaw": 97.0,
   "group": "observatory-1",
-  "levels": [
-    10,
-    12
-  ],
+  "levels": [10, 10],
   "pack": "observatory-1",
+  "classification": "elite",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-26T20:15:46Z"
+    "at": "2026-12-29T08:13:39Z"
   }
 }
