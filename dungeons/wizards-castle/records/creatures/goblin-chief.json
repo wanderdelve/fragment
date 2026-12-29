@@ -5,7 +5,7 @@
     "scale": 1.45
   },
   "reaction": "hostile",
-  "name": "Goblin Chief",
+  "name": "Selraur",
   "id": "goblin-chief",
   "family": "goblins",
   "classification": "boss",
@@ -25,6 +25,6 @@
   "notes": "Holds the great hall of the wizard's castle from a throne of bones. Bellows its guards into a faster fury every 30 s, so kill them first or drag it clear of them; swings a plank that knocks you back 14 ft every 12 s, and strikes hard every 8 s. Frenzies under 30%.",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-29T08:08:21Z"
+    "at": "2026-12-29T11:44:32Z"
   }
 }
