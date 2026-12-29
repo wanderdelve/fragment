@@ -1,8 +1,8 @@
 {
   "slug": "hydra-fen",
   "name": "The Hydra Fen",
-  "version": "0.1",
-  "format": "2.0",
+  "version": "0.2",
+  "format": "2.5",
   "dependencies": [
     {
       "slug": "stock-gameplay",
