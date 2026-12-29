@@ -1791,6 +1791,44 @@
       "hash": "638394d6e7bc324a9eb28cd4fc310ffb1bed4d696315ec4d0dfb6653bbbda957",
       "size": 729274,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.26/fragment-0.26-638394d6.zip"
+    },
+    {
+      "manifest": {
+        "slug": "wizards-castle",
+        "name": "The Wizard's Castle",
+        "version": "0.6",
+        "format": "2.15",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.6"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.14"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.2"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-wizard-s-castle"
+          ],
+          "assets": [
+            "themes"
+          ]
+        }
+      },
+      "hash": "fdec508a5021c5b3c1ff44e39dba2e83a5dede7c639dd63b86afa6d9c2972d6c",
+      "size": 150846,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.6/wizards-castle-0.6-fdec508a.zip"
     }
   ]
 }
