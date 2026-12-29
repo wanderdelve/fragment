@@ -3,6 +3,7 @@
   "name": "Coal beds",
   "type": "cave",
   "space": "coal-beds",
+  "cavern": "hall",
   "shape": "box",
   "at": [2048.0, -78.0, 1820.0],
   "size": [80.0, 170.0],
@@ -10,6 +11,6 @@
   "flow": "the-cinder-cellars",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-29T17:33:34Z"
+    "at": "2026-12-29T17:43:11Z"
   }
 }
