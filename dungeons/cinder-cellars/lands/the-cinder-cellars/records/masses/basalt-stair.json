@@ -1,0 +1,15 @@
+{
+  "id": "basalt-stair",
+  "name": "Basalt stair",
+  "type": "cave",
+  "space": "basalt-stair",
+  "shape": "box",
+  "at": [2340.0, -118.0, 1430.0],
+  "size": [120.0, 64.0],
+  "height": 40.0,
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}

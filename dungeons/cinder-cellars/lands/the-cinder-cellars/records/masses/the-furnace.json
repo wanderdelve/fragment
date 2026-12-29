@@ -1,0 +1,15 @@
+{
+  "id": "the-furnace",
+  "name": "The furnace",
+  "type": "cave",
+  "space": "the-furnace",
+  "shape": "round",
+  "at": [2570.0, -132.0, 1580.0],
+  "radius": 80.0,
+  "height": 70.0,
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}

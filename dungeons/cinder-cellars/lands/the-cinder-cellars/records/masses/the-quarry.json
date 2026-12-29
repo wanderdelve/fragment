@@ -1,0 +1,15 @@
+{
+  "id": "the-quarry",
+  "name": "The quarry",
+  "type": "cave",
+  "space": "the-quarry",
+  "shape": "round",
+  "at": [2050.0, -96.0, 1480.0],
+  "radius": 95.0,
+  "height": 60.0,
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "the-lava-lake",
+  "name": "The lava lake",
+  "type": "cave",
+  "space": "the-lava-lake",
+  "shape": "round",
+  "at": [1640.0, -204.0, 2010.0],
+  "radius": 140.0,
+  "height": 100.0,
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}

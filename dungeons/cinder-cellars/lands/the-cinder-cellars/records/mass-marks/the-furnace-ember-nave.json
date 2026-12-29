@@ -1,0 +1,18 @@
+{
+  "id": "the-furnace-ember-nave",
+  "kind": "door",
+  "path": "the-furnace-ember-nave",
+  "from": {
+    "mass": "the-furnace",
+    "at": [2573.0, -132.0, 1654.0]
+  },
+  "to": {
+    "mass": "ember-nave",
+    "at": [2577.0, -138.0, 1796.0]
+  },
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}

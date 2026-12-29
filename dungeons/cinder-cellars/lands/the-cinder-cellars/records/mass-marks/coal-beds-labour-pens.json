@@ -1,0 +1,18 @@
+{
+  "id": "coal-beds-labour-pens",
+  "kind": "door",
+  "path": "coal-beds-labour-pens",
+  "from": {
+    "mass": "coal-beds",
+    "at": [2082.0, -78.0, 1800.0]
+  },
+  "to": {
+    "mass": "labour-pens",
+    "at": [2215.0, -86.0, 1722.0]
+  },
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T17:33:34Z"
+  }
+}
