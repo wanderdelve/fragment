@@ -2,7 +2,7 @@
   "slug": "fragment",
   "name": "Fragment",
   "version": "0.31",
-  "format": "2.5",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-gameplay",
