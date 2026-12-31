@@ -2217,6 +2217,46 @@
       "hash": "83855683797108e8481b420ca91503af1c19aa340481d29e6208a211047c2a44",
       "size": 150846,
       "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.7/wizards-castle-0.7-83855683.zip"
+    },
+    {
+      "manifest": {
+        "slug": "hydra-fen",
+        "name": "The Hydra Fen",
+        "version": "0.3",
+        "format": "3.1",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.18"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.12"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.21"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.1"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-hydra-fen"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "152a05a22b596b855985b2d9353f85c4586bbac3d972f15cadce8b886dfd6c66",
+      "size": 186093,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/hydra-fen-0.3/hydra-fen-0.3-152a05a2.zip"
     }
   ]
 }
