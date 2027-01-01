@@ -6,7 +6,7 @@
   "dependencies": [
     {
       "slug": "stock-gameplay",
-      "version": "1.19"
+      "version": "1.23"
     },
     {
       "slug": "stock-objects",
@@ -18,7 +18,7 @@
     },
     {
       "slug": "stock-models",
-      "version": "1.21"
+      "version": "1.23"
     },
     {
       "slug": "stock-audio",
