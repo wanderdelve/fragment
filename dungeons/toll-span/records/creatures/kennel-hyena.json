@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "hyena"
+  },
+  "reaction": "hostile",
+  "name": "Kennel Hyena",
+  "id": "kennel-hyena",
+  "family": "hyenas",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 1.4
+  },
+  "speed": 1.25,
+  "health": 0.35,
+  "damage": 0.5,
+  "armor": 0.85,
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "One of Snarl's hyenas, let out of its kennel to run down his prey.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:13:17Z"
+  }
+}

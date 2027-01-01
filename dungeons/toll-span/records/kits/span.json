@@ -342,6 +342,152 @@
           }
         ]
       }
+    },
+    {
+      "id": "sniffOut",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 22,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Sniff Out",
+        "description": "Points his whip at his prey and whistles, and a hyena is let out of a kennel to run it down.",
+        "target": "none",
+        "gcd": 1,
+        "cooldown": 22,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "kennel-hyena",
+            "count": 1,
+            "at": ["kennel-1", "kennel-2", "kennel-3"],
+            "again": true
+          }
+        ],
+        "animation": "shout",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "whipCrack",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 14,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 9,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Whip Crack",
+        "description": "Cracks his whip in front of him. Step aside.",
+        "target": "enemy",
+        "range": 24,
+        "school": "physical",
+        "gcd": 1,
+        "cooldown": 9,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "form": "cone",
+            "cone": 70,
+            "radius": 20,
+            "warning": 1,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 14
+            }
+          }
+        ],
+        "animation": "bigAttack",
+        "visuals": [
+          {
+            "effect": "flare",
+            "when": "impact",
+            "colors": ["#c8b890", "#ffffff"],
+            "scale": 0.5,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.25,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "loosePack",
+      "params": {},
+      "ability": {
+        "name": "Loose the Pack",
+        "description": "Throws every kennel open and howls, attacking faster from then on.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "kennel-hyena",
+            "count": 2,
+            "at": ["kennel-1", "kennel-2", "kennel-3"],
+            "again": true
+          },
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "span/howling"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#c8a060", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
     }
   ],
   "statuses": [
@@ -373,6 +519,20 @@
           "type": "stat",
           "stat": "damageDone",
           "multiply": 2.5
+        }
+      ]
+    },
+    {
+      "id": "span/howling",
+      "name": "Howling",
+      "kind": "buff",
+      "description": "Attacking faster.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.3
         }
       ]
     }

@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 18,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-20.0, -30, 20.0, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-20.0, -30],
+          "to": [20.0, -30],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 8
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 20
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 32
+            }
+          ]
+        },
+        {
+          "from": [20.0, -30],
+          "to": [20.0, 0]
+        },
+        {
+          "from": [20.0, 0],
+          "to": [-20.0, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 14,
+              "height": 13,
+              "along": 20
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 7
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 33
+            }
+          ]
+        },
+        {
+          "from": [-20.0, 0],
+          "to": [-20.0, -30]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-20.0, -30],
+            [20.0, -30],
+            [20.0, 0],
+            [-20.0, 0]
+          ],
+          "name": "Common room"
+        }
+      ],
+      "areas": [
+        [
+          [20, 0],
+          [-20, 0],
+          [-20, -30],
+          [20, -30]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [7.0, -0.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 13.0,
+          "footprint": {
+            "rect": [14.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-20.0, -30],
+        [20.0, -30],
+        [20.0, 0],
+        [-20.0, 0]
+      ],
+      "y": 19,
+      "style": "gable",
+      "pitch": 40,
+      "overhang": 1.5
+    }
+  ],
+  "name": "The Tollgate tavern",
+  "tags": ["house", "bridge", "toll-span"],
+  "theme": "stock-objects:bridge-town",
+  "id": "ha1eprvq",
+  "revisionOf": "17e2zdke",
+  "revision": 1,
+  "shift": [0, 0, 0],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:10:12Z"
+  }
+}

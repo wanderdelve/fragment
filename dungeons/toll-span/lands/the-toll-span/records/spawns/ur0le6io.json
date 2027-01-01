@@ -1,0 +1,12 @@
+{
+  "id": "ur0le6io",
+  "creature": "toll-collector",
+  "at": [2010.0, 140.0, 2040.0],
+  "yaw": 90.0,
+  "group": "the-square",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

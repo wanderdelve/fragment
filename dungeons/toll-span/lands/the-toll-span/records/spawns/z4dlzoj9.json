@@ -1,0 +1,12 @@
+{
+  "id": "z4dlzoj9",
+  "creature": "cutpurse",
+  "at": [1906.0, 140.0, 2068.0],
+  "yaw": -0.0,
+  "group": "cutpurse-alley",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

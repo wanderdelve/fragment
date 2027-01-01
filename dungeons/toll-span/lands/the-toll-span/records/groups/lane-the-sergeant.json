@@ -1,0 +1,16 @@
+{
+  "id": "lane-the-sergeant",
+  "name": "Lane, the sergeant",
+  "named": true,
+  "masses": ["pier-town"],
+  "at": [1838.0, 140.0, 2050.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee"],
+  "note": "a sergeant and two collectors",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:57Z"
+  }
+}

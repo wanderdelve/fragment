@@ -1,0 +1,13 @@
+{
+  "id": "74hqhgar",
+  "creature": "stock-gameplay:gnoll-ravager",
+  "at": [1902.0, 140.0, 1992.0],
+  "yaw": 90.0,
+  "group": "kennel-yard-pack",
+  "classification": "elite",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:29Z"
+  }
+}

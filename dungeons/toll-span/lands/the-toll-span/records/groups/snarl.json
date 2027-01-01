@@ -1,0 +1,16 @@
+{
+  "id": "snarl",
+  "name": "Snarl",
+  "named": true,
+  "masses": ["kennel-yard"],
+  "at": [1876.0, 140.0, 1968.0],
+  "radius": 30.0,
+  "difficulty": "deadly",
+  "tags": ["gnolls", "melee"],
+  "note": "Snarl among his kennels",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:00Z"
+  }
+}

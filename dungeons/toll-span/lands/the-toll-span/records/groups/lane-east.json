@@ -1,0 +1,16 @@
+{
+  "id": "lane-east",
+  "name": "Lane east",
+  "named": true,
+  "masses": ["pier-town"],
+  "at": [1938.0, 140.0, 2050.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "a boom hand, a collector and a crossbowman",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:59Z"
+  }
+}

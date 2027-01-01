@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 15,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-11.0, -22, 11.0, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-11.0, -22],
+          "to": [11.0, -22],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true,
+              "along": 16
+            }
+          ]
+        },
+        {
+          "from": [11.0, -22],
+          "to": [11.0, 0]
+        },
+        {
+          "from": [11.0, 0],
+          "to": [-11.0, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 10,
+              "height": 11,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [-11.0, 0],
+          "to": [-11.0, -22]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-11.0, -22],
+            [11.0, -22],
+            [11.0, 0],
+            [-11.0, 0]
+          ],
+          "name": "House"
+        }
+      ],
+      "areas": [
+        [
+          [11, 0],
+          [-11, 0],
+          [-11, -22],
+          [11, -22]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [5.0, -0.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [10.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-11.0, -22],
+        [11.0, -22],
+        [11.0, 0],
+        [-11.0, 0]
+      ],
+      "y": 16,
+      "style": "gable",
+      "pitch": 40,
+      "overhang": 1.5
+    }
+  ],
+  "name": "Bridge house",
+  "tags": ["house", "bridge", "toll-span"],
+  "theme": "stock-objects:bridge-town",
+  "id": "fqmvcfg4",
+  "foundation": "none",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:10:12Z"
+  }
+}

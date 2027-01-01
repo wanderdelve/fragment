@@ -1,0 +1,13 @@
+{
+  "id": "rmmualao",
+  "creature": "stock-gameplay:gnoll-archer",
+  "at": [1866.0, 140.0, 1985.0],
+  "yaw": 180.0,
+  "group": "kennel-yard-gate",
+  "classification": "elite",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:29Z"
+  }
+}

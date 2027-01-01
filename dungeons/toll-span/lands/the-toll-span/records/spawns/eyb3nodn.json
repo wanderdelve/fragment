@@ -1,0 +1,12 @@
+{
+  "id": "eyb3nodn",
+  "creature": "hales-crossbowman",
+  "at": [1952.0, 140.0, 2056.0],
+  "yaw": 90.0,
+  "group": "lane-east",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

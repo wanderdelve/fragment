@@ -1,0 +1,12 @@
+{
+  "id": "j5s09dfe",
+  "creature": "tally-witch",
+  "at": [1861.0, 140.0, 2078.0],
+  "yaw": 180.0,
+  "group": "the-counting-house",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

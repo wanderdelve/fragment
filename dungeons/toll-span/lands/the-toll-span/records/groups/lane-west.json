@@ -1,0 +1,16 @@
+{
+  "id": "lane-west",
+  "name": "Lane west",
+  "named": true,
+  "masses": ["pier-town"],
+  "at": [1795.0, 140.0, 2050.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "two collectors and a crossbowman where the houses start",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:57Z"
+  }
+}

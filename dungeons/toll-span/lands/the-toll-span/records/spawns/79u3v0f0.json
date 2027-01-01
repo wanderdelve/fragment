@@ -1,0 +1,12 @@
+{
+  "id": "79u3v0f0",
+  "creature": "boom-hand",
+  "at": [1936.0, 140.0, 2050.0],
+  "yaw": 90.0,
+  "group": "lane-east",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

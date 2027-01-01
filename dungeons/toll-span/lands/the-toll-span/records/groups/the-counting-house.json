@@ -1,0 +1,16 @@
+{
+  "id": "the-counting-house",
+  "name": "The counting house",
+  "named": true,
+  "masses": ["counting-house"],
+  "at": [1861.0, 140.0, 2074.0],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "caster", "melee"],
+  "note": "the tally witch and a collector at the books",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:58Z"
+  }
+}

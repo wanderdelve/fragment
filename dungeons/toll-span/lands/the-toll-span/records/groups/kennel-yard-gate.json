@@ -1,0 +1,16 @@
+{
+  "id": "kennel-yard-gate",
+  "name": "Kennel yard gate",
+  "named": true,
+  "masses": ["kennel-yard"],
+  "at": [1860.0, 140.0, 1992.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["gnolls", "melee", "archer"],
+  "note": "a spearman and an archer at the yard's way in",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:59Z"
+  }
+}

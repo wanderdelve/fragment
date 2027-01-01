@@ -1,0 +1,12 @@
+{
+  "id": "oeyli8in",
+  "creature": "toll-collector",
+  "at": [1868.0, 140.0, 2068.0],
+  "yaw": 180.0,
+  "group": "the-counting-house",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

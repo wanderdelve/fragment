@@ -1,0 +1,16 @@
+{
+  "id": "kennel-yard-pack",
+  "name": "Kennel yard pack",
+  "named": true,
+  "masses": ["kennel-yard"],
+  "at": [1905.0, 140.0, 1990.0],
+  "radius": 30.0,
+  "difficulty": "hard",
+  "tags": ["gnolls", "hyenas", "melee", "caster", "mixed"],
+  "note": "a ravager, a mystic and two hyenas",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:59Z"
+  }
+}

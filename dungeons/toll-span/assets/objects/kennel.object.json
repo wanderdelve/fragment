@@ -1,0 +1,164 @@
+{
+  "palette": [
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a3a2a",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#1a1410",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [
+        10,
+        6,
+        8
+      ],
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "turn": [
+        0,
+        0,
+        0
+      ],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 3.0,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [
+        5,
+        4.2,
+        0.3
+      ],
+      "at": [
+        0,
+        2.1,
+        4.05
+      ],
+      "turn": [
+        0,
+        0,
+        0
+      ],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [
+        11,
+        0.6,
+        5.2
+      ],
+      "at": [
+        0,
+        7.3,
+        -2.0
+      ],
+      "turn": [
+        32,
+        0,
+        0
+      ],
+      "color": 1,
+      "tile": {
+        "image": "biplank0",
+        "every": 3.0,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [
+        11,
+        0.6,
+        5.2
+      ],
+      "at": [
+        0,
+        7.3,
+        2.0
+      ],
+      "turn": [
+        -32,
+        0,
+        0
+      ],
+      "color": 1,
+      "tile": {
+        "image": "biplank0",
+        "every": 3.0,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [
+        11.4,
+        1,
+        1
+      ],
+      "at": [
+        0,
+        8.6,
+        0
+      ],
+      "turn": [
+        0,
+        0,
+        0
+      ],
+      "color": 1,
+      "tile": {
+        "image": "biplank0",
+        "every": 3.0,
+        "jitter": 0.15
+      }
+    }
+  ],
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "turn": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          10,
+          8,
+          8
+        ]
+      }
+    ]
+  },
+  "height": 9,
+  "footprint": {
+    "rect": [
+      11,
+      9
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sinmb6s0",
+  "creature": "stock-gameplay:hyena",
+  "at": [1898.0, 140.0, 1984.0],
+  "yaw": 90.0,
+  "group": "kennel-yard-pack",
+  "classification": "elite",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:28Z"
+  }
+}

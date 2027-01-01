@@ -1,0 +1,16 @@
+{
+  "id": "the-tavern",
+  "name": "The tavern",
+  "named": true,
+  "masses": ["tavern"],
+  "at": [1879.0, 140.0, 2022.0],
+  "radius": 25.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee"],
+  "note": "the cook and two collectors drinking",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:58Z"
+  }
+}

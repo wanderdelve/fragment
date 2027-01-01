@@ -1,0 +1,16 @@
+{
+  "id": "the-square",
+  "name": "The square",
+  "named": true,
+  "masses": ["square"],
+  "at": [2010.0, 140.0, 2050.0],
+  "radius": 45.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "a sergeant holding the square with two collectors and a crossbowman",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:59Z"
+  }
+}

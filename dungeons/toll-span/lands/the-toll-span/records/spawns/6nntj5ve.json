@@ -1,0 +1,12 @@
+{
+  "id": "6nntj5ve",
+  "creature": "toll-collector",
+  "at": [1792.0, 140.0, 2044.0],
+  "yaw": 90.0,
+  "group": "lane-west",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

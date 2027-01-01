@@ -1,0 +1,13 @@
+{
+  "id": "counting-house",
+  "name": "counting-house",
+  "shape": "box",
+  "at": [1861.0, 140.0, 2074.0],
+  "size": [36.0, 24.0],
+  "height": 16.0,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:11:57Z"
+  }
+}

@@ -53,11 +53,11 @@
       "enter": "span/rage"
     }
   ],
-  "bossTrack": "stock-audio:zealot",
+  "bossTrack": "stock-audio:highway",
   "tags": ["melee"],
   "notes": "Hale's tollkeeper at the Lower Gate, fat and smug, fighting on the plaza between the windlass towers with a crossbowman on each. Every 20 s he swings his cudgel in a wide cone, marked 1.5 s first, that leaves you bleeding. The crossbowmen loose marked volleys every 16 s; each tower has a ladder, and killing one halves them. Below 50% he has the boom raised, and its chain sweeps the plaza every 18 s with a gap to step through. He rages at 4 minutes.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-01T20:03:10Z"
+    "at": "2027-01-01T20:11:33Z"
   }
 }

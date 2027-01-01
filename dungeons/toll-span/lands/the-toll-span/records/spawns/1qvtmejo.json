@@ -1,0 +1,12 @@
+{
+  "id": "1qvtmejo",
+  "creature": "tavern-cook",
+  "at": [1879.0, 140.0, 2016.0],
+  "yaw": -0.0,
+  "group": "the-tavern",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:22Z"
+  }
+}

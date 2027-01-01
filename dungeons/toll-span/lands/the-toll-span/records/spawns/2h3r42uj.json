@@ -1,0 +1,17 @@
+{
+  "id": "2h3r42uj",
+  "creature": "snarl",
+  "at": [1876.0, 140.0, 1968.0],
+  "yaw": 180.0,
+  "name": "Snarl",
+  "group": "snarl",
+  "spots": {
+    "kennel-1": [1858, 140, 1962],
+    "kennel-2": [1894, 140, 1962],
+    "kennel-3": [1911, 140, 1984]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:11Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "square",
+  "name": "square",
+  "shape": "box",
+  "at": [2008.0, 140.0, 2050.0],
+  "size": [86.0, 88.0],
+  "height": 30.0,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:53Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "b7fvfd85",
+  "creature": "hales-sergeant",
+  "at": [1840.0, 140.0, 2050.0],
+  "yaw": 90.0,
+  "group": "lane-the-sergeant",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:23Z"
+  }
+}

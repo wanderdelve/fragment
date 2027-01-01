@@ -1,0 +1,16 @@
+{
+  "id": "cutpurse-alley",
+  "name": "Cutpurse alley",
+  "named": true,
+  "masses": ["pier-town"],
+  "at": [1908.0, 140.0, 2066.0],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "melee"],
+  "note": "two cutpurses waiting unseen in the dead-end alley",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:12:53Z"
+  }
+}
