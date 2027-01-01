@@ -2,9 +2,9 @@
   "slug": "den",
   "box": [2252, -4, 2148, 2444, 64, 2236],
   "roughed": true,
-  "theme": "stock-grounds:jagged",
+  "theme": "stock-objects:sea-cave",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-01T20:35:51Z"
+    "at": "2027-01-01T20:36:26Z"
   }
 }
