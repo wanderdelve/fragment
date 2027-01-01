@@ -1,0 +1,87 @@
+{
+ "id": "captive-labourer",
+ "name": "Captive Labourer",
+ "creatureType": "humanoid",
+ "reaction": "friendly",
+ "levels": [
+  10,
+  10
+ ],
+ "look": {
+  "body": "humanoid",
+  "height": [
+   5.3,
+   6.1
+  ],
+  "build": [
+   -0.4,
+   0.3
+  ],
+  "hair": [
+   "short",
+   "long",
+   "bald",
+   "ponytail"
+  ],
+  "beard": [
+   "none",
+   "stubble",
+   "full"
+  ],
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "trappings": [
+   "ash-smear"
+  ],
+  "colors": {
+   "skin": [
+    "#e0b088",
+    "#c88e64",
+    "#a06a44",
+    "#7a4a30"
+   ],
+   "hair": [
+    "#2a1a12",
+    "#4a2e1c",
+    "#1a1614",
+    "#6b4526"
+   ]
+  },
+  "armor": {
+   "chest": {
+    "type": "cloth",
+    "style": "tattered",
+    "colors": [
+     [
+      "#5a5044",
+      "#4a443a"
+     ],
+     [
+      "#2e2820"
+     ]
+    ]
+   },
+   "legs": {
+    "type": "cloth",
+    "style": "tattered",
+    "colors": [
+     [
+      "#3a342a"
+     ],
+     [
+      "#2e2820"
+     ]
+    ]
+   }
+  }
+ },
+ "says": [
+  "Keep your voice down. She hears everything in this quarry.",
+  "They took us off the caravan road, a whole wagon of us. I don't know how long ago now.",
+  "Don't stop to help me. If she sees you talking to us, it's the carts for all of us.",
+  "The slag burns through your boots. Stay off the glowing strips if you can.",
+  "If you beat her, we'll find our own way up. Go on, before she sees you."
+ ]
+}

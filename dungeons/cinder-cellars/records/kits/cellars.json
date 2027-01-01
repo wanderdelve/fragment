@@ -1,0 +1,442 @@
+{
+ "id": "cellars",
+ "abilities": [
+  {
+   "id": "lash",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 16,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount"
+     ]
+    },
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 8,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Burning Lash",
+    "description": "Cracks her whip along the floor, and a strip of it catches light.",
+    "target": "enemy",
+    "range": 30,
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 8,
+    "cooldownHasted": true,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "form": "line",
+      "radius": 30,
+      "width": 6,
+      "warning": 1.2,
+      "lasts": 0.6,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff6a1a",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 16
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "form": "line",
+      "radius": 30,
+      "width": 6,
+      "warning": 1.2,
+      "lasts": 15,
+      "every": 1,
+      "areaLook": "flames",
+      "areaColor": "#ff8a2a",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 3
+      }
+     }
+    ],
+    "animation": "bigAttack",
+    "visuals": [
+     {
+      "effect": "flare",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "scale": 0.6,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:whoosh",
+      "when": "cast",
+      "volume": 0.2,
+      "pitchVariation": 0.1
+     },
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.2,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "haul",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 7,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount",
+      "effects.1.effect.amount",
+      "effects.2.effect.amount",
+      "effects.3.effect.amount",
+      "effects.4.effect.amount",
+      "effects.5.effect.amount"
+     ]
+    },
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 24,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Haul!",
+    "description": "Cracks her whip over the captives, and they tip a row of slag carts down the quarry. Step through the gap.",
+    "target": "enemy",
+    "range": 120,
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 24,
+    "cooldownHasted": true,
+    "castTime": 1.5,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       -36
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       -24
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       -12
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       0
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       12
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 6,
+      "from": [
+       4,
+       36
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 13,
+      "warning": 1.5,
+      "lasts": 10,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff5010",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 7
+      }
+     }
+    ],
+    "animation": "shout",
+    "visuals": [
+     {
+      "effect": "shockwave",
+      "when": "impact",
+      "colors": [
+       "#2a1a12",
+       "#ff6a1a"
+      ],
+      "on": "caster",
+      "at": "feet",
+      "facing": "ground",
+      "sizeEnd": 24,
+      "lifetime": 0.7,
+      "opacity": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:whoosh",
+      "when": "cast",
+      "volume": 0.25,
+      "pitchVariation": 0.1
+     },
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "frenzy",
+   "params": {},
+   "ability": {
+    "name": "Frenzy",
+    "description": "Lashes faster and drives the hauls harder.",
+    "target": "none",
+    "gcd": 1,
+    "effects": [
+     {
+      "type": "status",
+      "affects": "self",
+      "status": "cellars/frenzied"
+     }
+    ],
+    "animation": "shout",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "caster",
+      "scale": 2,
+      "opacity": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "rage",
+   "params": {},
+   "ability": {
+    "name": "Rage",
+    "description": "Past all patience, every blow lands burning.",
+    "target": "none",
+    "gcd": 1,
+    "effects": [
+     {
+      "type": "status",
+      "affects": "self",
+      "status": "cellars/raging"
+     }
+    ],
+    "animation": "shout",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff2a10",
+       "#ffd070"
+      ],
+      "on": "caster",
+      "scale": 2,
+      "opacity": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  }
+ ],
+ "statuses": [
+  {
+   "id": "cellars/frenzied",
+   "name": "Frenzied",
+   "kind": "buff",
+   "description": "Lashing faster, and driving the hauls harder.",
+   "duration": 0,
+   "effects": [
+    {
+     "type": "stat",
+     "stat": "haste",
+     "multiply": 1.35
+    },
+    {
+     "type": "stat",
+     "stat": "attackSpeed",
+     "multiply": 1.25
+    }
+   ]
+  },
+  {
+   "id": "cellars/raging",
+   "name": "Raging",
+   "kind": "buff",
+   "description": "Doing far more damage.",
+   "duration": 0,
+   "effects": [
+    {
+     "type": "stat",
+     "stat": "damageDone",
+     "multiply": 2.5
+    }
+   ]
+  }
+ ]
+}

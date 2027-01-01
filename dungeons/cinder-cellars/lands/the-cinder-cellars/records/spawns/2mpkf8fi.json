@@ -1,0 +1,10 @@
+{
+  "id": "2mpkf8fi",
+  "npc": "captive-labourer",
+  "at": [2095.0, -80.0, 1435.0],
+  "yaw": 45.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T02:30:00Z"
+  }
+}
