@@ -1,3 +1,9 @@
+{"kind":"stock-objects:tr3gzcq2","at":[1702.0,140.0,2003.0],"turn":270.0,"tilt":-7.3264,"scale":0.98,"segments":18,"byHand":true}
+{"kind":"stock-objects:gq2e7rbf","at":[1718.0,140.0,2003.0],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:r4oy06en","at":[1626.0,2012.0],"turn":0.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:dxucc78v","at":[1592.0,2020.0],"turn":315.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:5td1n7fc","at":[1606.0,2030.0],"turn":270.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:fm2e5t4m","at":[1740.0,140.0,2038.0],"turn":270.0,"scale":1.1,"byHand":true}
 {"kind":"pier","at":[1772.0,-12.0,2050.0],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"span-arch","at":[1811.25,136.0,2050.0],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"pier","at":[1850.5,-12.0,2050.0],"turn":0.0,"scale":1.0,"byHand":true}
@@ -6,6 +12,11 @@
 {"kind":"span-arch","at":[1968.75,136.0,2050.0],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"pier","at":[2008.0,-12.0,2050.0],"turn":0.0,"scale":1.0,"byHand":true}
 {"kind":"span-arch","at":[2046.5,136.0,2057.75],"turn":348.75,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:fm2e5t4m","at":[1740.0,140.0,2062.0],"turn":270.0,"scale":1.1,"byHand":true}
 {"kind":"pier","at":[2085.25,-12.0,2065.5],"turn":348.75,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:83k6u84q","at":[1606.0,2070.0],"turn":90.0,"scale":1.0,"byHand":true}
 {"kind":"span-arch-broken","at":[2123.75,136.0,2073.0],"turn":168.75,"scale":1.0,"byHand":true}
 {"kind":"pier-broken","at":[2162.5,-12.0,2080.75],"turn":348.75,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:r4oy06en","at":[1626.0,2088.0],"turn":180.0,"scale":1.0,"byHand":true}
+{"kind":"stock-objects:tr3gzcq2","at":[1702.0,140.0,2097.0],"turn":270.0,"tilt":-7.3264,"scale":0.98,"segments":18,"byHand":true}
+{"kind":"stock-objects:gq2e7rbf","at":[1718.0,140.0,2097.0],"turn":180.0,"scale":1.0,"byHand":true}

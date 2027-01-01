@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 17,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-11, -22, 11, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-11, -22],
+          "to": [11, -22]
+        },
+        {
+          "from": [11, -22],
+          "to": [11, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [11, 0],
+          "to": [-11, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [-11, 0],
+          "to": [-11, -22],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-11, -22],
+            [11, -22],
+            [11, 0],
+            [-11, 0]
+          ],
+          "name": "Windlass room"
+        }
+      ],
+      "areas": [
+        [
+          [11, 0],
+          [-11, 0],
+          [-11, -22],
+          [11, -22]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [4.0, -1.6],
+          "up": 0.0,
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "y": 18,
+      "height": 15,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-11, -22, 11, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-11, -22],
+          "to": [11, -22],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [11, -22],
+          "to": [11, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [11, 0],
+          "to": [-11, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [-11, 0],
+          "to": [-11, -22],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-11, -22],
+            [11, -22],
+            [11, 0],
+            [-11, 0]
+          ],
+          "name": "Loft"
+        }
+      ],
+      "areas": [
+        [
+          [11, 0],
+          [-11, 0],
+          [-11, -22],
+          [11, -22]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-11, -22],
+        [11, -22],
+        [11, 0],
+        [-11, 0]
+      ],
+      "y": 34,
+      "style": "balcony",
+      "edge": "parapet"
+    }
+  ],
+  "name": "Windlass tower",
+  "tags": ["tower", "bridge", "toll-span"],
+  "theme": "stock-objects:keep",
+  "id": "40q0h43g",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:17:31Z"
+  }
+}

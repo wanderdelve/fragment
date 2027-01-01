@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 24,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-34, -44, 34, 0]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-34, -44],
+          "to": [-12, -44],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [-12, -44],
+          "to": [-12, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 10,
+              "height": 12,
+              "along": 22
+            }
+          ]
+        },
+        {
+          "from": [-12, 0],
+          "to": [-34, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [-34, 0],
+          "to": [-34, -44],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            },
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 33
+            }
+          ]
+        },
+        {
+          "from": [12, -44],
+          "to": [34, -44],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [34, -44],
+          "to": [34, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            },
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 33
+            }
+          ]
+        },
+        {
+          "from": [34, 0],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 5,
+              "height": 7,
+              "along": 11
+            }
+          ]
+        },
+        {
+          "from": [12, 0],
+          "to": [12, -44],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 10,
+              "height": 12,
+              "along": 22
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-12, -44],
+            [12, -44],
+            [12, 0],
+            [-12, 0]
+          ],
+          "name": "Gate passage"
+        },
+        {
+          "outline": [
+            [-34, -44],
+            [-12, -44],
+            [-12, 0],
+            [-34, 0]
+          ],
+          "name": "West guardroom"
+        },
+        {
+          "outline": [
+            [12, -44],
+            [34, -44],
+            [34, 0],
+            [12, 0]
+          ],
+          "name": "East guardroom"
+        }
+      ],
+      "areas": [
+        [
+          [34, 0],
+          [-34, 0],
+          [-34, -44],
+          [34, -44]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [-10.4, -27.0],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 12.0,
+          "footprint": {
+            "rect": [10.0, 0.2]
+          },
+          "opening": [1, 0]
+        },
+        {
+          "type": "door",
+          "at": [10.4, -17.0],
+          "up": 0.0,
+          "yaw": -1.571,
+          "scale": 1,
+          "height": 12.0,
+          "footprint": {
+            "rect": [10.0, 0.2]
+          },
+          "opening": [7, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-34, -44],
+        [34, -44],
+        [34, 0],
+        [-34, 0]
+      ],
+      "y": 25,
+      "style": "balcony",
+      "edge": "parapet"
+    }
+  ],
+  "name": "Lower Gate gatehouse",
+  "tags": ["gatehouse", "bridge", "toll-span"],
+  "theme": "stock-objects:keep",
+  "id": "wkxa7hix",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:17:27Z"
+  }
+}
