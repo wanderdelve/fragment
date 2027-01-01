@@ -40,15 +40,15 @@
   "health": 1.0,
   "damage": 0.95,
   "armor": 1.3,
-  "abilities": ["stock-gameplay:humanoid/doorBash", "stock-gameplay:humanoid/strike"],
+  "abilities": ["stock-gameplay:humanoid/rivet", "stock-gameplay:humanoid/strike"],
   "tags": ["melee"],
   "notes": "The baron's own guard in the Keystone Gatehouse, in mail and his tabard, with a shield to bash you back.",
   "tactics": {
     "type": "priority",
-    "abilities": ["stock-gameplay:humanoid/doorBash", "stock-gameplay:humanoid/strike"]
+    "abilities": ["stock-gameplay:humanoid/strike"]
   },
   "$written": {
     "build": "unknown",
-    "at": "2027-01-01T19:21:37Z"
+    "at": "2027-01-01T21:06:38Z"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "id": "keystone-hall",
+  "name": "keystone-hall",
+  "shape": "box",
+  "at": [2085.19, 140.25, 2065.35],
+  "size": [32.0, 48.0],
+  "height": 26.0,
+  "turn": 11.25,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:44Z"
+  }
+}

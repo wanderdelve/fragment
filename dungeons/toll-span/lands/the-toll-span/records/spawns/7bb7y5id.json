@@ -1,0 +1,12 @@
+{
+  "id": "7bb7y5id",
+  "creature": "hales-guard",
+  "at": [2080.29, 140.25, 2069.47],
+  "yaw": 78.75,
+  "group": "baron-hale",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:46Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "keystone-door",
+  "name": "keystone-door",
+  "shape": "box",
+  "at": [2060.96, 140.0, 2060.53],
+  "size": [24.0, 48.0],
+  "height": 30.0,
+  "turn": 11.25,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:44Z"
+  }
+}

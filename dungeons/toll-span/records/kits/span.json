@@ -9,14 +9,18 @@
           "default": 10,
           "min": 1,
           "max": 200,
-          "at": ["effects.0.effect.amount"]
+          "at": [
+            "effects.0.effect.amount"
+          ]
         },
         "cooldown": {
           "name": "Cooldown",
           "default": 16,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -48,7 +52,10 @@
           {
             "effect": "bolt",
             "when": "flight",
-            "colors": ["#5a4a38", "#c8b890"],
+            "colors": [
+              "#5a4a38",
+              "#c8b890"
+            ],
             "scale": 0.4
           }
         ],
@@ -76,14 +83,18 @@
           "default": 18,
           "min": 1,
           "max": 200,
-          "at": ["effects.0.effect.amount"]
+          "at": [
+            "effects.0.effect.amount"
+          ]
         },
         "cooldown": {
           "name": "Cooldown",
           "default": 20,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -131,7 +142,10 @@
           {
             "effect": "flare",
             "when": "impact",
-            "colors": ["#a01810", "#e0c080"],
+            "colors": [
+              "#a01810",
+              "#e0c080"
+            ],
             "scale": 0.7,
             "opacity": 0.6
           }
@@ -160,14 +174,23 @@
           "default": 12,
           "min": 1,
           "max": 200,
-          "at": ["effects.0.effect.amount", "effects.1.effect.amount", "effects.2.effect.amount", "effects.3.effect.amount", "effects.4.effect.amount", "effects.5.effect.amount"]
+          "at": [
+            "effects.0.effect.amount",
+            "effects.1.effect.amount",
+            "effects.2.effect.amount",
+            "effects.3.effect.amount",
+            "effects.4.effect.amount",
+            "effects.5.effect.amount"
+          ]
         },
         "cooldown": {
           "name": "Cooldown",
           "default": 18,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -184,9 +207,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, -36],
+            "from": [
+              -40,
+              -36
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -203,9 +232,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, -24],
+            "from": [
+              -40,
+              -24
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -222,9 +257,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, -12],
+            "from": [
+              -40,
+              -12
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -241,9 +282,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, 0],
+            "from": [
+              -40,
+              0
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -260,9 +307,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, 12],
+            "from": [
+              -40,
+              12
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -279,9 +332,15 @@
             "type": "effectArea",
             "affects": "enemies",
             "radius": 6,
-            "from": [-40, 36],
+            "from": [
+              -40,
+              36
+            ],
             "path": [
-              [90, 0]
+              [
+                90,
+                0
+              ]
             ],
             "speed": 16,
             "warning": 1.5,
@@ -327,7 +386,10 @@
           {
             "effect": "glow",
             "when": "impact",
-            "colors": ["#c9a227", "#ffffff"],
+            "colors": [
+              "#c9a227",
+              "#ffffff"
+            ],
             "on": "caster",
             "scale": 2,
             "opacity": 0.5
@@ -351,7 +413,9 @@
           "default": 22,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -366,7 +430,11 @@
             "affects": "self",
             "creature": "kennel-hyena",
             "count": 1,
-            "at": ["kennel-1", "kennel-2", "kennel-3"],
+            "at": [
+              "kennel-1",
+              "kennel-2",
+              "kennel-3"
+            ],
             "again": true
           }
         ],
@@ -390,14 +458,18 @@
           "default": 14,
           "min": 1,
           "max": 200,
-          "at": ["effects.0.effect.amount"]
+          "at": [
+            "effects.0.effect.amount"
+          ]
         },
         "cooldown": {
           "name": "Cooldown",
           "default": 9,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -430,7 +502,10 @@
           {
             "effect": "flare",
             "when": "impact",
-            "colors": ["#c8b890", "#ffffff"],
+            "colors": [
+              "#c8b890",
+              "#ffffff"
+            ],
             "scale": 0.5,
             "opacity": 0.5
           }
@@ -459,7 +534,11 @@
             "affects": "self",
             "creature": "kennel-hyena",
             "count": 2,
-            "at": ["kennel-1", "kennel-2", "kennel-3"],
+            "at": [
+              "kennel-1",
+              "kennel-2",
+              "kennel-3"
+            ],
             "again": true
           },
           {
@@ -473,7 +552,10 @@
           {
             "effect": "glow",
             "when": "impact",
-            "colors": ["#c8a060", "#ffffff"],
+            "colors": [
+              "#c8a060",
+              "#ffffff"
+            ],
             "on": "caster",
             "scale": 2,
             "opacity": 0.5
@@ -503,7 +585,10 @@
             "affects": "self",
             "creature": "kragg-whelp",
             "count": 2,
-            "at": ["shallows-1", "shallows-2"],
+            "at": [
+              "shallows-1",
+              "shallows-2"
+            ],
             "again": true
           },
           {
@@ -517,7 +602,10 @@
           {
             "effect": "glow",
             "when": "impact",
-            "colors": ["#3a6a5a", "#a0d0c0"],
+            "colors": [
+              "#3a6a5a",
+              "#a0d0c0"
+            ],
             "on": "caster",
             "scale": 2,
             "opacity": 0.4
@@ -541,14 +629,18 @@
           "default": 20,
           "min": 1,
           "max": 200,
-          "at": ["effects.0.effect.amount"]
+          "at": [
+            "effects.0.effect.amount"
+          ]
         },
         "cooldown": {
           "name": "Cooldown",
           "default": 12,
           "min": 0,
           "max": 300,
-          "at": ["cooldown"]
+          "at": [
+            "cooldown"
+          ]
         }
       },
       "ability": {
@@ -579,7 +671,10 @@
           {
             "effect": "flare",
             "when": "impact",
-            "colors": ["#a0c8e0", "#ffffff"],
+            "colors": [
+              "#a0c8e0",
+              "#ffffff"
+            ],
             "scale": 1.5,
             "opacity": 0.5
           }
@@ -614,7 +709,10 @@
           {
             "effect": "glow",
             "when": "impact",
-            "colors": ["#a03020", "#ffffff"],
+            "colors": [
+              "#a03020",
+              "#ffffff"
+            ],
             "on": "caster",
             "scale": 2,
             "opacity": 0.5
@@ -628,6 +726,341 @@
             "pitchVariation": 0.1
           }
         ]
+      }
+    },
+    {
+      "id": "cutRope",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 24,
+          "min": 1,
+          "max": 200,
+          "at": [
+            "effects.0.effect.amount"
+          ]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 16,
+          "min": 0,
+          "max": 300,
+          "at": [
+            "cooldown"
+          ]
+        }
+      },
+      "ability": {
+        "name": "Cut the Ropes",
+        "description": "Cuts a hoist line, and a load crashes down where you stand. Step out of the marked circle.",
+        "target": "enemy",
+        "range": 150,
+        "school": "physical",
+        "gcd": 1,
+        "cooldown": 16,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 9,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            }
+          }
+        ],
+        "animation": "shoot",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": [
+              "#5a4a38",
+              "#c8b890"
+            ],
+            "scale": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          },
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cutRopeFast",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 24,
+          "min": 1,
+          "max": 200,
+          "at": [
+            "effects.0.effect.amount"
+          ]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 8,
+          "min": 0,
+          "max": 300,
+          "at": [
+            "cooldown"
+          ]
+        }
+      },
+      "ability": {
+        "name": "Cut the Ropes",
+        "description": "Cuts a hoist line, and a load crashes down where you stand. Step out of the marked circle.",
+        "target": "enemy",
+        "range": 150,
+        "school": "physical",
+        "gcd": 1,
+        "cooldown": 8,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 9,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            }
+          }
+        ],
+        "animation": "shoot",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": [
+              "#5a4a38",
+              "#c8b890"
+            ],
+            "scale": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          },
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "swingLoad",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 22,
+          "min": 1,
+          "max": 200,
+          "at": [
+            "effects.0.effect.amount",
+            "effects.1.effect.amount",
+            "effects.2.effect.amount"
+          ]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 40,
+          "min": 0,
+          "max": 300,
+          "at": [
+            "cooldown"
+          ]
+        }
+      },
+      "ability": {
+        "name": "Swinging Load",
+        "description": "Cuts a load loose on its rope, and it swings across the hall. Step through the gap.",
+        "target": "enemy",
+        "range": 120,
+        "school": "physical",
+        "gcd": 1,
+        "cooldown": 40,
+        "castTime": 1.5,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "radius": 6,
+            "from": [
+              -20,
+              -18
+            ],
+            "path": [
+              [
+                90,
+                0
+              ]
+            ],
+            "speed": 16,
+            "warning": 1.5,
+            "lasts": 2.5,
+            "every": 0.5,
+            "areaColor": "#8a8a90",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 22
+            }
+          },
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "radius": 6,
+            "from": [
+              -20,
+              -6
+            ],
+            "path": [
+              [
+                90,
+                0
+              ]
+            ],
+            "speed": 16,
+            "warning": 1.5,
+            "lasts": 2.5,
+            "every": 0.5,
+            "areaColor": "#8a8a90",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 22
+            }
+          },
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "radius": 6,
+            "from": [
+              -20,
+              18
+            ],
+            "path": [
+              [
+                90,
+                0
+              ]
+            ],
+            "speed": 16,
+            "warning": 1.5,
+            "lasts": 2.5,
+            "every": 0.5,
+            "areaColor": "#8a8a90",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 22
+            }
+          }
+        ],
+        "animation": "shout",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "mainRope",
+      "params": {},
+      "ability": {
+        "name": "Cut the Main Rope",
+        "description": "Cuts the main rope: the loads come down twice as fast, and he calls two more of his guard.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "hales-guard",
+            "count": 2,
+            "at": [
+              "west-arch",
+              "east-wall"
+            ],
+            "again": true
+          }
+        ],
+        "animation": "shout",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "duel",
+      "params": {},
+      "ability": {
+        "name": "Duel",
+        "description": "Throws off his coat and duels you: faster, but open to you.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "span/dueling"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": [
+              "#c9a227",
+              "#ffffff"
+            ],
+            "on": "caster",
+            "scale": 1.5,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": []
       }
     }
   ],
@@ -708,6 +1141,25 @@
         {
           "type": "stat",
           "stat": "damageDone",
+          "multiply": 1.2
+        }
+      ]
+    },
+    {
+      "id": "span/dueling",
+      "name": "Dueling",
+      "kind": "buff",
+      "description": "Attacking faster, and taking more damage.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.4
+        },
+        {
+          "type": "stat",
+          "stat": "damageTaken",
           "multiply": 1.2
         }
       ]

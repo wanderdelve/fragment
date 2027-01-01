@@ -1,0 +1,16 @@
+{
+  "id": "baron-hale",
+  "name": "Baron Hale",
+  "named": true,
+  "masses": ["keystone-hall"],
+  "at": [2085.19, 140.25, 2065.35],
+  "radius": 24.0,
+  "difficulty": "deadly",
+  "tags": ["hales-men", "melee"],
+  "note": "Hale in his hall, two of his guard before him",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:44Z"
+  }
+}

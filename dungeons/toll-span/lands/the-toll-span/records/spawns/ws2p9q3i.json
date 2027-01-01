@@ -1,0 +1,12 @@
+{
+  "id": "ws2p9q3i",
+  "creature": "hales-crossbowman",
+  "at": [2063.92, 140.0, 2076.42],
+  "yaw": 168.75,
+  "group": "the-keystone-door",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:08:08Z"
+  }
+}

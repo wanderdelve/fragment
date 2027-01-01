@@ -1,0 +1,12 @@
+{
+  "id": "el1ntw8k",
+  "creature": "hales-guard",
+  "at": [2066.06, 140.0, 2055.43],
+  "yaw": 78.75,
+  "group": "the-keystone-door",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:45Z"
+  }
+}

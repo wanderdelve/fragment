@@ -1,0 +1,90 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-lord",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine"
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["tabard", "belt-kit"]
+      }
+    ],
+    "scale": 1.1
+  },
+  "reaction": "hostile",
+  "name": "Baron Ruskin Hale",
+  "id": "baron-hale",
+  "family": "hales-men",
+  "classification": "boss",
+  "title": "Baron of the Toll Span",
+  "levels": [13, 13],
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 0.45,
+  "damage": 0.8,
+  "armor": 1.0,
+  "speed": 2.4,
+  "abilities": ["span/cutRope", "span/swingLoad", "span/cutRopeFast", "stock-gameplay:humanoid/strike"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["span/swingLoad", "span/cutRope", "stock-gameplay:humanoid/strike"]
+  },
+  "phases": [
+    {
+      "name": "Cut the main rope",
+      "starts": {
+        "healthBelow": 50
+      },
+      "enter": "span/mainRope",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["span/swingLoad", "span/cutRopeFast", "stock-gameplay:humanoid/strike"]
+      }
+    },
+    {
+      "name": "Duel",
+      "starts": {
+        "healthBelow": 20
+      },
+      "enter": "span/duel",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["stock-gameplay:humanoid/strike"]
+      }
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 300
+      },
+      "enter": "span/rage"
+    }
+  ],
+  "bossTrack": "stock-audio:warlord",
+  "tags": ["melee", "ranged"],
+  "notes": "Baron Ruskin Hale, who holds the Toll Span, in his hall over the fourth pier. Two of his guard stand with him and fight first. Every 16 s he cuts a hoist line and a load crashes down where you stand, marked 2 s first. Every 40 s a load swings across the hall on its rope, with a gap to step through. Below 50% he cuts the main rope: loads every 8 s, and two more guards. Below 20% he duels: no more loads, attacking faster but taking more damage. He rages at 5 minutes.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:20Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pjrnerof",
+  "creature": "baron-hale",
+  "at": [2087.15, 140.25, 2065.74],
+  "yaw": 78.75,
+  "name": "Baron Ruskin Hale",
+  "group": "baron-hale",
+  "spots": {
+    "west-arch": [2071.46, 140.25, 2062.62],
+    "east-wall": [2096.96, 140.25, 2067.69]
+  },
+  "leash": {
+    "corners": [
+      [2064.82, 2085.77],
+      [2096.2, 2092.01],
+      [2105.57, 2044.93],
+      [2074.18, 2038.69]
+    ],
+    "heights": [135, 170]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:45Z"
+  }
+}

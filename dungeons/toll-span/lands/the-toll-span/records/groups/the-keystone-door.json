@@ -1,0 +1,16 @@
+{
+  "id": "the-keystone-door",
+  "name": "The Keystone door",
+  "named": true,
+  "masses": ["keystone-door"],
+  "at": [2064.89, 140.0, 2061.32],
+  "radius": 20.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "two of Hale's guard and a crossbowman at the hall's door, where the lift comes up",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T21:07:44Z"
+  }
+}
