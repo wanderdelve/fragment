@@ -6,7 +6,7 @@
   "dependencies": [
     {
       "slug": "stock-gameplay",
-      "version": "1.23"
+      "version": "1.25"
     },
     {
       "slug": "wizards-castle",
@@ -35,8 +35,8 @@
     },
     {
       "slug": "stock-models",
-      "version": "1.24",
-      "hash": "504e55c6f23efdc0396354adab8962ef2e3a930bcaa0724751b1b48ae7190475"
+      "version": "1.25",
+      "hash": "6be52b0324b877fcb044083eacfb5a70601266cffcb779b6db746ab6d82d3d8b"
     },
     {
       "slug": "stock-soundfonts",
