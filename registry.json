@@ -2446,6 +2446,50 @@
       "hash": "e240bf04cf5a1f4d08e2dd7a3ae3fea8c2e721f3facd65ca66d782f8e5b20ab0",
       "size": 729382,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.33/fragment-0.33-e240bf04.zip"
+    },
+    {
+      "manifest": {
+        "slug": "cinder-cellars",
+        "name": "The Cinder Cellars",
+        "version": "0.2",
+        "format": "3.11",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.23"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.22"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.23"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.2"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "npcs"
+          ],
+          "lands": [
+            "the-cinder-cellars"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "6854e8472cdfec13465c5a3ac5456caadf460f8e9072c2caa18a092ba5b9737a",
+      "size": 48526,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/cinder-cellars-0.2/cinder-cellars-0.2-6854e847.zip"
     }
   ]
 }
