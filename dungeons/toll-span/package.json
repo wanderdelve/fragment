@@ -1,0 +1,28 @@
+{
+  "slug": "toll-span",
+  "name": "The Toll Span",
+  "version": "0.1",
+  "format": "3.11",
+  "dependencies": [
+    {
+      "slug": "stock-gameplay",
+      "version": "1.25"
+    },
+    {
+      "slug": "stock-objects",
+      "version": "1.22"
+    },
+    {
+      "slug": "stock-grounds",
+      "version": "2.0"
+    },
+    {
+      "slug": "stock-models",
+      "version": "1.25"
+    },
+    {
+      "slug": "stock-audio",
+      "version": "1.3"
+    }
+  ]
+}
