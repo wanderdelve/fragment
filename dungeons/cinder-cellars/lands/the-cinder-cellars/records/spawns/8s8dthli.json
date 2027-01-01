@@ -1,0 +1,20 @@
+{
+  "id": "8s8dthli",
+  "creature": "high-ember-oruth",
+  "at": [2415.0, -144.0, 2185.0],
+  "yaw": 90.0,
+  "group": "high-ember-oruth",
+  "leash": {
+    "corners": [
+      [2335, 2115],
+      [2505, 2115],
+      [2505, 2245],
+      [2335, 2245]
+    ],
+    "heights": [-170, -110]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T03:34:45Z"
+  }
+}

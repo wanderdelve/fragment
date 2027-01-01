@@ -1,0 +1,11 @@
+{
+  "id": "kdbpu301",
+  "creature": "ember-faithful",
+  "at": [2435.0, -144.0, 2215.0],
+  "yaw": 90.0,
+  "group": "high-ember-oruth",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T03:35:11Z"
+  }
+}

@@ -627,6 +627,273 @@
      }
     ]
    }
+  },
+  {
+   "id": "spendFaithful",
+   "params": {
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 20,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Spend the Faithful",
+    "description": "Calls one of his followers to give itself to the fire, and grows stronger for it.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 20,
+    "effects": [
+     {
+      "type": "status",
+      "affects": "allies",
+      "radius": 120,
+      "max": 1,
+      "prefers": "farthest",
+      "status": "cellars/called",
+      "when": [
+       {
+        "targetIs": "other"
+       }
+      ]
+     }
+    ],
+    "animation": "shout",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "caster",
+      "scale": 2,
+      "opacity": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "cast",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "spendAll",
+   "params": {
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 0,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "The Last of Them",
+    "description": "Calls every follower left to give itself to the fire at once.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 0,
+    "effects": [
+     {
+      "type": "status",
+      "affects": "allies",
+      "radius": 120,
+      "max": 4,
+      "prefers": "farthest",
+      "status": "cellars/called",
+      "when": [
+       {
+        "targetIs": "other"
+       }
+      ]
+     }
+    ],
+    "animation": "shout",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "caster",
+      "scale": 2,
+      "opacity": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "cast",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "giveYourself",
+   "params": {
+    "castTime": {
+     "name": "Cast time",
+     "default": 2,
+     "min": 0.5,
+     "max": 10,
+     "at": [
+      "castTime"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Give Yourself to the Fire",
+    "description": "Walks to High Ember Oruth and burns itself up for him. Kill it first.",
+    "target": "ally",
+    "aim": "creature",
+    "aimCreature": "high-ember-oruth",
+    "range": 8,
+    "school": "fire",
+    "gcd": 1,
+    "castTime": 2,
+    "cooldown": 1,
+    "requires": [
+     {
+      "status": "cellars/called",
+      "on": "self"
+     }
+    ],
+    "effects": [
+     {
+      "type": "status",
+      "affects": "target",
+      "status": "cellars/empowered"
+     },
+     {
+      "type": "heal",
+      "affects": "target",
+      "amount": {
+       "maxHealth": 0.08
+      }
+     },
+     {
+      "type": "damage",
+      "affects": "self",
+      "amount": 100000,
+      "school": "fire"
+     }
+    ],
+    "animation": "cast",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "target",
+      "scale": 2.5,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.35,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "pyre",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 20,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount"
+     ]
+    },
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 12,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Pyre",
+    "description": "Calls a pyre up from the floor under his foe. Step off it.",
+    "target": "enemy",
+    "range": 60,
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 12,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "around": "target",
+      "radius": 10,
+      "warning": 2,
+      "lasts": 0.6,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff6a1a",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 20
+      }
+     }
+    ],
+    "animation": "castBig",
+    "visuals": [
+     {
+      "effect": "shockwave",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "target",
+      "at": "feet",
+      "facing": "ground",
+      "sizeEnd": 20,
+      "lifetime": 0.7,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.35,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
   }
  ],
  "statuses": [
@@ -680,6 +947,33 @@
      "type": "stat",
      "stat": "damageDone",
      "multiply": 1.1
+    }
+   ]
+  },
+  {
+   "id": "cellars/called",
+   "name": "Called",
+   "kind": "debuff",
+   "description": "Called to give itself to the fire.",
+   "duration": 30
+  },
+  {
+   "id": "cellars/empowered",
+   "name": "Empowered",
+   "kind": "buff",
+   "description": "Hitting 15% harder for each follower burnt up for him.",
+   "duration": 3600,
+   "stacking": "stack",
+   "maxStacks": 4,
+   "effects": [
+    {
+     "type": "stat",
+     "stat": "damageDone",
+     "multiply": 1.15
+    },
+    {
+     "type": "size",
+     "multiply": 1.05
     }
    ]
   }
