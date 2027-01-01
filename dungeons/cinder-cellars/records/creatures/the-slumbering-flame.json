@@ -1,0 +1,114 @@
+{
+ "id": "the-slumbering-flame",
+ "name": "The Slumbering Flame",
+ "family": "elementals",
+ "creatureType": "elemental",
+ "reaction": "hostile",
+ "classification": "boss",
+ "levels": [
+  12,
+  12
+ ],
+ "look": {
+  "body": "smoulder",
+  "lower": "vortex",
+  "scale": 2.4,
+  "horns": "small",
+  "eyeStyle": "solid",
+  "hair": "spiky",
+  "loadouts": [
+   {
+    "weapon": "none",
+    "offhand": "none",
+    "armor": {}
+   }
+  ]
+ },
+ "health": 1.0,
+ "damage": 0.7,
+ "tags": [
+  "caster"
+ ],
+ "resists": {
+  "fire": 75,
+  "frost": -25
+ },
+ "attack": {
+  "speed": 2.6
+ },
+ "armor": 1.0,
+ "abilities": [
+  "cellars/lavaWave",
+  "cellars/lavaSurge",
+  "stock-gameplay:elemental/bolt"
+ ],
+ "tactics": {
+  "type": "rotation",
+  "abilities": [
+   "cellars/lavaWave",
+   "stock-gameplay:elemental/bolt",
+   "stock-gameplay:elemental/bolt",
+   "stock-gameplay:elemental/bolt",
+   "cellars/lavaSurge",
+   "stock-gameplay:elemental/bolt",
+   "stock-gameplay:elemental/bolt",
+   "stock-gameplay:elemental/bolt"
+  ]
+ },
+ "phases": [
+  {
+   "name": "Stirring",
+   "starts": {
+    "fightSeconds": 0.1
+   },
+   "spot": "lake"
+  },
+  {
+   "name": "Waking",
+   "starts": {
+    "healthBelow": 70
+   },
+   "spot": "lake",
+   "enter": "cellars/callSpirit",
+   "tactics": {
+    "type": "rotation",
+    "abilities": [
+     "cellars/lavaWave",
+     "stock-gameplay:elemental/bolt",
+     "stock-gameplay:elemental/bolt",
+     "cellars/lavaSurge",
+     "stock-gameplay:elemental/bolt",
+     "cellars/callSpirit",
+     "stock-gameplay:elemental/bolt"
+    ]
+   }
+  },
+  {
+   "name": "Risen",
+   "starts": {
+    "healthBelow": 35
+   },
+   "untouchable": 3,
+   "tactics": {
+    "type": "rotation",
+    "abilities": [
+     "cellars/lavaWave",
+     "cellars/magmaSlam",
+     "cellars/magmaSlam",
+     "cellars/lavaSurge",
+     "cellars/magmaSlam",
+     "cellars/magmaSlam"
+    ]
+   }
+  },
+  {
+   "name": "Fully awake",
+   "starts": {
+    "fightSeconds": 300
+   },
+   "enter": "cellars/rage"
+  }
+ ],
+ "bossTrack": "stock-audio:magma-heart",
+ "notes": "The fire lord the Covenant wanted woken, half risen in the lava lake. It stays in the lake, throwing magma bolts, and rolls a wave of lava across the shore about every 17 s, in two shapes with their gaps in different places. Below 70% fire spirits climb out of the lake, and the waves come faster. Below 35% it heaves itself out onto the shore and slams its foe, the waves still coming. Fully awake at 5 minutes. Its body is a stand-in till it has its own."
+}

@@ -894,6 +894,684 @@
      }
     ]
    }
+  },
+  {
+   "id": "lavaWave",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 8,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount",
+      "effects.1.effect.amount",
+      "effects.2.effect.amount",
+      "effects.3.effect.amount",
+      "effects.4.effect.amount",
+      "effects.5.effect.amount",
+      "effects.6.effect.amount",
+      "effects.7.effect.amount",
+      "effects.8.effect.amount"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Lava Wave",
+    "description": "A wave of lava rolls out of the lake and across the shore. Find a gap in it.",
+    "target": "enemy",
+    "range": 150,
+    "school": "fire",
+    "gcd": 1,
+    "castTime": 1.5,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -80
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -64
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -48
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -16
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       0
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       16
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       32
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       64
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       80
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     }
+    ],
+    "animation": "castBig",
+    "visuals": [
+     {
+      "effect": "shockwave",
+      "when": "impact",
+      "colors": [
+       "#2a1a12",
+       "#ff6a1a"
+      ],
+      "on": "caster",
+      "at": "feet",
+      "facing": "ground",
+      "sizeEnd": 40,
+      "lifetime": 0.9,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.45,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "lavaSurge",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 8,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount",
+      "effects.1.effect.amount",
+      "effects.2.effect.amount",
+      "effects.3.effect.amount",
+      "effects.4.effect.amount",
+      "effects.5.effect.amount",
+      "effects.6.effect.amount",
+      "effects.7.effect.amount",
+      "effects.8.effect.amount"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Lava Surge",
+    "description": "A wave of lava rolls out of the lake and across the shore. Find a gap in it.",
+    "target": "enemy",
+    "range": 150,
+    "school": "fire",
+    "gcd": 1,
+    "castTime": 1.5,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -80
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -48
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -32
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       -16
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       0
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       32
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       48
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       64
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     },
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 8,
+      "from": [
+       15,
+       80
+      ],
+      "path": [
+       [
+        130,
+        0
+       ]
+      ],
+      "speed": 15,
+      "warning": 1.5,
+      "lasts": 9,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff4a10",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 8
+      }
+     }
+    ],
+    "animation": "castBig",
+    "visuals": [
+     {
+      "effect": "shockwave",
+      "when": "impact",
+      "colors": [
+       "#2a1a12",
+       "#ff6a1a"
+      ],
+      "on": "caster",
+      "at": "feet",
+      "facing": "ground",
+      "sizeEnd": 40,
+      "lifetime": 0.9,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.45,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "callSpirit",
+   "params": {},
+   "ability": {
+    "name": "Stir the Lake",
+    "description": "A fire spirit climbs out of the lava.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "effects": [
+     {
+      "type": "summon",
+      "affects": "self",
+      "creature": "stock-gameplay:elemental-hound",
+      "count": 1,
+      "at": [
+       "lake-north",
+       "lake-south"
+      ],
+      "again": true
+     }
+    ],
+    "animation": "shout",
+    "visuals": [],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "cast",
+      "volume": 0.3,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "magmaSlam",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 24,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.amount"
+     ]
+    },
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 4,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Magma Slam",
+    "description": "Brings a fist of molten rock down on its foe.",
+    "target": "enemy",
+    "range": "melee",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 4,
+    "effects": [
+     {
+      "type": "damage",
+      "affects": "target",
+      "amount": 24
+     }
+    ],
+    "animation": "bigAttack",
+    "visuals": [
+     {
+      "effect": "flare",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "scale": 0.8,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.4,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
   }
  ],
  "statuses": [
