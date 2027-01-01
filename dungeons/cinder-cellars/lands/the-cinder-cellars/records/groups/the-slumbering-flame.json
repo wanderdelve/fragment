@@ -1,0 +1,16 @@
+{
+  "id": "the-slumbering-flame",
+  "name": "The Slumbering Flame",
+  "named": true,
+  "masses": ["the-lava-lake"],
+  "at": [1700.0, -204.0, 2010.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["solo"],
+  "note": "boss, built with its own ticket",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}

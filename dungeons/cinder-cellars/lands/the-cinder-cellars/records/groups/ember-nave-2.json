@@ -1,0 +1,15 @@
+{
+  "id": "ember-nave-2",
+  "name": "Ember nave 2",
+  "masses": ["ember-nave"],
+  "at": [2605.0, -136.0, 1880.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["ember-covenant", "elementals", "mixed"],
+  "note": "acolytes with a bound furite",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:05Z"
+  }
+}

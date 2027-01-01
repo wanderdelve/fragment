@@ -1,0 +1,15 @@
+{
+  "id": "cinder-shore-1",
+  "name": "Cinder shore 1",
+  "masses": ["cinder-shore"],
+  "at": [2070.0, -172.0, 2400.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["ember-covenant", "coalhounds", "mixed"],
+  "note": "a coal-walker and its coalhounds",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:06Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "yv7yjevk",
+  "creature": "stock-gameplay:ember-coal-walker",
+  "at": [2070.0, -172.0, 2400.0],
+  "yaw": -0.0,
+  "group": "cinder-shore-1",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:06Z"
+  }
+}

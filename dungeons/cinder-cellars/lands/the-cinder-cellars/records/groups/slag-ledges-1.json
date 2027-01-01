@@ -1,0 +1,15 @@
+{
+  "id": "slag-ledges-1",
+  "name": "Slag ledges 1",
+  "masses": ["slag-ledges"],
+  "at": [1775.0, -167.16, 2305.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["elementals"],
+  "note": "wyrmites basking on the slag",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:07Z"
+  }
+}

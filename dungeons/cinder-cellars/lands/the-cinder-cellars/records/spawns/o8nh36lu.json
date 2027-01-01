@@ -1,0 +1,13 @@
+{
+  "id": "o8nh36lu",
+  "creature": "stock-gameplay:coalhound",
+  "at": [2060.0, -172.0, 2400.0],
+  "yaw": 270.0,
+  "group": "cinder-shore-1",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:07Z"
+  }
+}

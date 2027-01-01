@@ -1,0 +1,15 @@
+{
+  "id": "coal-beds-1",
+  "name": "Coal beds 1",
+  "masses": ["coal-beds"],
+  "at": [2038.0, -76.83, 1885.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["ember-covenant", "swarm"],
+  "note": "initiates walking the coals",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:45:58Z"
+  }
+}

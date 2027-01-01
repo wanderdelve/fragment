@@ -1,0 +1,13 @@
+{
+  "id": "113nmdyk",
+  "creature": "stock-gameplay:elemental-hound",
+  "at": [1805.0, -80.0, 1650.0],
+  "yaw": 270.0,
+  "group": "ash-gallery-2",
+  "levels": [10, 11],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:03Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "high-ember-oruth",
+  "name": "High Ember Oruth",
+  "named": true,
+  "masses": ["the-basalt-hall"],
+  "at": [2415.0, -144.0, 2185.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["solo"],
+  "note": "boss, built with its own ticket",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}

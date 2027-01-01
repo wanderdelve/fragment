@@ -1,0 +1,13 @@
+{
+  "id": "83xwz3w9",
+  "creature": "stock-gameplay:ember-initiate",
+  "at": [2585.0, -137.97, 1800.0],
+  "yaw": -0.0,
+  "group": "ember-nave-1",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:05Z"
+  }
+}

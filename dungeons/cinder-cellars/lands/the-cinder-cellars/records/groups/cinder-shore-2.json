@@ -1,0 +1,15 @@
+{
+  "id": "cinder-shore-2",
+  "name": "Cinder shore 2",
+  "masses": ["cinder-shore"],
+  "at": [2170.0, -172.0, 2400.0],
+  "radius": 30.0,
+  "difficulty": "hard",
+  "tags": ["smoulders", "tough"],
+  "note": "a smoulder risen from the lava",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:07Z"
+  }
+}

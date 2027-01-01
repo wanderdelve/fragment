@@ -1,0 +1,13 @@
+{
+  "id": "czpmvpgu",
+  "creature": "stock-gameplay:cinder-warden",
+  "at": [1875.0, -169.4, 2355.0],
+  "yaw": 270.0,
+  "group": "slag-ledges-2",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}

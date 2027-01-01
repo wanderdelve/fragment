@@ -1,0 +1,16 @@
+{
+  "id": "taskmistress-ashka",
+  "name": "Taskmistress Ashka",
+  "named": true,
+  "masses": ["the-quarry"],
+  "at": [2065.0, -81.69, 1475.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["solo"],
+  "note": "boss, built with its own ticket",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}

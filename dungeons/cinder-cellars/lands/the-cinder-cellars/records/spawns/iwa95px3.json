@@ -1,0 +1,13 @@
+{
+  "id": "iwa95px3",
+  "creature": "stock-gameplay:smoulder",
+  "at": [2170.0, -172.0, 2400.0],
+  "yaw": -0.0,
+  "group": "cinder-shore-2",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:07Z"
+  }
+}

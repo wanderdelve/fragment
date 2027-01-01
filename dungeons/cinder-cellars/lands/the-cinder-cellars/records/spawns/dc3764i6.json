@@ -1,0 +1,13 @@
+{
+  "id": "dc3764i6",
+  "creature": "stock-gameplay:elemental-hound",
+  "at": [2220.0, -84.0, 1650.0],
+  "yaw": 270.0,
+  "group": "labour-pens-1",
+  "levels": [10, 11],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:01Z"
+  }
+}

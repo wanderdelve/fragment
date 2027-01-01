@@ -1,0 +1,16 @@
+{
+  "id": "the-kindler",
+  "name": "The Kindler",
+  "named": true,
+  "masses": ["the-furnace"],
+  "at": [2570.0, -132.0, 1580.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["solo"],
+  "note": "boss, built with its own ticket",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}

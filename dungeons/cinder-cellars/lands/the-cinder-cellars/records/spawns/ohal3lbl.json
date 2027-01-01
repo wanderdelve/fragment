@@ -1,0 +1,13 @@
+{
+  "id": "ohal3lbl",
+  "creature": "stock-gameplay:ember-initiate",
+  "at": [2048.0, -78.0, 1885.0],
+  "yaw": 270.0,
+  "group": "coal-beds-1",
+  "levels": [10, 11],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:47:06Z"
+  }
+}

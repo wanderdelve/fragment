@@ -1,0 +1,13 @@
+{
+  "id": "9a9np4y5",
+  "creature": "stock-gameplay:pyre-priest",
+  "at": [2585.0, -137.32, 1810.0],
+  "yaw": -0.0,
+  "group": "ember-nave-1",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:04Z"
+  }
+}

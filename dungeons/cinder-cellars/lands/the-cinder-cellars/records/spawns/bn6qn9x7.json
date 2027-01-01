@@ -1,0 +1,13 @@
+{
+  "id": "bn6qn9x7",
+  "creature": "stock-gameplay:wyrmite",
+  "at": [1775.0, -167.16, 2305.0],
+  "yaw": -0.0,
+  "group": "slag-ledges-1",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:08Z"
+  }
+}

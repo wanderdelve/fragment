@@ -1,0 +1,15 @@
+{
+  "id": "ash-gallery-2",
+  "name": "Ash gallery 2",
+  "masses": ["ash-gallery"],
+  "at": [1815.0, -80.0, 1650.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["elementals", "caster", "melee"],
+  "note": "fire spirits drifted up from below",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:03Z"
+  }
+}

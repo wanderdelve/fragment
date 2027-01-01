@@ -1,0 +1,13 @@
+{
+  "id": "n9vs9a0e",
+  "creature": "stock-gameplay:ember-coal-walker",
+  "at": [2028.0, -76.0, 1825.0],
+  "yaw": 270.0,
+  "group": "coal-beds-patrol-1",
+  "levels": [10, 11],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:47:22Z"
+  }
+}

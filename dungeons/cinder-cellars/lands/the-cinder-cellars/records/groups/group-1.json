@@ -1,0 +1,15 @@
+{
+  "id": "group-1",
+  "name": "Ember nave 3",
+  "masses": ["ember-nave"],
+  "at": [2555.0, -137.0, 1930.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["ember-covenant", "mixed"],
+  "note": "a warden guarding an acolyte",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:47:23Z"
+  }
+}

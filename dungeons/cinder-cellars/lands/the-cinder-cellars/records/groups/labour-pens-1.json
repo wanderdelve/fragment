@@ -1,0 +1,15 @@
+{
+  "id": "labour-pens-1",
+  "name": "Labour pens 1",
+  "masses": ["labour-pens"],
+  "at": [2230.0, -84.13, 1650.0],
+  "radius": 30.0,
+  "difficulty": "normal",
+  "tags": ["ember-covenant", "elementals", "mixed"],
+  "note": "an overseer and its hounds",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:00Z"
+  }
+}

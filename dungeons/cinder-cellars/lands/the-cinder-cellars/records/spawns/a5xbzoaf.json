@@ -1,0 +1,13 @@
+{
+  "id": "a5xbzoaf",
+  "creature": "stock-gameplay:cinder-warden",
+  "at": [2545.0, -140.0, 1930.0],
+  "yaw": 270.0,
+  "group": "group-1",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:04Z"
+  }
+}

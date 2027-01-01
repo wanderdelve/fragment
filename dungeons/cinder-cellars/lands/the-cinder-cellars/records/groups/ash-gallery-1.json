@@ -1,0 +1,15 @@
+{
+  "id": "ash-gallery-1",
+  "name": "Ash gallery 1",
+  "masses": ["ash-gallery"],
+  "at": [1845.0, -81.75, 1720.0],
+  "radius": 30.0,
+  "difficulty": "easy",
+  "tags": ["elementals", "solo"],
+  "note": "a wyrmite coiled in the ash",
+  "flow": "the-cinder-cellars",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:02Z"
+  }
+}

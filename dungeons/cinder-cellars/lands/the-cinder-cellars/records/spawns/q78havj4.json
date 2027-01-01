@@ -1,0 +1,13 @@
+{
+  "id": "q78havj4",
+  "creature": "stock-gameplay:pyre-priest",
+  "at": [1885.0, -167.91, 2355.0],
+  "yaw": -0.0,
+  "group": "slag-ledges-2",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:08Z"
+  }
+}

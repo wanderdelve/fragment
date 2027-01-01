@@ -1,0 +1,13 @@
+{
+  "id": "g93rafav",
+  "creature": "stock-gameplay:ember-acolyte",
+  "at": [2555.0, -139.38, 1930.0],
+  "yaw": -0.0,
+  "group": "group-1",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:04Z"
+  }
+}

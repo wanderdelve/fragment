@@ -1,0 +1,13 @@
+{
+  "id": "tzk5452c",
+  "creature": "stock-gameplay:furite",
+  "at": [2605.0, -136.0, 1870.0],
+  "yaw": -0.0,
+  "group": "ember-nave-2",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:06Z"
+  }
+}

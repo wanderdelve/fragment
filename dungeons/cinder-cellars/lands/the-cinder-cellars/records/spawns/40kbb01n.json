@@ -1,0 +1,13 @@
+{
+  "id": "40kbb01n",
+  "creature": "stock-gameplay:ember-acolyte",
+  "at": [2595.0, -136.0, 1880.0],
+  "yaw": 270.0,
+  "group": "ember-nave-2",
+  "levels": [11, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:06Z"
+  }
+}

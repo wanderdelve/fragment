@@ -1,0 +1,13 @@
+{
+  "id": "w52vge4k",
+  "creature": "stock-gameplay:ember-acolyte",
+  "at": [1885.0, -168.38, 2345.0],
+  "yaw": -0.0,
+  "group": "slag-ledges-2",
+  "levels": [12, 12],
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T01:46:09Z"
+  }
+}
