@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.35",
+  "version": "0.36",
   "format": "3.1",
   "dependencies": [
     {
@@ -47,6 +47,11 @@
       "slug": "cinder-cellars",
       "version": "0.3",
       "hash": "367342e3427acd408443cbf0cea346f2e05c772674ed5a835b0918b65c5dc4d9"
+    },
+    {
+      "slug": "toll-span",
+      "version": "0.1",
+      "hash": "ec22954e56a29b7ad1bfc906caf2c36e899082e0ee12b6f83bbf3207fec6b392"
     }
   ]
 }
