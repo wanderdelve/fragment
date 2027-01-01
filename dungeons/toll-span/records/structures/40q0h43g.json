@@ -5,7 +5,7 @@
     {
       "id": "ground",
       "y": 0,
-      "height": 17,
+      "height": 33,
       "pieces": [
         {
           "op": "add",
@@ -25,6 +25,13 @@
               "kind": "slit",
               "width": 1.5,
               "sill": 5,
+              "height": 7,
+              "along": 11
+            },
+            {
+              "kind": "slit",
+              "width": 1.5,
+              "sill": 20,
               "height": 7,
               "along": 11
             }
@@ -89,90 +96,6 @@
           "opening": [2, 0]
         }
       ]
-    },
-    {
-      "id": "upper",
-      "y": 18,
-      "height": 15,
-      "pieces": [
-        {
-          "op": "add",
-          "rect": [-11, -22, 11, 0]
-        }
-      ],
-      "walls": [
-        {
-          "from": [-11, -22],
-          "to": [11, -22],
-          "openings": [
-            {
-              "kind": "slit",
-              "width": 1.5,
-              "sill": 5,
-              "height": 7,
-              "along": 11
-            }
-          ]
-        },
-        {
-          "from": [11, -22],
-          "to": [11, 0],
-          "openings": [
-            {
-              "kind": "slit",
-              "width": 1.5,
-              "sill": 5,
-              "height": 7,
-              "along": 11
-            }
-          ]
-        },
-        {
-          "from": [11, 0],
-          "to": [-11, 0],
-          "openings": [
-            {
-              "kind": "slit",
-              "width": 1.5,
-              "sill": 5,
-              "height": 7,
-              "along": 11
-            }
-          ]
-        },
-        {
-          "from": [-11, 0],
-          "to": [-11, -22],
-          "openings": [
-            {
-              "kind": "slit",
-              "width": 1.5,
-              "sill": 5,
-              "height": 7,
-              "along": 11
-            }
-          ]
-        }
-      ],
-      "rooms": [
-        {
-          "outline": [
-            [-11, -22],
-            [11, -22],
-            [11, 0],
-            [-11, 0]
-          ],
-          "name": "Loft"
-        }
-      ],
-      "areas": [
-        [
-          [11, 0],
-          [-11, 0],
-          [-11, -22],
-          [11, -22]
-        ]
-      ]
     }
   ],
   "connections": [],
@@ -195,6 +118,6 @@
   "id": "40q0h43g",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-01T19:17:31Z"
+    "at": "2027-01-01T19:23:53Z"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "id": "lower-gate",
+  "name": "lower-gate",
+  "type": "surface",
+  "shape": "box",
+  "at": [1683.0, 140.0, 2050.0],
+  "lifted": true,
+  "size": [116.0, 130.0],
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:10Z"
+  }
+}

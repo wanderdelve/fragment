@@ -1,0 +1,16 @@
+{
+  "id": "tollkeeper-mott",
+  "name": "Tollkeeper Mott",
+  "named": true,
+  "masses": ["lower-gate"],
+  "at": [1732.0, 140.0, 2050.0],
+  "radius": 45.0,
+  "difficulty": "deadly",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "Mott on the plaza, with a crossbowman on each windlass tower",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:05Z"
+  }
+}

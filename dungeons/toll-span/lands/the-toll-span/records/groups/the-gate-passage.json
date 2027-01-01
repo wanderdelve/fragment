@@ -1,0 +1,16 @@
+{
+  "id": "the-gate-passage",
+  "name": "The gate passage",
+  "named": true,
+  "masses": ["lower-gate"],
+  "at": [1662.0, 140.0, 2050.0],
+  "radius": 30.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee"],
+  "note": "a boom hand and two collectors holding the passage",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:05Z"
+  }
+}

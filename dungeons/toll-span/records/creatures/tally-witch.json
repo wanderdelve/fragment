@@ -1,0 +1,52 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-witch",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["outlaw-hood", "charms", "shell-charms"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Tally Witch",
+  "id": "tally-witch",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "fire"
+  },
+  "health": 0.85,
+  "damage": 0.73,
+  "armor": 0.85,
+  "abilities": ["stock-gameplay:humanoid/hex", "stock-gameplay:ranged/fireBolt"],
+  "tags": ["caster"],
+  "notes": "Keeps Hale's books in the counting house, and hexes and burns whoever comes for them.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:humanoid/hex", "stock-gameplay:ranged/fireBolt"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:37Z"
+  }
+}

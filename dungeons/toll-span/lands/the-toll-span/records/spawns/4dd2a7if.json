@@ -1,0 +1,12 @@
+{
+  "id": "4dd2a7if",
+  "creature": "tower-crossbowman",
+  "at": [1718.0, 175.0, 2003.0],
+  "yaw": -0.0,
+  "group": "tollkeeper-mott",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:23:28Z"
+  }
+}

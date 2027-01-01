@@ -1,0 +1,61 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-footpad",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "offhand": "dagger",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["outlaw-hood", "face-scarf", "belt-kit"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Cutpurse",
+  "id": "cutpurse",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.8,
+  "abilities": ["stock-gameplay:outlaw/lowBlow", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Waits hooded in Pier Town's alleys, and opens with a dirty low blow.",
+  "stealthed": "stock-gameplay:humanoid/sneak",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:outlaw/lowBlow", "stock-gameplay:humanoid/strike"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:36Z"
+  }
+}

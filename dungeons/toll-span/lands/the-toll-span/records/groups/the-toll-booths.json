@@ -1,0 +1,16 @@
+{
+  "id": "the-toll-booths",
+  "name": "The toll booths",
+  "named": true,
+  "masses": ["approach"],
+  "at": [1612.0, 144.0625, 2050.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "the booths, manned",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:05Z"
+  }
+}

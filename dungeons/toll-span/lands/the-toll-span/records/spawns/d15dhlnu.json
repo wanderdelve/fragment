@@ -1,0 +1,12 @@
+{
+  "id": "d15dhlnu",
+  "creature": "toll-collector",
+  "at": [1582.0, null, 2070.0],
+  "yaw": 90.0,
+  "group": "the-road-down",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:23:28Z"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-crossbowman",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "crossbow",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "head": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        },
+        "trappings": ["bandolier", "belt-kit", "tabard"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Tower Crossbowman",
+  "id": "tower-crossbowman",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.5,
+    "range": 90
+  },
+  "health": 1.0,
+  "damage": 1.0,
+  "armor": 0.92,
+  "abilities": ["span/volley", "stock-gameplay:humanoid/shoot"],
+  "tags": ["archer"],
+  "notes": "Stands on a windlass tower at the Lower Gate and looses volleys at whoever fights Tollkeeper Mott. Only a ladder reaches it.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["span/volley", "stock-gameplay:humanoid/shoot"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:35Z"
+  }
+}

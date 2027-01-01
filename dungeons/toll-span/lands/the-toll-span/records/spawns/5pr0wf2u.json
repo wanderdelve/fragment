@@ -1,0 +1,12 @@
+{
+  "id": "5pr0wf2u",
+  "creature": "toll-collector",
+  "at": [1516.0, null, 2040.0],
+  "yaw": 270.0,
+  "group": "the-burnt-wagon",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:23:28Z"
+  }
+}

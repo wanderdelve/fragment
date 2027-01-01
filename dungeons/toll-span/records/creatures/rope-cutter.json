@@ -1,0 +1,50 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-lookout",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude",
+        "armor": {
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["outlaw-hood", "signal-horn"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Rope Cutter",
+  "id": "rope-cutter",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 1.8
+  },
+  "health": 0.8,
+  "damage": 1.1,
+  "armor": 0.7,
+  "abilities": ["stock-gameplay:outlaw/haymaker", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Works on the Underspan's scaffolds, and knocks whoever climbs down off a level if they don't kill him quickly.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:outlaw/haymaker", "stock-gameplay:humanoid/strike"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:37Z"
+  }
+}

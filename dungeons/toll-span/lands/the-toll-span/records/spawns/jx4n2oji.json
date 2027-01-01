@@ -1,0 +1,12 @@
+{
+  "id": "jx4n2oji",
+  "creature": "toll-collector",
+  "at": [1668.0, 140.0, 2043.0],
+  "yaw": 90.0,
+  "group": "the-gate-passage",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:23:28Z"
+  }
+}

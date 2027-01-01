@@ -1,0 +1,12 @@
+{
+  "id": "t7u084hm",
+  "creature": "toll-collector",
+  "at": [1608.0, null, 2042.0],
+  "yaw": 90.0,
+  "group": "the-toll-booths",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:23:28Z"
+  }
+}

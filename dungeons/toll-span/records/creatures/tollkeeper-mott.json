@@ -1,0 +1,63 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "pirate-quartermaster",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "offhand": "none",
+        "trappings": ["tricorn", "bandolier", "keys", "fat", "tabard"]
+      }
+    ],
+    "scale": 1.15
+  },
+  "reaction": "hostile",
+  "name": "Tollkeeper Mott",
+  "id": "tollkeeper-mott",
+  "family": "hales-men",
+  "classification": "boss",
+  "levels": [11, 11],
+  "attack": {
+    "speed": 2.4
+  },
+  "health": 0.9,
+  "damage": 0.7,
+  "armor": 1.1,
+  "abilities": ["span/shakedown", "stock-gameplay:humanoid/strike"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["span/shakedown", "stock-gameplay:humanoid/strike"]
+  },
+  "phases": [
+    {
+      "name": "Raise the boom",
+      "starts": {
+        "healthBelow": 50
+      },
+      "tactics": {
+        "type": "priority",
+        "abilities": ["span/boomSweep", "span/shakedown", "stock-gameplay:humanoid/strike"]
+      }
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 240
+      },
+      "enter": "span/rage"
+    }
+  ],
+  "bossTrack": "stock-audio:zealot",
+  "tags": ["melee"],
+  "notes": "Hale's tollkeeper at the Lower Gate, fat and smug, fighting on the plaza between the windlass towers with a crossbowman on each. Every 20 s he swings his cudgel in a wide cone, marked 1.5 s first, that leaves you bleeding. The crossbowmen loose marked volleys every 14 s; each tower has a ladder, and killing one halves them. Below 50% he has the boom raised, and its chain sweeps the plaza every 18 s with a gap to step through. He rages at 4 minutes.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:38Z"
+  }
+}

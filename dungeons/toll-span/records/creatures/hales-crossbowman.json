@@ -1,0 +1,59 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-crossbowman",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "crossbow",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "head": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        },
+        "trappings": ["bandolier", "belt-kit", "tabard"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Crossbowman",
+  "id": "hales-crossbowman",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.5,
+    "range": 90
+  },
+  "health": 1.0,
+  "damage": 1.0,
+  "armor": 0.92,
+  "abilities": ["stock-gameplay:humanoid/shoot"],
+  "tags": ["archer"],
+  "notes": "One of Hale's men with a crossbow, on the towers and balconies, shooting down at the lane.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:35Z"
+  }
+}

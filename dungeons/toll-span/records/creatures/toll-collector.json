@@ -1,0 +1,87 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-raider",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["belt-kit", "tabard"]
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["face-scarf", "tabard"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Toll Collector",
+  "id": "toll-collector",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "One of Baron Hale's men, in his black and mustard, taking the toll at the Lower Gate.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:35Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "approach",
+  "name": "approach",
+  "type": "surface",
+  "shape": "box",
+  "at": [1525.0, 147.1875, 2050.0],
+  "size": [190.0, 170.0],
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:05Z"
+  }
+}

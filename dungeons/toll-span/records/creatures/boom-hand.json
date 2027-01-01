@@ -1,0 +1,73 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-bruiser",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "armor": {
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["muscle", "tabard"]
+      },
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          },
+          "hands": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["belt-kit", "muscle", "tabard"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Boom Hand",
+  "id": "boom-hand",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.25,
+  "damage": 0.9,
+  "armor": 1.0,
+  "abilities": ["stock-gameplay:outlaw/haymaker", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "A muscled man of Hale's who works the boom's windlasses, and swings a haymaker that knocks you back.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:outlaw/haymaker", "stock-gameplay:humanoid/strike"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:36Z"
+  }
+}

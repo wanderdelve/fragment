@@ -1,0 +1,54 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-sergeant",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["tabard", "belt-kit"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Hale's Guard",
+  "id": "hales-guard",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 1.0,
+  "damage": 0.95,
+  "armor": 1.3,
+  "abilities": ["stock-gameplay:humanoid/doorBash", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "The baron's own guard in the Keystone Gatehouse, in mail and his tabard, with a shield to bash you back.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:humanoid/doorBash", "stock-gameplay:humanoid/strike"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:37Z"
+  }
+}

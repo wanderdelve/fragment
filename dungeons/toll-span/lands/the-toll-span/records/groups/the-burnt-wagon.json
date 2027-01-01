@@ -1,0 +1,16 @@
+{
+  "id": "the-burnt-wagon",
+  "name": "The burnt wagon",
+  "named": true,
+  "masses": ["approach"],
+  "at": [1522.0, 155.4375, 2036.0],
+  "radius": 40.0,
+  "difficulty": "easy",
+  "tags": ["hales-men", "melee"],
+  "note": "two collectors picking over a wagon that wouldn't pay",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:25:05Z"
+  }
+}

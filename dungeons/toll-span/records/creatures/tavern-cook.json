@@ -1,0 +1,49 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-cook",
+    "colors": {
+      "primary": ["#26262a", "#2e2c2a", "#1f1f22"],
+      "secondary": ["#3a3a3e", "#44423e", "#2f3034"],
+      "paint": ["#c9a227"]
+    },
+    "loadouts": [
+      {
+        "weapon": "none",
+        "armor": {
+          "legs": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#26262a", "#2e2c2a", "#1f1f22"],
+              ["#3a3a3e", "#44423e", "#2f3034"]
+            ]
+          }
+        },
+        "trappings": ["cook-apron", "cleaver", "fat"]
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Tavern Cook",
+  "id": "tavern-cook",
+  "family": "hales-men",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.6
+  },
+  "health": 1.3,
+  "damage": 0.68,
+  "armor": 0.6,
+  "abilities": ["stock-gameplay:humanoid/frenzy", "stock-gameplay:outlaw/cleaverCut", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Cooks for Hale's men in the Pier Town tavern; his cleaver leaves you bleeding, and he flies into a frenzy when hurt.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["stock-gameplay:humanoid/frenzy", "stock-gameplay:outlaw/cleaverCut", "stock-gameplay:humanoid/strike"]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T19:21:37Z"
+  }
+}
