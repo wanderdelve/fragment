@@ -1,0 +1,78 @@
+{
+ "id": "the-kindler",
+ "name": "The Kindler",
+ "family": "elementals",
+ "creatureType": "elemental",
+ "reaction": "hostile",
+ "classification": "boss",
+ "levels": [
+  12,
+  12
+ ],
+ "look": {
+  "body": "furite",
+  "scale": 1.6
+ },
+ "attack": {
+  "speed": 2.2,
+  "range": 60,
+  "school": "fire"
+ },
+ "health": 0.95,
+ "damage": 0.6,
+ "armor": 0.85,
+ "tags": [
+  "caster"
+ ],
+ "resists": {
+  "fire": 75,
+  "frost": -25
+ },
+ "abilities": [
+  "cellars/callTender",
+  "cellars/kindlerPulse",
+  "stock-gameplay:elemental/bolt"
+ ],
+ "tactics": {
+  "type": "priority",
+  "abilities": [
+   "cellars/callTender",
+   "cellars/kindlerPulse",
+   "stock-gameplay:elemental/bolt"
+  ]
+ },
+ "phases": [
+  {
+   "name": "Bound",
+   "starts": {
+    "fightSeconds": 0.1
+   },
+   "spot": "brazier"
+  },
+  {
+   "name": "Fed faster",
+   "starts": {
+    "healthBelow": 50
+   },
+   "spot": "brazier",
+   "tactics": {
+    "type": "priority",
+    "abilities": [
+     "cellars/callTenders",
+     "cellars/kindlerPulse",
+     "stock-gameplay:elemental/bolt"
+    ]
+   }
+  },
+  {
+   "name": "Flaring",
+   "starts": {
+    "fightSeconds": 240
+   },
+   "spot": "brazier",
+   "enter": "cellars/rage"
+  }
+ ],
+ "bossTrack": "stock-audio:magma-heart",
+ "notes": "A fire elemental bound into the great brazier in the furnace, never leaving it. It throws fire bolts and flares round the brazier every 15 s, shown 2 s first. Every 20 s a tender comes from a side brazier, in turn, and throws itself into the fire: each one fed makes the Kindler 10% bigger and 10% harder-hitting for the rest of the fight. Below 50% they come two at a time. It flares past bearing at 4 minutes."
+}

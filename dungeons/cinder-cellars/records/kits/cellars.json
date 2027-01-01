@@ -402,6 +402,231 @@
      }
     ]
    }
+  },
+  {
+   "id": "kindlerPulse",
+   "params": {
+    "damage": {
+     "name": "Damage",
+     "default": 22,
+     "min": 1,
+     "max": 200,
+     "at": [
+      "effects.0.effect.amount"
+     ]
+    },
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 15,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Flare",
+    "description": "The fire in the brazier flares out round it. Back away before it bursts.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 15,
+    "effects": [
+     {
+      "type": "effectArea",
+      "affects": "enemies",
+      "radius": 24,
+      "warning": 2,
+      "lasts": 0.6,
+      "every": 0.5,
+      "areaLook": "flames",
+      "areaColor": "#ff6a1a",
+      "effect": {
+       "type": "damage",
+       "affects": "self",
+       "amount": 22
+      }
+     }
+    ],
+    "animation": "castBig",
+    "visuals": [
+     {
+      "effect": "shockwave",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "caster",
+      "at": "feet",
+      "facing": "ground",
+      "sizeEnd": 48,
+      "lifetime": 0.8,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.4,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "callTender",
+   "params": {
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 20,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Call a Tender",
+    "description": "A tender comes from a side brazier to feed the fire.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 20,
+    "effects": [
+     {
+      "type": "summon",
+      "affects": "self",
+      "creature": "brazier-tender",
+      "count": 1,
+      "at": [
+       "east",
+       "south",
+       "north-east"
+      ],
+      "again": true
+     }
+    ],
+    "animation": "shout",
+    "visuals": [],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "cast",
+      "volume": 0.2,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "callTenders",
+   "params": {
+    "cooldown": {
+     "name": "Cooldown",
+     "default": 20,
+     "min": 0,
+     "max": 300,
+     "at": [
+      "cooldown"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Call the Tenders",
+    "description": "Two tenders come from the side braziers to feed the fire.",
+    "target": "none",
+    "school": "fire",
+    "gcd": 1,
+    "cooldown": 20,
+    "effects": [
+     {
+      "type": "summon",
+      "affects": "self",
+      "creature": "brazier-tender",
+      "count": 2,
+      "at": [
+       "east",
+       "south",
+       "north-east"
+      ],
+      "again": true
+     }
+    ],
+    "animation": "shout",
+    "visuals": [],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "cast",
+      "volume": 0.25,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "feed",
+   "params": {
+    "castTime": {
+     "name": "Cast time",
+     "default": 2.5,
+     "min": 0.5,
+     "max": 10,
+     "at": [
+      "castTime"
+     ]
+    }
+   },
+   "ability": {
+    "name": "Feed the Flame",
+    "description": "Throws itself into the Kindler's fire, and the Kindler grows. Stop it first.",
+    "target": "ally",
+    "aim": "summoner",
+    "range": 8,
+    "school": "fire",
+    "gcd": 1,
+    "castTime": 2.5,
+    "cooldown": 1,
+    "effects": [
+     {
+      "type": "status",
+      "affects": "target",
+      "status": "cellars/fed"
+     },
+     {
+      "type": "damage",
+      "affects": "self",
+      "amount": 100000,
+      "school": "fire"
+     }
+    ],
+    "animation": "cast",
+    "visuals": [
+     {
+      "effect": "glow",
+      "when": "impact",
+      "colors": [
+       "#ff6a1a",
+       "#ffd070"
+      ],
+      "on": "target",
+      "scale": 2.5,
+      "opacity": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "sound": "stock-audio:fire",
+      "when": "impact",
+      "volume": 0.35,
+      "pitchVariation": 0.1
+     }
+    ]
+   }
   }
  ],
  "statuses": [
@@ -435,6 +660,26 @@
      "type": "stat",
      "stat": "damageDone",
      "multiply": 2.5
+    }
+   ]
+  },
+  {
+   "id": "cellars/fed",
+   "name": "Fed",
+   "kind": "buff",
+   "description": "Bigger, and hitting 10% harder, for each tender fed to it.",
+   "duration": 3600,
+   "stacking": "stack",
+   "maxStacks": 10,
+   "effects": [
+    {
+     "type": "size",
+     "multiply": 1.1
+    },
+    {
+     "type": "stat",
+     "stat": "damageDone",
+     "multiply": 1.1
     }
    ]
   }
