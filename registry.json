@@ -2684,6 +2684,52 @@
       "hash": "aa0c370344054b4adb9ac53c2a2c2906bc1d6deced952134ce7cba2c4ebedda0",
       "size": 729375,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.35/fragment-0.35-aa0c3703.zip"
+    },
+    {
+      "manifest": {
+        "slug": "toll-span",
+        "name": "The Toll Span",
+        "version": "0.1",
+        "format": "3.12",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.25"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.23"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.25"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-toll-span"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "ec22954e56a29b7ad1bfc906caf2c36e899082e0ee12b6f83bbf3207fec6b392",
+      "size": 54078,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/toll-span-0.1/toll-span-0.1-ec22954e.zip"
     }
   ]
 }
