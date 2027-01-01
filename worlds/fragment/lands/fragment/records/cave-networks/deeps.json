@@ -2,7 +2,7 @@
   "slug": "deeps",
   "box": [-1272, -316, -936, 604, 52, 600],
   "roughed": true,
-  "theme": "stock-grounds:smooth",
+  "theme": "stock-objects:smooth",
   "score": "stock-audio:underground-lake",
   "$written": {
     "build": "unknown",

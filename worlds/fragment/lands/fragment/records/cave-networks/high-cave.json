@@ -2,7 +2,7 @@
   "slug": "high-cave",
   "box": [-1616, -44, -1592, -1008, 340, -824],
   "roughed": true,
-  "theme": "stock-grounds:jagged",
+  "theme": "stock-objects:jagged",
   "score": "stock-audio:stone-halls",
   "$written": {
     "build": "unknown",

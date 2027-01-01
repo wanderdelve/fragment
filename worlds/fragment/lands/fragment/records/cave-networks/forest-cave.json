@@ -2,7 +2,7 @@
   "slug": "forest-cave",
   "box": [-776, -124, 472, 436, 64, 1440],
   "roughed": true,
-  "theme": "stock-grounds:earth",
+  "theme": "stock-objects:earth",
   "score": "stock-audio:spider-tunnels",
   "$written": {
     "build": "unknown",

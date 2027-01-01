@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.33",
+  "version": "0.34",
   "format": "3.1",
   "dependencies": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.17",
-      "hash": "57c4c6b8e88dad5a83a1431c42fc2f60b33104c73248487370a609961fbb41d1"
+      "version": "1.22",
+      "hash": "827fb9da55ba09b6a28a9dc254ed33cab25cf4379934ef81cecf31b126916d25"
     },
     {
       "slug": "stock-audio",
@@ -30,8 +30,8 @@
     },
     {
       "slug": "stock-grounds",
-      "version": "1.8",
-      "hash": "40642f798010929c0b65b555caea7b22466ac67beef600f15d4b1fcc861cf25f"
+      "version": "2.0",
+      "hash": "aee03c8a7bfa91567d63fed43f7c1b1c0eca2919fc3d00d1c33cded046450591"
     },
     {
       "slug": "stock-models",
@@ -45,8 +45,8 @@
     },
     {
       "slug": "cinder-cellars",
-      "version": "0.1",
-      "hash": "181d198352ec85fcd4c489e33c388e9f9cd23d9d76de1eccde7102590762bece"
+      "version": "0.2",
+      "hash": "6854e8472cdfec13465c5a3ac5456caadf460f8e9072c2caa18a092ba5b9737a"
     }
   ]
 }

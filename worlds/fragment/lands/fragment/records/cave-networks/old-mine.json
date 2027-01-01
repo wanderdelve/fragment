@@ -2,7 +2,7 @@
   "slug": "old-mine",
   "box": [-1052, -20, -1532, -420, 152, -852],
   "roughed": true,
-  "theme": "stock-grounds:mined",
+  "theme": "stock-objects:mined",
   "hewn": true,
   "score": "stock-audio:old-mine",
   "$written": {

@@ -2,7 +2,7 @@
   "slug": "linkstone",
   "box": [340, -332, 292, 932, 0, 604],
   "roughed": true,
-  "theme": "stock-grounds:carved",
+  "theme": "stock-objects:carved",
   "score": "stock-audio:crystal-caverns",
   "$written": {
     "build": "unknown",

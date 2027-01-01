@@ -2,7 +2,7 @@
   "slug": "cellars",
   "box": [1512, -208, 1372, 2664, -28, 2456],
   "roughed": true,
-  "theme": "stock-grounds:basalt",
+  "theme": "stock-objects:basalt",
   "$written": {
     "build": "unknown",
     "at": "2026-12-29T20:15:37Z"

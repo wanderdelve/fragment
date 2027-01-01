@@ -1,7 +1,7 @@
 {
   "slug": "cinder-cellars",
   "name": "The Cinder Cellars",
-  "version": "0.1",
+  "version": "0.2",
   "format": "3.10",
   "dependencies": [
     {
@@ -10,11 +10,11 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.14"
+      "version": "1.22"
     },
     {
       "slug": "stock-grounds",
-      "version": "1.7"
+      "version": "2.0"
     },
     {
       "slug": "stock-models",
