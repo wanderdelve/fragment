@@ -1,0 +1,13 @@
+{
+  "id": "west-pool",
+  "name": "west-pool",
+  "type": "surface",
+  "shape": "box",
+  "at": [1975.0, -3.84375, 2000.0],
+  "size": [60.0, 60.0],
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:30Z"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "ground": "f0",
+  "floors": [
+    {
+      "id": "f0",
+      "y": 0.0,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -30, 8, 0]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, 0],
+          [-8, 0],
+          [-8, -30],
+          [8, -30]
+        ]
+      ]
+    },
+    {
+      "id": "f1",
+      "y": 18.57,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -30, 8, -24]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, -24],
+          [-8, -24],
+          [-8, -30],
+          [8, -30]
+        ]
+      ]
+    },
+    {
+      "id": "f2",
+      "y": 37.14,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -6, 8, 0]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, 0],
+          [-8, 0],
+          [-8, -6],
+          [8, -6]
+        ]
+      ]
+    },
+    {
+      "id": "f3",
+      "y": 55.71,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -30, 8, -24]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, -24],
+          [-8, -24],
+          [-8, -30],
+          [8, -30]
+        ]
+      ]
+    },
+    {
+      "id": "f4",
+      "y": 74.29,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -6, 8, 0]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, 0],
+          [-8, 0],
+          [-8, -6],
+          [8, -6]
+        ]
+      ]
+    },
+    {
+      "id": "f5",
+      "y": 92.86,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -30, 8, -24]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, -24],
+          [-8, -24],
+          [-8, -30],
+          [8, -30]
+        ]
+      ]
+    },
+    {
+      "id": "f6",
+      "y": 111.43,
+      "height": 18.57,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -6, 8, 0]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, 0],
+          [-8, 0],
+          [-8, -6],
+          [8, -6]
+        ]
+      ]
+    },
+    {
+      "id": "f7",
+      "y": 130.0,
+      "height": 10,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -30, 8, -24]
+        }
+      ],
+      "lines": [],
+      "walls": [],
+      "areas": [
+        [
+          [8, -24],
+          [-8, -24],
+          [-8, -30],
+          [8, -30]
+        ]
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "f0",
+      "upper": "f1",
+      "foot": [-4, -6],
+      "head": [-4, -24],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f1",
+      "upper": "f2",
+      "foot": [4, -24],
+      "head": [4, -6],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f2",
+      "upper": "f3",
+      "foot": [-4, -6],
+      "head": [-4, -24],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f3",
+      "upper": "f4",
+      "foot": [4, -24],
+      "head": [4, -6],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f4",
+      "upper": "f5",
+      "foot": [-4, -6],
+      "head": [-4, -24],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f5",
+      "upper": "f6",
+      "foot": [4, -24],
+      "head": [4, -6],
+      "width": 7,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "f6",
+      "upper": "f7",
+      "foot": [-4, -6],
+      "head": [-4, -24],
+      "width": 7,
+      "rail": true
+    }
+  ],
+  "roofs": [],
+  "name": "Scaffold stair",
+  "tags": ["scaffold", "stair", "toll-span"],
+  "theme": "stock-objects:bridge-town",
+  "foundation": "none",
+  "id": "egsr7m57",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:27:01Z"
+  }
+}

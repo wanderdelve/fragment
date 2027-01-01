@@ -1,0 +1,13 @@
+{
+  "id": "0js4uctz",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [1981.0, 121.7, 2122.0],
+  "yaw": -0.0,
+  "group": "top-landing",
+  "classification": "normal",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:35:02Z"
+  }
+}

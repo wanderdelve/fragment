@@ -1,0 +1,13 @@
+{
+  "id": "prs6vfa9",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [2098.0, 10.0, 2110.0],
+  "yaw": 90.0,
+  "group": "east-pool",
+  "classification": "normal",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:59Z"
+  }
+}

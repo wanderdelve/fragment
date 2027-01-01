@@ -1,0 +1,12 @@
+{
+  "id": "3d9hoqw6",
+  "creature": "toll-collector",
+  "at": [1991.0, 10.0, 2150.0],
+  "yaw": 180.0,
+  "group": "foot-of-the-scaffold",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:34Z"
+  }
+}

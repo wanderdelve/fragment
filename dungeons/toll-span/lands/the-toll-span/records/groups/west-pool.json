@@ -1,0 +1,16 @@
+{
+  "id": "west-pool",
+  "name": "West pool",
+  "named": true,
+  "masses": ["west-pool"],
+  "at": [1962.0, 10.0, 1998.0],
+  "radius": 25.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "waiting beside the deep pool under Pier Town, for anyone who jumps",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:31Z"
+  }
+}

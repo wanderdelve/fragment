@@ -1,0 +1,13 @@
+{
+  "id": "scaffold",
+  "name": "scaffold",
+  "shape": "box",
+  "at": [1985.0, 10.0, 2111.0],
+  "size": [18.0, 32.0],
+  "height": 132.0,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:30Z"
+  }
+}

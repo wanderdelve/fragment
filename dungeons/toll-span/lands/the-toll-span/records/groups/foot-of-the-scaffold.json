@@ -1,0 +1,16 @@
+{
+  "id": "foot-of-the-scaffold",
+  "name": "Foot of the scaffold",
+  "named": true,
+  "masses": ["gorge-floor"],
+  "at": [1985.0, 10.0, 2152.0],
+  "radius": 25.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "melee", "archer"],
+  "note": "two collectors and a crossbowman guarding the way down",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:31Z"
+  }
+}

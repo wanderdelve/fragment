@@ -488,6 +488,147 @@
           }
         ]
       }
+    },
+    {
+      "id": "wadeOff",
+      "params": {},
+      "ability": {
+        "name": "Wade Off",
+        "description": "Wades into the deep pool, out of reach, to mend, and calls two whelps up out of the shallows. He comes back when they're dead.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "kragg-whelp",
+            "count": 2,
+            "at": ["shallows-1", "shallows-2"],
+            "again": true
+          },
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "span/mending"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#3a6a5a", "#a0d0c0"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "cast",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "troughSlam",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 12,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Slam",
+        "description": "Slams the water, and a wave rolls out from him. Back away.",
+        "target": "none",
+        "gcd": 1,
+        "cooldown": 12,
+        "cast": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "radius": 18,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "areaColor": "#6a9ab0",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 20
+            }
+          }
+        ],
+        "animation": "bigAttack",
+        "visuals": [
+          {
+            "effect": "flare",
+            "when": "impact",
+            "colors": ["#a0c8e0", "#ffffff"],
+            "scale": 1.5,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:splash",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "frenzy",
+      "params": {},
+      "ability": {
+        "name": "Frenzy",
+        "description": "Stops going back to the pool, and fights in a frenzy.",
+        "target": "none",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "span/frenzied"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#a03020", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.5,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
     }
   ],
   "statuses": [
@@ -533,6 +674,41 @@
           "type": "stat",
           "stat": "attackSpeed",
           "multiply": 1.3
+        }
+      ]
+    },
+    {
+      "id": "span/mending",
+      "name": "Mending",
+      "kind": "buff",
+      "description": "His wounds close in the cold water.",
+      "duration": 15,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 1,
+          "does": "heal",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "span/frenzied",
+      "name": "Frenzied",
+      "kind": "buff",
+      "description": "Attacking faster and harder.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.35
+        },
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.2
         }
       ]
     }

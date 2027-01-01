@@ -1,0 +1,24 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "troll-whelp"
+  },
+  "reaction": "hostile",
+  "name": "Kragg's Whelp",
+  "id": "kragg-whelp",
+  "family": "trolls",
+  "levels": [11, 13],
+  "attack": {
+    "speed": 2.0
+  },
+  "health": 0.45,
+  "damage": 0.55,
+  "armor": 1.0,
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "One of Kragg's brood, climbing up out of the den's shallows when he wades off to mend.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:33:09Z"
+  }
+}

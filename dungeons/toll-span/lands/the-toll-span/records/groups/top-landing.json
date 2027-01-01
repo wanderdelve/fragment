@@ -1,0 +1,16 @@
+{
+  "id": "top-landing",
+  "name": "Top landing",
+  "named": true,
+  "masses": ["scaffold"],
+  "at": [1985.0, 121.7, 2123.0],
+  "radius": 12.0,
+  "difficulty": "easy",
+  "tags": ["swarm", "melee"],
+  "note": "rats on the scaffold's upper landing",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:56Z"
+  }
+}

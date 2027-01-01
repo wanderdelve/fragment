@@ -1,0 +1,14 @@
+{
+  "id": "den-way",
+  "name": "den-way",
+  "type": "cave",
+  "shape": "box",
+  "at": [2290.0, 24.0, 2182.0],
+  "size": [70.0, 30.0],
+  "height": 24.0,
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:30Z"
+  }
+}

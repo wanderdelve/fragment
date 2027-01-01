@@ -1,0 +1,10 @@
+{
+  "name": "Windlass lift",
+  "tags": [
+    "lift",
+    "basket",
+    "rope",
+    "toll-span"
+  ],
+  "file": "basket-lift.object.json"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "zgvz4mwb",
+  "creature": "toll-collector",
+  "at": [1962.0, 10.0, 2004.0],
+  "yaw": 270.0,
+  "group": "west-pool",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:42Z"
+  }
+}

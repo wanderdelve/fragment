@@ -1,0 +1,12 @@
+{
+  "id": "eyjxvwko",
+  "creature": "rope-cutter",
+  "at": [1982.0, 103.1, 2099.0],
+  "yaw": 180.0,
+  "group": "rope-cutter-s-landing",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:37Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "east-pool",
+  "name": "East pool",
+  "named": true,
+  "masses": ["gorge-floor"],
+  "at": [2092.0, 10.0, 2112.0],
+  "radius": 25.0,
+  "difficulty": "hard",
+  "tags": ["hales-men", "swarm", "melee"],
+  "note": "waiting beside the deep pool under pier four, for anyone who jumps",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:56Z"
+  }
+}

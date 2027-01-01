@@ -1,0 +1,16 @@
+{
+  "id": "kragg",
+  "name": "Kragg",
+  "named": true,
+  "masses": ["den"],
+  "at": [2392.0, 16.0, 2192.0],
+  "radius": 35.0,
+  "difficulty": "deadly",
+  "tags": ["trolls", "melee"],
+  "note": "Kragg in his flooded den",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:31Z"
+  }
+}

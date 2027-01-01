@@ -1,0 +1,16 @@
+{
+  "id": "the-den-s-mouth",
+  "name": "The den's mouth",
+  "named": true,
+  "masses": ["den-way"],
+  "at": [2292.0, 24.0, 2182.0],
+  "radius": 20.0,
+  "difficulty": "normal",
+  "tags": ["trolls", "melee"],
+  "note": "two whelps gnawing at the cave's mouth",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:31Z"
+  }
+}

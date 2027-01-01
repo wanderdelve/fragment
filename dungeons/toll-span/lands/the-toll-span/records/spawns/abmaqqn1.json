@@ -1,0 +1,12 @@
+{
+  "id": "abmaqqn1",
+  "creature": "toll-collector",
+  "at": [2094.0, 10.0, 2118.0],
+  "yaw": 90.0,
+  "group": "east-pool",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:35:02Z"
+  }
+}

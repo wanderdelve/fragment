@@ -1,0 +1,13 @@
+{
+  "id": "gorge-floor",
+  "name": "gorge-floor",
+  "type": "surface",
+  "shape": "box",
+  "at": [2040.0, -1.375, 2110.0],
+  "size": [180.0, 110.0],
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:30Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "guj154cx",
+  "creature": "cutpurse",
+  "at": [1960.0, 10.0, 1992.0],
+  "yaw": 270.0,
+  "group": "west-pool",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:37Z"
+  }
+}

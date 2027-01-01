@@ -1,0 +1,12 @@
+{
+  "id": "wb71ksti",
+  "creature": "toll-collector",
+  "at": [1988.0, 103.1, 2100.0],
+  "yaw": 180.0,
+  "group": "rope-cutter-s-landing",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:41Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "low-landing",
+  "name": "Low landing",
+  "named": true,
+  "masses": ["scaffold"],
+  "at": [1985.0, 65.96, 2099.0],
+  "radius": 12.0,
+  "difficulty": "easy",
+  "tags": ["swarm", "melee"],
+  "note": "a nest of rats on a low landing",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:56Z"
+  }
+}

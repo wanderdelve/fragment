@@ -1,0 +1,12 @@
+{
+  "id": "um57vu60",
+  "creature": "hales-crossbowman",
+  "at": [1985.0, 10.0, 2166.0],
+  "yaw": 180.0,
+  "group": "foot-of-the-scaffold",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:40Z"
+  }
+}

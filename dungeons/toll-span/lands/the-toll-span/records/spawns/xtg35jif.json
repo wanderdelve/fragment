@@ -1,0 +1,12 @@
+{
+  "id": "xtg35jif",
+  "creature": "den-whelp",
+  "at": [2292.0, 24.0, 2188.0],
+  "yaw": 90.0,
+  "group": "the-den-s-mouth",
+  "classification": "elite",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:41Z"
+  }
+}

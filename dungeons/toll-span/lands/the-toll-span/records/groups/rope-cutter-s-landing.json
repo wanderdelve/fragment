@@ -1,0 +1,16 @@
+{
+  "id": "rope-cutter-s-landing",
+  "name": "Rope cutter's landing",
+  "named": true,
+  "masses": ["scaffold"],
+  "at": [1985.0, 103.1, 2099.0],
+  "radius": 12.0,
+  "difficulty": "normal",
+  "tags": ["hales-men", "melee"],
+  "note": "a rope cutter and a collector on a landing, where a haymaker can knock you off",
+  "flow": "the-toll-span",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:30Z"
+  }
+}

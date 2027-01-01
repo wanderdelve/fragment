@@ -1,0 +1,13 @@
+{
+  "id": "quqaf1tv",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [1985.0, 121.7, 2124.0],
+  "yaw": -0.0,
+  "group": "top-landing",
+  "classification": "normal",
+  "levels": [11, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:35:00Z"
+  }
+}

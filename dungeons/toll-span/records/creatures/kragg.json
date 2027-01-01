@@ -1,0 +1,63 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bridge-troll"
+  },
+  "reaction": "hostile",
+  "name": "Kragg",
+  "id": "kragg",
+  "family": "trolls",
+  "classification": "boss",
+  "levels": [12, 12],
+  "attack": {
+    "speed": 3.0
+  },
+  "health": 0.7,
+  "damage": 0.7,
+  "armor": 1.0,
+  "speed": 2.2,
+  "abilities": ["span/troughSlam", "stock-gameplay:humanoid/strike"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["span/troughSlam", "stock-gameplay:humanoid/strike"]
+  },
+  "intermissions": [
+    {
+      "name": "Wade off",
+      "starts": {
+        "fightSeconds": 35
+      },
+      "every": 35,
+      "ends": {
+        "addsDead": true
+      },
+      "spot": "pool",
+      "away": true,
+      "enter": "span/wadeOff"
+    }
+  ],
+  "phases": [
+    {
+      "name": "Frenzy",
+      "starts": {
+        "healthBelow": 30
+      },
+      "enter": "span/frenzy"
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 300
+      },
+      "enter": "span/rage"
+    }
+  ],
+  "bossTrack": "stock-audio:troll",
+  "tags": ["melee"],
+  "notes": "The troll under the bridge, who fed on the prisoners who couldn't pay. He lairs in a flooded cave in the gorge's east wall. Every 35 s after he last came back, he wades into the deep pool at the back, out of reach, mending, and two whelps climb up out of the shallows at you. He comes back when they're dead, so kill them fast. He slams the water every 12 s, and a wave rolls 18 ft out from him, marked 2 s first: back away. Below 30% he frenzies, attacking faster and harder. He rages at 5 minutes.",
+  "water": "amphibious",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T20:34:00Z"
+  }
+}
