@@ -1,7 +1,7 @@
 {
   "slug": "fragment",
   "name": "Fragment",
-  "version": "0.34",
+  "version": "0.35",
   "format": "3.1",
   "dependencies": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "slug": "stock-objects",
-      "version": "1.22",
-      "hash": "827fb9da55ba09b6a28a9dc254ed33cab25cf4379934ef81cecf31b126916d25"
+      "version": "1.23",
+      "hash": "d5ca9902c912fa8ee0e466ef4464ef33d39b99b3929dd43fe0cba28329a857b1"
     },
     {
       "slug": "stock-audio",
@@ -45,8 +45,8 @@
     },
     {
       "slug": "cinder-cellars",
-      "version": "0.2",
-      "hash": "6854e8472cdfec13465c5a3ac5456caadf460f8e9072c2caa18a092ba5b9737a"
+      "version": "0.3",
+      "hash": "367342e3427acd408443cbf0cea346f2e05c772674ed5a835b0918b65c5dc4d9"
     }
   ]
 }
