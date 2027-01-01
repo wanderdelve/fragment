@@ -2,7 +2,7 @@
   "slug": "cinder-cellars",
   "name": "The Cinder Cellars",
   "version": "0.1",
-  "format": "3.1",
+  "format": "3.10",
   "dependencies": [
     {
       "slug": "stock-gameplay",

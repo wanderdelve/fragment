@@ -17,20 +17,20 @@
   "school": "fire"
  },
  "health": 0.6,
- "damage": 0.5,
+ "damage": 0.25,
  "armor": 0.85,
  "tags": [
   "caster"
  ],
  "abilities": [
   "cellars/giveYourself",
-  "stock-gameplay:ember/cinderBolt"
+  "cellars/faithfulBolt"
  ],
  "tactics": {
   "type": "priority",
   "abilities": [
    "cellars/giveYourself",
-   "stock-gameplay:ember/cinderBolt"
+   "cellars/faithfulBolt"
   ]
  },
  "notes": "High Ember Oruth's followers. They fight beside him until he calls one, which walks to him and burns itself up to make him stronger."
