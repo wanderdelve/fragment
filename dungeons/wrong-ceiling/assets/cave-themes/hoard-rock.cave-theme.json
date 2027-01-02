@@ -12,12 +12,12 @@
  "grain": "jagged",
  "patches": {
   "color": [
-   40,
-   34,
-   30
+   52,
+   44,
+   38
   ],
-  "size": 10,
-  "share": 0.2
+  "size": 14,
+  "share": 0.12
  },
  "decals": [
   {
