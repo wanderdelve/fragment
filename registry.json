@@ -3071,6 +3071,46 @@
       "hash": "4a6aa386deb0fbd2cecaf1f7bf4ba40a7d5d093ecafc8fbbbc09a8546d847a70",
       "size": 74395,
       "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/cinder-cellars-0.4/cinder-cellars-0.4-4a6aa386.zip"
+    },
+    {
+      "manifest": {
+        "slug": "hydra-fen",
+        "name": "The Hydra Fen",
+        "version": "0.4",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.24"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-hydra-fen"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "c5ec23f64f7fae41eaa3ca9b32e10333766b07534fc67f8ceb04d091e65dab97",
+      "size": 186089,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/hydra-fen-0.4/hydra-fen-0.4-c5ec23f6.zip"
     }
   ]
 }
