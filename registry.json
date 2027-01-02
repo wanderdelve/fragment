@@ -2810,6 +2810,53 @@
       "hash": "21373a90312ef657b995e2e7e9e3bb295c4f91bd6b6e065ce0bcd70d38d8e50d",
       "size": 729464,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.36/fragment-0.36-21373a90.zip"
+    },
+    {
+      "manifest": {
+        "slug": "wrong-ceiling",
+        "name": "The Wrong Ceiling",
+        "version": "0.1",
+        "format": "3.14",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.25"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.23"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.25"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits"
+          ],
+          "lands": [
+            "the-wrong-ceiling"
+          ],
+          "assets": [
+            "bodies",
+            "cave-themes",
+            "objects"
+          ]
+        }
+      },
+      "hash": "e6983f986d72db22bcdf9ca19f678b83a3465bd671cd8e49115dee4b9e8bec92",
+      "size": 105648,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wrong-ceiling-0.1/wrong-ceiling-0.1-e6983f98.zip"
     }
   ]
 }
