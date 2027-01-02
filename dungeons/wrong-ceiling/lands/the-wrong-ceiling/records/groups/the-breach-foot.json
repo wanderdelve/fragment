@@ -2,7 +2,7 @@
   "id": "the-breach-foot",
   "name": "The breach foot",
   "named": true,
-  "masses": [],
+  "masses": ["breach"],
   "at": [1860.0, -108.0, 1790.0],
   "radius": 40.0,
   "difficulty": "hard",
@@ -11,6 +11,6 @@
   "flow": "the-wrong-ceiling",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:41:39Z"
+    "at": "2027-01-02T01:42:52Z"
   }
 }

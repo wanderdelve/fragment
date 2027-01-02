@@ -3,15 +3,8 @@
   "name": "breach",
   "type": "cave",
   "shape": "box",
-  "at": [
-    1930.0,
-    -112,
-    1830.0
-  ],
-  "size": [
-    160.0,
-    150.0
-  ],
+  "at": [1930.0, -112, 1830.0],
+  "size": [160.0, 150.0],
   "height": 156,
   "flow": "the-wrong-ceiling",
   "$written": {
