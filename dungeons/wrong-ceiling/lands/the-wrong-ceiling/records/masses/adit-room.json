@@ -1,0 +1,14 @@
+{
+  "id": "adit-room",
+  "name": "adit-room",
+  "type": "cave",
+  "shape": "box",
+  "at": [2030.0, 48.0, 2190.0],
+  "size": [80.0, 70.0],
+  "height": 30.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

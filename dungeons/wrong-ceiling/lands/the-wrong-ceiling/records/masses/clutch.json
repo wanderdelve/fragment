@@ -1,0 +1,14 @@
+{
+  "id": "clutch",
+  "name": "clutch",
+  "type": "cave",
+  "shape": "box",
+  "at": [1720.0, -108.0, 1790.0],
+  "size": [104.0, 104.0],
+  "height": 40.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hoard",
+  "name": "hoard",
+  "type": "cave",
+  "shape": "box",
+  "at": [2070.0, -110.0, 1650.0],
+  "size": [370.0, 310.0],
+  "height": 150.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

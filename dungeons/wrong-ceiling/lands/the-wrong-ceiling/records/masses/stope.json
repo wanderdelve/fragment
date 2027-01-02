@@ -1,0 +1,14 @@
+{
+  "id": "stope",
+  "name": "stope",
+  "type": "cave",
+  "shape": "box",
+  "at": [1870.0, 10.0, 1985.0],
+  "size": [150.0, 120.0],
+  "height": 62.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

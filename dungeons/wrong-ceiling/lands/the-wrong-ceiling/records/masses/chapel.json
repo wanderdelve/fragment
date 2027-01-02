@@ -1,0 +1,14 @@
+{
+  "id": "chapel",
+  "name": "chapel",
+  "type": "cave",
+  "shape": "box",
+  "at": [2300.0, 24.0, 2090.0],
+  "size": [120.0, 110.0],
+  "height": 46.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

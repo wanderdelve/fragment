@@ -1,0 +1,14 @@
+{
+  "id": "diggings",
+  "name": "diggings",
+  "type": "surface",
+  "shape": "box",
+  "at": [2048.0, 26.0, 2520.0],
+  "lifted": true,
+  "size": [340.0, 300.0],
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

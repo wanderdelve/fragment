@@ -1,0 +1,14 @@
+{
+  "id": "nook",
+  "name": "nook",
+  "type": "cave",
+  "shape": "box",
+  "at": [1930.0, 38.0, 2120.0],
+  "size": [70.0, 66.0],
+  "height": 28.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}

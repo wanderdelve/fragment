@@ -1,0 +1,14 @@
+{
+  "id": "breach",
+  "name": "breach",
+  "type": "cave",
+  "shape": "box",
+  "at": [1930.0, -106.0, 1830.0],
+  "size": [160.0, 150.0],
+  "height": 150.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:14Z"
+  }
+}
