@@ -1,0 +1,16 @@
+{
+  "id": "the-lookout",
+  "name": "The lookout",
+  "named": true,
+  "masses": ["diggings"],
+  "at": [2030.0, 42.0, 2548.0],
+  "radius": 40.0,
+  "difficulty": "easy",
+  "tags": ["deepwick", "archer"],
+  "note": "a slinger on the spoil heap's lookout",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:47Z"
+  }
+}

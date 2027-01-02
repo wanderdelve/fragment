@@ -1,0 +1,144 @@
+{
+ "rock": [
+  98,
+  74,
+  52
+ ],
+ "floor": [
+  118,
+  92,
+  66
+ ],
+ "grain": "smooth",
+ "rockTexture": "mud",
+ "floorTexture": "soil",
+ "streaks": {
+  "color": [
+   60,
+   44,
+   30
+  ],
+  "strength": 0.4
+ },
+ "strata": {
+  "color": [
+   120,
+   88,
+   58
+  ],
+  "every": 4,
+  "strength": 0.3
+ },
+ "patches": {
+  "color": [
+   36,
+   30,
+   26
+  ],
+  "size": 6,
+  "share": 0.25
+ },
+ "decals": [
+  {
+   "marks": [
+    "soot"
+   ],
+   "spacing": 16,
+   "size": [
+    4,
+    7
+   ],
+   "where": {
+    "surface": [
+     "wall",
+     "ceiling"
+    ]
+   }
+  },
+  {
+   "marks": [
+    "damp"
+   ],
+   "spacing": 30,
+   "size": [
+    4,
+    8
+   ],
+   "where": {
+    "surface": [
+     "wall"
+    ]
+   }
+  }
+ ],
+ "scatters": [
+  {
+   "objects": [
+    "stock-objects:bcave001",
+    "stock-objects:bcave002"
+   ],
+   "spacing": 22,
+   "scale": [
+    0.9,
+    1.2
+   ],
+   "where": {
+    "surface": [
+     "floor"
+    ],
+    "wall": [
+     [
+      0,
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "objects": [
+    "stock-objects:3pwoi3vk",
+    "stock-objects:ytth4y7y",
+    "stock-objects:5rwrvtpb"
+   ],
+   "spacing": 30,
+   "scale": [
+    0.8,
+    1.1
+   ],
+   "stands": 40,
+   "where": {
+    "surface": [
+     "floor"
+    ],
+    "wall": [
+     [
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "objects": [
+    "stock-objects:bcave012",
+    "stock-objects:bcave017"
+   ],
+   "spacing": 60,
+   "scale": [
+    0.7,
+    1.0
+   ],
+   "where": {
+    "surface": [
+     "floor"
+    ],
+    "wall": [
+     [
+      0,
+      8
+     ]
+    ]
+   }
+  }
+ ]
+}

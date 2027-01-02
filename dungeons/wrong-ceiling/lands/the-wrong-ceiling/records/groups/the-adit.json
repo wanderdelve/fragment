@@ -1,0 +1,16 @@
+{
+  "id": "the-adit",
+  "name": "The adit",
+  "named": true,
+  "masses": ["diggings"],
+  "at": [2048.0, 55.09375, 2395.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "archer"],
+  "note": "two diggers at the foot of the ramp and a slinger on the spoil heap",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:48Z"
+  }
+}

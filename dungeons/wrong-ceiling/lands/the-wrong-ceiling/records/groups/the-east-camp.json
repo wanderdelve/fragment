@@ -1,0 +1,16 @@
+{
+  "id": "the-east-camp",
+  "name": "The east camp",
+  "named": true,
+  "masses": ["diggings"],
+  "at": [2134.0, 31.6875, 2494.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "caster", "archer"],
+  "note": "a candler and a slinger by the cook spit, with a runt",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:44Z"
+  }
+}

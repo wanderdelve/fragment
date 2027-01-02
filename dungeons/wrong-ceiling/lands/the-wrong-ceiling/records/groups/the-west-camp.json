@@ -1,0 +1,16 @@
+{
+  "id": "the-west-camp",
+  "name": "The west camp",
+  "named": true,
+  "masses": ["diggings"],
+  "at": [1962.0, 26.0, 2528.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "melee"],
+  "note": "a digger and two runts round the west fire",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:18:40Z"
+  }
+}
