@@ -1,0 +1,297 @@
+{
+ "palette": [
+  {
+   "color": "#8a6a44",
+   "param": true,
+   "name": "basket"
+  },
+  {
+   "color": "#c8b890",
+   "param": true,
+   "name": "rope"
+  },
+  {
+   "color": "#4a3a2a",
+   "param": true,
+   "name": "beam"
+  }
+ ],
+ "pieces": [
+  {
+   "type": "box",
+   "size": [
+    5,
+    0.4,
+    5
+   ],
+   "at": [
+    0,
+    0.2,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    5,
+    3.2,
+    0.3
+   ],
+   "at": [
+    0,
+    1.8,
+    2.35
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    5,
+    3.2,
+    0.3
+   ],
+   "at": [
+    0,
+    1.8,
+    -2.35
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    0.3,
+    3.2,
+    5
+   ],
+   "at": [
+    2.35,
+    1.8,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    0.3,
+    3.2,
+    5
+   ],
+   "at": [
+    -2.35,
+    1.8,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    5.4,
+    0.3,
+    5.4
+   ],
+   "at": [
+    0,
+    3.45,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 2,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   }
+  },
+  {
+   "type": "cylinder",
+   "size": [
+    0.15,
+    2,
+    0.15
+   ],
+   "at": [
+    -2.2,
+    4.5,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 1,
+   "repeat": "each"
+  },
+  {
+   "type": "cylinder",
+   "size": [
+    0.15,
+    2,
+    0.15
+   ],
+   "at": [
+    2.2,
+    4.5,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 1,
+   "repeat": "each"
+  },
+  {
+   "type": "box",
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "at": [
+    0,
+    3,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 2,
+   "tile": {
+    "image": "biplank0",
+    "every": 2.0,
+    "jitter": 0.15
+   },
+   "repeat": "end"
+  },
+  {
+   "type": "cylinder",
+   "size": [
+    1.6,
+    0.5,
+    1.6
+   ],
+   "at": [
+    0,
+    3,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ],
+   "color": 2,
+   "repeat": "end"
+  }
+ ],
+ "step": [
+  0,
+  2,
+  0
+ ],
+ "ladder": {
+  "foot": [
+   0,
+   0,
+   3.5
+  ],
+  "top": [
+   0,
+   0,
+   -3
+  ]
+ },
+ "blocksSight": false,
+ "footprint": {
+  "rect": [
+   5.4,
+   5.4
+  ]
+ },
+ "height": 4,
+ "solid": {
+  "pieces": [
+   {
+    "type": "box",
+    "at": [
+     0,
+     1.7,
+     0
+    ],
+    "turn": [
+     0,
+     0,
+     0
+    ],
+    "size": [
+     5,
+     3.4,
+     5
+    ]
+   }
+  ]
+ }
+}
