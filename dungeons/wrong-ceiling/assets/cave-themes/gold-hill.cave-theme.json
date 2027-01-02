@@ -20,7 +20,7 @@
   "strength": 0.6,
   "size": 3,
   "width": 0.25,
-  "fine": true,
+  "fine": 0.5,
   "glow": {
    "color": [
     255,
