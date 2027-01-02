@@ -1,0 +1,57 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold-digger",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "armor": {
+          "head": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          },
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Deepwick Digger",
+  "id": "deepwick-digger",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "abilities": ["hoard/shoringBlow", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/shoringBlow", "stock-gameplay:humanoid/strike"]
+  },
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.25,
+  "damage": 0.9,
+  "armor": 1.0,
+  "notes": "Diggers with mauls, who shore the drifts and swing hard.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:07Z"
+  }
+}

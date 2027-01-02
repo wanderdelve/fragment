@@ -1,0 +1,74 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold-candler",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          }
+        }
+      }
+    ],
+    "scale": 1.25
+  },
+  "reaction": "hostile",
+  "name": "The Candlemother",
+  "id": "the-candlemother",
+  "family": "deepwick",
+  "levels": [14, 14],
+  "abilities": ["hoard/lightCandle", "hoard/hotWax", "stock-gameplay:ranged/fireBolt"],
+  "tags": ["caster"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/lightCandle", "hoard/hotWax", "stock-gameplay:ranged/fireBolt"]
+  },
+  "attack": {
+    "speed": 2.0,
+    "range": 30,
+    "school": "fire"
+  },
+  "armor": 0.85,
+  "health": 0.5,
+  "damage": 0.7,
+  "classification": "boss",
+  "title": "Keeper of the Candles",
+  "bossTrack": "stock-audio:cult",
+  "phases": [
+    {
+      "name": "Two Candles",
+      "starts": {
+        "healthBelow": 35
+      },
+      "tactics": {
+        "type": "priority",
+        "abilities": ["hoard/lightTwo", "hoard/hotWax", "stock-gameplay:ranged/fireBolt"]
+      }
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 300
+      },
+      "enter": "hoard/rage"
+    }
+  ],
+  "notes": "An old shaman in the Candle Chapel. Every 20 s she lights a candle in a niche, which burns down in 12 s and then flares: kill it first. Below 35% she lights two at once.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:18Z"
+  }
+}

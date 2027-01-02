@@ -1,0 +1,33 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold-hoardguard",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    }
+  },
+  "reaction": "hostile",
+  "name": "Gilded Hoardguard",
+  "id": "gilded-hoardguard",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "abilities": ["hoard/shieldBash", "stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/shieldBash", "stock-gameplay:humanoid/strike"]
+  },
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "notes": "In stolen plate gilded with the hoard's gold.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:14Z"
+  }
+}

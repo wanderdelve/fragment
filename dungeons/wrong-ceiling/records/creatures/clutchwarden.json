@@ -1,0 +1,55 @@
+{
+  "creatureType": "dragonkin",
+  "look": {
+    "body": "wyvern",
+    "scale": 1.4
+  },
+  "reaction": "hostile",
+  "name": "Clutchwarden",
+  "id": "clutchwarden",
+  "family": "dragons",
+  "classification": "boss",
+  "title": "Keeper of the Eggs",
+  "levels": [15, 15],
+  "attack": {
+    "speed": 2.4
+  },
+  "armor": 1.2,
+  "health": 0.55,
+  "damage": 0.7,
+  "resists": {
+    "fire": 50
+  },
+  "abilities": ["hoard/steamVent", "hoard/tailSweep", "hoard/hatch", "stock-gameplay:dragonkin/claw"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/hatch", "hoard/tailSweep", "hoard/steamVent", "stock-gameplay:dragonkin/claw"]
+  },
+  "phases": [
+    {
+      "name": "Last Stand",
+      "starts": {
+        "healthBelow": 30
+      },
+      "enter": "hoard/lastStand",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["hoard/tailSweep", "hoard/steamVent", "stock-gameplay:dragonkin/claw"]
+      }
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 300
+      },
+      "enter": "hoard/rage"
+    }
+  ],
+  "bossTrack": "stock-audio:cold-wyrm",
+  "tags": ["melee"],
+  "notes": "An old drake guarding the eggs in the Clutch, by a hot seep. Steam vents burst under you, and his tail sweeps round him. Every 30 s two eggs hatch. Below 30% he stops guarding and fights faster.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:19Z"
+  }
+}

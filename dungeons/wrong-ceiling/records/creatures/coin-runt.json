@@ -1,0 +1,46 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          }
+        }
+      }
+    ],
+    "scale": 0.8
+  },
+  "reaction": "hostile",
+  "name": "Coin Runt",
+  "id": "coin-runt",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.4,
+  "damage": 0.5,
+  "armor": 0.6,
+  "notes": "Small, in threes and fours, pockets full of coins.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:09Z"
+  }
+}

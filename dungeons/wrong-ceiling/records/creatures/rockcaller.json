@@ -1,0 +1,51 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "orb",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Rockcaller",
+  "id": "rockcaller",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "abilities": ["stock-gameplay:ranged/fireBolt", "hoard/rockfall"],
+  "tags": ["caster"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/rockfall", "stock-gameplay:ranged/fireBolt"]
+  },
+  "attack": {
+    "speed": 2.0,
+    "range": 30,
+    "school": "fire"
+  },
+  "health": 0.85,
+  "damage": 0.73,
+  "armor": 0.85,
+  "notes": "A geomancer who brings the ceiling down on you.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:12Z"
+  }
+}

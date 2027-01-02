@@ -1,0 +1,74 @@
+{
+  "creatureType": "dragonkin",
+  "look": {
+    "body": "dragon",
+    "coloration": "black",
+    "scale": 1.3
+  },
+  "reaction": "hostile",
+  "name": "Ashenmaw",
+  "id": "ashenmaw",
+  "family": "dragons",
+  "classification": "boss",
+  "title": "The Sleeper Under Deepwick",
+  "levels": [15, 15],
+  "attack": {
+    "speed": 2.2
+  },
+  "armor": 1.2,
+  "health": 0.5,
+  "damage": 0.7,
+  "resists": {
+    "fire": 50
+  },
+  "abilities": ["stock-gameplay:dragonkin/claw", "hoard/breath", "hoard/emberRain"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/breath", "stock-gameplay:dragonkin/claw"]
+  },
+  "intermissions": [
+    {
+      "name": "Aloft",
+      "spot": "aloft",
+      "away": true,
+      "every": 45,
+      "starts": {
+        "fightSeconds": 30
+      },
+      "ends": {
+        "phaseSeconds": 18
+      },
+      "tactics": {
+        "type": "priority",
+        "abilities": ["hoard/emberRain"]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "name": "Molten Hoard",
+      "starts": {
+        "healthBelow": 35
+      },
+      "enter": "hoard/moltenHoard",
+      "tactics": {
+        "type": "priority",
+        "abilities": ["hoard/breath", "hoard/moltenRain", "stock-gameplay:dragonkin/claw"]
+      }
+    },
+    {
+      "name": "Rage",
+      "starts": {
+        "fightSeconds": 300
+      },
+      "enter": "hoard/rage"
+    }
+  ],
+  "bossTrack": "stock-audio:burning-wings",
+  "tags": ["melee"],
+  "notes": "The dragon, half-awake, on his hoard. On the ground he claws and breathes fire in a cone, marked first. Every 45 s he takes to the air 60 ft over the gold for 18 s and spits burning gold down in marked circles. Below 35% the gold pools where it lands, and he no longer takes to the air.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:20Z"
+  }
+}

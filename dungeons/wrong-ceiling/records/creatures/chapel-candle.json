@@ -1,0 +1,27 @@
+{
+  "creatureType": "elemental",
+  "look": {
+    "body": "wisp",
+    "scale": 0.6
+  },
+  "reaction": "hostile",
+  "name": "Chapel Candle",
+  "id": "chapel-candle",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "speed": 0.1,
+  "health": 0.35,
+  "damage": 0.5,
+  "armor": 0.5,
+  "abilities": ["hoard/burnDown"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["hoard/burnDown"]
+  },
+  "tags": ["caster"],
+  "notes": "A candle the Candlemother lit. It burns down in 12 s, then flares.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:16Z"
+  }
+}

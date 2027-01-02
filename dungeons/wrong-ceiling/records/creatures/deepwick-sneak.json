@@ -1,0 +1,54 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold",
+    "colors": {
+      "primary": ["#3a2e24", "#2e251d", "#33291f"],
+      "secondary": ["#5a4632", "#4e3c2a", "#53412e"],
+      "paint": ["#d4a52a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#3a2e24", "#2e251d", "#33291f"],
+              ["#5a4632", "#4e3c2a", "#53412e"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Deepwick Sneak",
+  "id": "deepwick-sneak",
+  "family": "deepwick",
+  "levels": [13, 15],
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "stealthed": "stock-gameplay:humanoid/sneak",
+  "notes": "Waits in stealth in the side nooks.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:13:11Z"
+  }
+}

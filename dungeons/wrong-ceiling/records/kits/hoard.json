@@ -1,0 +1,1093 @@
+{
+  "id": "hoard",
+  "abilities": [
+    {
+      "id": "shoringBlow",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 30,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 10,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Shoring Blow",
+        "description": "A slow, heavy swing of the maul. It hits hard.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 30
+          }
+        ],
+        "animation": "attack",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "cast",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          },
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": "melee",
+        "cooldown": 10,
+        "castTime": 1.5
+      }
+    },
+    {
+      "id": "hotWax",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 5,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 12,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Hot Wax",
+        "description": "Flings hot wax that pools under you. Step out of it.",
+        "target": "enemy",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 8,
+            "warning": 1.5,
+            "lasts": 6,
+            "every": 1,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 5
+            },
+            "areaLook": "ripples",
+            "areaColor": "#e8c878"
+          }
+        ],
+        "animation": "cast",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 40,
+        "cooldown": 12
+      }
+    },
+    {
+      "id": "rockfall",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 14,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Rockfall",
+        "description": "Calls the ceiling down on you. Step out of the marked circle.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 9,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 20
+            }
+          }
+        ],
+        "animation": "cast",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#6a5a48", "#a89880"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 40,
+        "cooldown": 14
+      }
+    },
+    {
+      "id": "shieldBash",
+      "params": {},
+      "ability": {
+        "name": "Shield Bash",
+        "description": "A bash with a gilded shield that breaks your cast.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "interrupt",
+            "affects": "target",
+            "lockout": 3
+          },
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 8
+          }
+        ],
+        "animation": "attack",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:hit-soft",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": "melee",
+        "cooldown": 14
+      }
+    },
+    {
+      "id": "spit",
+      "params": {},
+      "ability": {
+        "name": "Spit Fire",
+        "description": "Spits a gob of fire.",
+        "target": "enemy",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 7
+          }
+        ],
+        "animation": "breath",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 30,
+        "cooldown": 6
+      }
+    },
+    {
+      "id": "caveIn",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 24,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 15,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Cave-in",
+        "description": "Knocks out a prop, and the roof comes down where you stand. Step out of the marked circle.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 12,
+            "warning": 2.5,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            },
+            "areaLook": "mist",
+            "areaColor": "#8a7a68"
+          }
+        ],
+        "animation": "attack",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#6a5a48", "#a89880"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1,
+            "pitch": 0.6
+          }
+        ],
+        "range": 150,
+        "cooldown": 15
+      }
+    },
+    {
+      "id": "caveInThree",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 24,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount", "effects.1.effect.amount", "effects.2.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 15,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Cave-in",
+        "description": "Knocks out three props, and the roof comes down round you. Step out of the marked circles.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 12,
+            "warning": 2.5,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            },
+            "areaLook": "mist",
+            "areaColor": "#8a7a68"
+          },
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 12,
+            "warning": 2.5,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            },
+            "areaLook": "mist",
+            "areaColor": "#8a7a68",
+            "from": [26, 14]
+          },
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 12,
+            "warning": 2.5,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 24
+            },
+            "areaLook": "mist",
+            "areaColor": "#8a7a68",
+            "from": [26, -14]
+          }
+        ],
+        "animation": "attack",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#6a5a48", "#a89880"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:impact",
+            "when": "impact",
+            "volume": 0.5,
+            "pitchVariation": 0.1,
+            "pitch": 0.5
+          }
+        ],
+        "range": 150,
+        "cooldown": 15
+      }
+    },
+    {
+      "id": "bringItDown",
+      "params": {},
+      "ability": {
+        "name": "Bring It Down",
+        "description": "Calls his diggers, and brings the roof down faster.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "deepwick-digger",
+            "count": 2,
+            "at": ["drift-1", "drift-2"],
+            "again": true
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#d4a52a", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "lightCandle",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 20,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Light a Candle",
+        "description": "Lights a candle in a niche. Snuff it before it burns down.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "chapel-candle",
+            "count": 1,
+            "at": ["niche-1", "niche-2", "niche-3", "niche-4"],
+            "again": true
+          }
+        ],
+        "animation": "cast",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ],
+        "cooldown": 20
+      }
+    },
+    {
+      "id": "lightTwo",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 20,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Light Two Candles",
+        "description": "Lights two candles at once. Snuff them before they burn down.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "chapel-candle",
+            "count": 2,
+            "at": ["niche-1", "niche-2", "niche-3", "niche-4"],
+            "again": true
+          }
+        ],
+        "animation": "cast",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "cooldown": 20
+      }
+    },
+    {
+      "id": "burnDown",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 40,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.amount"]
+        }
+      },
+      "ability": {
+        "name": "Burning Down",
+        "description": "The candle burns down. When it's gone, it flares and burns everyone near.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "enemies",
+            "radius": 150,
+            "amount": 40
+          }
+        ],
+        "animation": "cast",
+        "visuals": [
+          {
+            "effect": "flames",
+            "when": "impact",
+            "colors": ["#ffb040", "#fff0c0"],
+            "on": "caster",
+            "count": 40
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ],
+        "cooldown": 30,
+        "castTime": 12
+      }
+    },
+    {
+      "id": "steamVent",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 22,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 11,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Steam Vent",
+        "description": "The seep bursts under you. Step out of the marked circle.",
+        "target": "enemy",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 10,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 22
+            },
+            "areaLook": "mist",
+            "areaColor": "#d8e0e0"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 80,
+        "cooldown": 11
+      }
+    },
+    {
+      "id": "tailSweep",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 16,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Tail Sweep",
+        "description": "Sweeps his tail round him. Step out of the marked ring.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "self",
+            "radius": 18,
+            "warning": 1.5,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 20
+            }
+          }
+        ],
+        "animation": "attack",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:whoosh",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1,
+            "pitch": 0.7
+          }
+        ],
+        "cooldown": 16
+      }
+    },
+    {
+      "id": "hatch",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 30,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Hatch",
+        "description": "Two eggs crack, and hatchlings come at you.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "summon",
+            "affects": "self",
+            "creature": "hatchling",
+            "count": 2,
+            "at": ["egg-1", "egg-2", "egg-3", "egg-4"],
+            "again": true
+          }
+        ],
+        "animation": "shout",
+        "visuals": [],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1,
+            "pitch": 1.4
+          }
+        ],
+        "cooldown": 30
+      }
+    },
+    {
+      "id": "lastStand",
+      "params": {},
+      "ability": {
+        "name": "Last Stand",
+        "description": "Stops guarding the clutch, and fights faster.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "hoard/lastStand"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#c0c0c0", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "emberRain",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 3,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Ember Rain",
+        "description": "Spits burning gold down from above. Step out of the marked circle.",
+        "target": "enemy",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 10,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 20
+            },
+            "areaLook": "flames"
+          }
+        ],
+        "animation": "breath",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.25,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 250,
+        "cooldown": 3
+      }
+    },
+    {
+      "id": "moltenRain",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 3,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Molten Gold",
+        "description": "Spits burning gold that pools where it lands. Step out, and stay out.",
+        "target": "enemy",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 10,
+            "warning": 2,
+            "lasts": 0.6,
+            "every": 0.5,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 20
+            },
+            "areaLook": "flames"
+          },
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "around": "target",
+            "radius": 10,
+            "warning": 2,
+            "lasts": 20,
+            "every": 1,
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 5
+            },
+            "areaLook": "flames",
+            "areaColor": "#d4a52a"
+          }
+        ],
+        "animation": "breath",
+        "visuals": [
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ],
+        "range": 250,
+        "cooldown": 3
+      }
+    },
+    {
+      "id": "breath",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 26,
+          "min": 1,
+          "max": 300,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 16,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Fire Breath",
+        "description": "Breathes fire in a wide cone in front of him. Get beside him.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "form": "cone",
+            "cone": 70,
+            "radius": 45,
+            "warning": 2,
+            "lasts": 0.8,
+            "every": 0.5,
+            "areaLook": "flames",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 26
+            }
+          }
+        ],
+        "animation": "breath",
+        "visuals": [
+          {
+            "effect": "cone",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "scale": 2,
+            "duration": 0.8,
+            "opacity": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ],
+        "cooldown": 16
+      }
+    },
+    {
+      "id": "moltenHoard",
+      "params": {},
+      "ability": {
+        "name": "Molten Hoard",
+        "description": "Wholly awake: the burning gold stays where it lands.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "hoard/furious"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "rage",
+      "params": {},
+      "ability": {
+        "name": "Fury",
+        "description": "Past all patience, every blow lands far harder.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "self",
+            "status": "hoard/raging"
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#ff3010", "#ffffff"],
+            "on": "caster",
+            "scale": 2,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.4,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "id": "hoard/raging",
+      "name": "Raging",
+      "kind": "buff",
+      "description": "Doing far more damage.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 2.5
+        }
+      ]
+    },
+    {
+      "id": "hoard/lastStand",
+      "name": "Last Stand",
+      "kind": "buff",
+      "description": "Fighting faster.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "attackSpeed",
+          "multiply": 1.35
+        }
+      ]
+    },
+    {
+      "id": "hoard/furious",
+      "name": "Furious",
+      "kind": "buff",
+      "description": "Wholly awake.",
+      "duration": 0,
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.15
+        }
+      ]
+    }
+  ]
+}
