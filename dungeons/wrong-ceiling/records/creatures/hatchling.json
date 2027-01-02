@@ -1,9 +1,8 @@
 {
   "creatureType": "dragonkin",
   "look": {
-    "body": "dragon",
-    "coloration": "black",
-    "scale": 0.3
+    "body": "wyvern",
+    "scale": 0.5
   },
   "reaction": "hostile",
   "name": "Hatchling",
@@ -28,6 +27,6 @@
   "notes": "Newly hatched, quick and hungry.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:13:15Z"
+    "at": "2027-01-02T01:14:03Z"
   }
 }

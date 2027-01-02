@@ -30,7 +30,11 @@
           },
           "head": {
             "type": "plate",
-            "style": "tattered"
+            "style": "tattered",
+            "colors": [
+              ["#c89a2a", "#b8892a", "#d4a52a"],
+              ["#8a6a2a", "#7a5c24"]
+            ]
           }
         }
       }
@@ -80,6 +84,6 @@
   "notes": "The chief digger, in his stope. Every 15 s he knocks out a prop and the roof comes down where you stand, marked first. Below 50% it comes down in threes, and two diggers come out of the side drifts.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:13:17Z"
+    "at": "2027-01-02T01:14:03Z"
   }
 }
