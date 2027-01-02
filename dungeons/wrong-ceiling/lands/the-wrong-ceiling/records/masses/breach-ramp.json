@@ -1,0 +1,14 @@
+{
+  "id": "breach-ramp",
+  "name": "breach-ramp",
+  "type": "cave",
+  "shape": "box",
+  "at": [1800.0, -30.0, 1870.0],
+  "size": [80.0, 110.0],
+  "height": 40.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:42:10Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2e1wnxbl",
+  "creature": "ashenmaw",
+  "at": [2090.0, -84.0, 1640.0],
+  "yaw": 180.0,
+  "group": "ashenmaw",
+  "classification": "boss",
+  "levels": [15, 15],
+  "spots": {
+    "aloft": [2090, -30, 1640]
+  },
+  "leash": {
+    "corners": [
+      [1890, 1500],
+      [2260, 1500],
+      [2260, 1800],
+      [1890, 1800]
+    ],
+    "heights": [-120, 40]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:55Z"
+  }
+}

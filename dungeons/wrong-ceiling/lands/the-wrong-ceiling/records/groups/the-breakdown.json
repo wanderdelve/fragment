@@ -1,0 +1,16 @@
+{
+  "id": "the-breakdown",
+  "name": "The breakdown",
+  "named": true,
+  "masses": ["breach"],
+  "at": [1915.0, -92.0, 1850.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "caster"],
+  "note": "a hoardguard and two sneaks among the fallen rafters",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:37Z"
+  }
+}

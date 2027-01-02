@@ -1,0 +1,13 @@
+{
+  "id": "fuqm96nl",
+  "creature": "rockcaller",
+  "at": [1800.0, -21.0, 1846.0],
+  "yaw": 180.0,
+  "group": "the-breach-ramp",
+  "classification": "elite",
+  "levels": [13, 15],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:36Z"
+  }
+}

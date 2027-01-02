@@ -1,0 +1,13 @@
+{
+  "id": "e0ymn6r2",
+  "creature": "gilded-hoardguard",
+  "at": [1956.0, -108.0, 1716.0],
+  "yaw": 180.0,
+  "group": "the-hoard-s-door",
+  "classification": "elite",
+  "levels": [13, 15],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:46Z"
+  }
+}

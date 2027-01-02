@@ -1,0 +1,16 @@
+{
+  "id": "the-hatchlings",
+  "name": "The hatchlings",
+  "named": true,
+  "masses": ["clutch-way"],
+  "at": [1790.0, -108.0, 1780.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["dragons", "melee"],
+  "note": "three hatchlings loose from the clutch",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:42:10Z"
+  }
+}

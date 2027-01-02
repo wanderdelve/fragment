@@ -1,0 +1,16 @@
+{
+  "id": "the-clutchwarden",
+  "name": "The Clutchwarden",
+  "named": true,
+  "masses": ["clutch"],
+  "at": [1720.0, -108.0, 1790.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["dragons", "melee"],
+  "note": "the wyvern brooding over the clutch",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:46Z"
+  }
+}

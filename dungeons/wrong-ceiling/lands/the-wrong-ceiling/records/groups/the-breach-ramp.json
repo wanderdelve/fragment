@@ -1,0 +1,16 @@
+{
+  "id": "the-breach-ramp",
+  "name": "The breach ramp",
+  "named": true,
+  "masses": ["breach-ramp"],
+  "at": [1800.0, -21.0, 1846.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "caster", "archer"],
+  "note": "a rockcaller and a slinger on the ramp's turn",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:42:10Z"
+  }
+}

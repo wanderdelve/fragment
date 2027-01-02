@@ -1,0 +1,16 @@
+{
+  "id": "ashenmaw",
+  "name": "Ashenmaw",
+  "named": true,
+  "masses": ["hoard"],
+  "at": [2090.0, -84.0, 1640.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["dragons", "melee", "caster"],
+  "note": "the dragon on his hoard, the wrong ceiling's cause",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:47Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "the-hoard-s-door",
+  "name": "The hoard's door",
+  "named": true,
+  "masses": ["hoard"],
+  "at": [1950.0, -108.0, 1716.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "archer"],
+  "note": "two hoardguards and a slinger keeping the way into the hoard",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:44Z"
+  }
+}

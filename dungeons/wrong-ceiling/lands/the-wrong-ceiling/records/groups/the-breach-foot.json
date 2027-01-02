@@ -1,0 +1,16 @@
+{
+  "id": "the-breach-foot",
+  "name": "The breach foot",
+  "named": true,
+  "masses": [],
+  "at": [1860.0, -108.0, 1790.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "caster"],
+  "note": "a hoardguard, a candler and two runts at the foot, before the clutch",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:41:39Z"
+  }
+}
