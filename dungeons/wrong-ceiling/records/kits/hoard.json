@@ -771,7 +771,7 @@
       "params": {
         "damage": {
           "name": "Damage",
-          "default": 20,
+          "default": 15,
           "min": 1,
           "max": 300,
           "at": ["effects.0.effect.amount"]
@@ -802,7 +802,7 @@
             "effect": {
               "type": "damage",
               "affects": "self",
-              "amount": 20
+              "amount": 15
             },
             "areaLook": "flames"
           }
@@ -833,14 +833,14 @@
       "params": {
         "damage": {
           "name": "Damage",
-          "default": 20,
+          "default": 15,
           "min": 1,
           "max": 300,
           "at": ["effects.0.effect.amount"]
         },
         "cooldown": {
           "name": "Cooldown",
-          "default": 3,
+          "default": 8,
           "min": 0,
           "max": 300,
           "at": ["cooldown"]
@@ -864,7 +864,7 @@
             "effect": {
               "type": "damage",
               "affects": "self",
-              "amount": 20
+              "amount": 15
             },
             "areaLook": "flames"
           },
@@ -874,12 +874,12 @@
             "around": "target",
             "radius": 10,
             "warning": 2,
-            "lasts": 20,
+            "lasts": 12,
             "every": 1,
             "effect": {
               "type": "damage",
               "affects": "self",
-              "amount": 5
+              "amount": 2
             },
             "areaLook": "flames",
             "areaColor": "#d4a52a"
@@ -903,7 +903,7 @@
           }
         ],
         "range": 250,
-        "cooldown": 3
+        "cooldown": 8
       }
     },
     {
