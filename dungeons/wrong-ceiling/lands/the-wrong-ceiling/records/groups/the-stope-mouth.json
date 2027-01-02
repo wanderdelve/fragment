@@ -1,0 +1,16 @@
+{
+  "id": "the-stope-mouth",
+  "name": "The stope mouth",
+  "named": true,
+  "masses": ["stope-drift"],
+  "at": [1972.0, 14.0, 2024.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "caster", "archer"],
+  "note": "a rockcaller and a slinger before the stope",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:31:10Z"
+  }
+}

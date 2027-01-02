@@ -1,0 +1,13 @@
+{
+  "id": "c1g4nore",
+  "creature": "deepwick-slinger",
+  "at": [1980.0, 16.75, 2030.0],
+  "yaw": 180.0,
+  "group": "the-stope-mouth",
+  "classification": "elite",
+  "levels": [13, 15],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:28Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "the-candlemother",
+  "name": "The Candlemother",
+  "named": true,
+  "masses": ["chapel"],
+  "at": [2306.0, 24.0, 2090.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["deepwick", "caster"],
+  "note": "the shaman in the Candle Chapel",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:42Z"
+  }
+}

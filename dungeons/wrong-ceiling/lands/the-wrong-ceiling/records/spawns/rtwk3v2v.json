@@ -1,0 +1,28 @@
+{
+  "id": "rtwk3v2v",
+  "creature": "the-candlemother",
+  "at": [2306.0, 24.0, 2090.0],
+  "yaw": 180.0,
+  "group": "the-candlemother",
+  "classification": "boss",
+  "levels": [14, 14],
+  "spots": {
+    "niche-1": [2272, 24.0, 2064],
+    "niche-2": [2338, 24.0, 2064],
+    "niche-3": [2338, 24.0, 2118],
+    "niche-4": [2272, 24.0, 2118]
+  },
+  "leash": {
+    "corners": [
+      [2238, 2032],
+      [2364, 2032],
+      [2364, 2148],
+      [2238, 2148]
+    ],
+    "heights": [10, 55]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:53Z"
+  }
+}

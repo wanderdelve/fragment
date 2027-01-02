@@ -1,0 +1,16 @@
+{
+  "id": "the-candle-drift",
+  "name": "The candle drift",
+  "named": true,
+  "masses": ["candle-drift"],
+  "at": [2196.0, 24.0, 2070.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "caster", "melee"],
+  "note": "two candlers and a digger in the drift to the chapel",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:31:10Z"
+  }
+}

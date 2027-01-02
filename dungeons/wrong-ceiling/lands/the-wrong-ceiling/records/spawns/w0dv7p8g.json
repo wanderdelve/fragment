@@ -1,0 +1,13 @@
+{
+  "id": "w0dv7p8g",
+  "creature": "deepwick-sneak",
+  "at": [1924.0, 40.0, 2116.0],
+  "yaw": 180.0,
+  "group": "the-sleeping-nook",
+  "classification": "elite",
+  "levels": [13, 15],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:20Z"
+  }
+}

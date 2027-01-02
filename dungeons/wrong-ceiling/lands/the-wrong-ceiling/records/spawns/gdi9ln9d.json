@@ -1,0 +1,13 @@
+{
+  "id": "gdi9ln9d",
+  "creature": "deepwick-candler",
+  "at": [2196.0, 24.0, 2070.0],
+  "yaw": 180.0,
+  "group": "the-candle-drift",
+  "classification": "elite",
+  "levels": [13, 15],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:28Z"
+  }
+}

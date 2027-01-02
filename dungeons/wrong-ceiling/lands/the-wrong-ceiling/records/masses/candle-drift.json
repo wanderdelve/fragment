@@ -1,0 +1,14 @@
+{
+  "id": "candle-drift",
+  "name": "candle-drift",
+  "type": "cave",
+  "shape": "box",
+  "at": [2180.0, 24.0, 2070.0],
+  "size": [130.0, 50.0],
+  "height": 24.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:31:10Z"
+  }
+}

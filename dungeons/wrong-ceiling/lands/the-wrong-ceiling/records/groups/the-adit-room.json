@@ -1,0 +1,16 @@
+{
+  "id": "the-adit-room",
+  "name": "The adit room",
+  "named": true,
+  "masses": ["adit-room"],
+  "at": [2030.0, 48.0, 2186.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "melee"],
+  "note": "a digger and two runts at the cart",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:18Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "the-sleeping-nook",
+  "name": "The sleeping nook",
+  "named": true,
+  "masses": ["nook"],
+  "at": [1932.0, 40.0, 2122.0],
+  "radius": 40.0,
+  "difficulty": "normal",
+  "tags": ["deepwick", "melee", "caster"],
+  "note": "two sneaks in the bedding and a candler",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:20Z"
+  }
+}

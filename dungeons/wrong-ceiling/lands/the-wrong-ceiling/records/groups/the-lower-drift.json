@@ -1,0 +1,16 @@
+{
+  "id": "the-lower-drift",
+  "name": "The lower drift",
+  "named": true,
+  "masses": ["lower-drift"],
+  "at": [1978.0, 30.0, 2082.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "caster"],
+  "note": "a rockcaller and a digger where the drift drops",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:31:10Z"
+  }
+}

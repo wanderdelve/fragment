@@ -1,0 +1,14 @@
+{
+  "id": "lower-drift",
+  "name": "lower-drift",
+  "type": "cave",
+  "shape": "box",
+  "at": [1985.0, 30.0, 2078.0],
+  "size": [60.0, 60.0],
+  "height": 24.0,
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:31:10Z"
+  }
+}

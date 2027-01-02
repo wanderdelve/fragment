@@ -1,0 +1,16 @@
+{
+  "id": "the-counting-cave",
+  "name": "The counting cave",
+  "named": true,
+  "masses": ["counting"],
+  "at": [2066.0, 28.0, 2042.0],
+  "radius": 40.0,
+  "difficulty": "hard",
+  "tags": ["deepwick", "melee", "archer"],
+  "note": "a hoardguard over the coins, a slinger and two runts counting",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:23Z"
+  }
+}

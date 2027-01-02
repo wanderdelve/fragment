@@ -1,0 +1,16 @@
+{
+  "id": "tunnelmaster-grub",
+  "name": "Tunnelmaster Grub",
+  "named": true,
+  "masses": ["stope"],
+  "at": [1870.0, 12.0, 1986.0],
+  "radius": 40.0,
+  "difficulty": "deadly",
+  "tags": ["deepwick", "melee"],
+  "note": "the chief digger in his stope",
+  "flow": "the-wrong-ceiling",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:30:41Z"
+  }
+}
