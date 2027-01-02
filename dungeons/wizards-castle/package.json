@@ -1,20 +1,20 @@
 {
   "slug": "wizards-castle",
   "name": "The Wizard's Castle",
-  "version": "0.7",
-  "format": "3.1",
+  "version": "0.8",
+  "format": "4.1",
   "dependencies": [
     {
       "slug": "stock-gameplay",
-      "version": "1.6"
+      "version": "1.26"
     },
     {
       "slug": "stock-objects",
-      "version": "1.14"
+      "version": "1.24"
     },
     {
       "slug": "stock-audio",
-      "version": "1.2"
+      "version": "1.4"
     }
   ]
 }
