@@ -2942,6 +2942,91 @@
       "hash": "dc89fb709625bbd2f2ea53c02b1c3afa856c99250e5f2bc4a4efc0ab21ee607c",
       "size": 729565,
       "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.37/fragment-0.37-dc89fb70.zip"
+    },
+    {
+      "manifest": {
+        "slug": "fragment",
+        "name": "Fragment",
+        "version": "0.38",
+        "format": "3.14",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.25"
+          },
+          {
+            "slug": "wizards-castle",
+            "version": "0.7",
+            "hash": "83855683797108e8481b420ca91503af1c19aa340481d29e6208a211047c2a44"
+          },
+          {
+            "slug": "hydra-fen",
+            "version": "0.3",
+            "hash": "152a05a22b596b855985b2d9353f85c4586bbac3d972f15cadce8b886dfd6c66"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.23",
+            "hash": "d5ca9902c912fa8ee0e466ef4464ef33d39b99b3929dd43fe0cba28329a857b1"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.3",
+            "hash": "382401bbdefa4050bc4c3cd09ac97d0e0918db2c078a2894551aba0130ef04bf"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0",
+            "hash": "aee03c8a7bfa91567d63fed43f7c1b1c0eca2919fc3d00d1c33cded046450591"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.25",
+            "hash": "6be52b0324b877fcb044083eacfb5a70601266cffcb779b6db746ab6d82d3d8b"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.2",
+            "hash": "9e1fd623a627a169c50c7b7af45d1d847bc5d36670187dca53a59c754c1cd89c"
+          },
+          {
+            "slug": "cinder-cellars",
+            "version": "0.3",
+            "hash": "367342e3427acd408443cbf0cea346f2e05c772674ed5a835b0918b65c5dc4d9"
+          },
+          {
+            "slug": "toll-span",
+            "version": "0.1",
+            "hash": "ec22954e56a29b7ad1bfc906caf2c36e899082e0ee12b6f83bbf3207fec6b392"
+          },
+          {
+            "slug": "wrong-ceiling",
+            "version": "0.1",
+            "hash": "e6983f986d72db22bcdf9ca19f678b83a3465bd671cd8e49115dee4b9e8bec92"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "flags",
+            "items",
+            "npcs",
+            "structures",
+            "world"
+          ],
+          "lands": [
+            "fragment",
+            "the-test-chambers"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "3b5954f004f5660f363aa40a0378956167c4bbb584a490c8abd9867b485f1ce5",
+      "size": 728809,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/worlds/fragment-0.38/fragment-0.38-3b5954f0.zip"
     }
   ]
 }
