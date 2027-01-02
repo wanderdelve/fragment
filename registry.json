@@ -3111,6 +3111,52 @@
       "hash": "c5ec23f64f7fae41eaa3ca9b32e10333766b07534fc67f8ceb04d091e65dab97",
       "size": 186089,
       "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/hydra-fen-0.4/hydra-fen-0.4-c5ec23f6.zip"
+    },
+    {
+      "manifest": {
+        "slug": "toll-span",
+        "name": "The Toll Span",
+        "version": "0.2",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.24"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.1"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits",
+            "structures"
+          ],
+          "lands": [
+            "the-toll-span"
+          ],
+          "assets": [
+            "objects"
+          ]
+        }
+      },
+      "hash": "8f11c6da043fb442f3a48ad78e6610c8d240b9b8d4315cbdf45757482e0df90f",
+      "size": 54079,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/toll-span-0.2/toll-span-0.2-8f11c6da.zip"
     }
   ]
 }
