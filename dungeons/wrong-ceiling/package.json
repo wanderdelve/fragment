@@ -1,28 +1,28 @@
 {
   "slug": "wrong-ceiling",
   "name": "The Wrong Ceiling",
-  "version": "0.1",
-  "format": "3.12",
+  "version": "0.2",
+  "format": "4.1",
   "dependencies": [
     {
       "slug": "stock-gameplay",
-      "version": "1.25"
+      "version": "1.26"
     },
     {
       "slug": "stock-objects",
-      "version": "1.23"
+      "version": "1.24"
     },
     {
       "slug": "stock-grounds",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "slug": "stock-models",
-      "version": "1.25"
+      "version": "1.27"
     },
     {
       "slug": "stock-audio",
-      "version": "1.3"
+      "version": "1.4"
     }
   ]
 }
