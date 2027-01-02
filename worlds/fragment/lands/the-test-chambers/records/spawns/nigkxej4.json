@@ -1,16 +1,9 @@
 {
   "id": "nigkxej4",
   "creature": "stock-gameplay:goblin",
-  "at": [
-    2006.0,
-    10.0,
-    1958.0
-  ],
+  "at": [2006.0, 10.0, 1958.0],
   "yaw": 200.0,
-  "levels": [
-    10,
-    10
-  ],
+  "levels": [10, 10],
   "respawn": 300.0,
   "pack": "pull-3",
   "$written": {

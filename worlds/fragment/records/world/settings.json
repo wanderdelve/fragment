@@ -39,8 +39,16 @@
       "arrivals": ["xz6piwt3"]
     }
   ],
+  "joins": [
+    ["last-light", "test-chambers"],
+    ["last-light", "toll-span:toll-span"],
+    ["last-light", "hydra-fen:the-hydra-fen"],
+    ["last-light", "cinder-cellars:the-cinder-cellars"],
+    ["last-light", "wizards-castle:wizards-castle"],
+    ["last-light", "wrong-ceiling:the-wrong-ceiling"]
+  ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-19T23:35:56Z"
+    "at": "2027-01-02T03:43:10Z"
   }
 }
