@@ -3195,6 +3195,53 @@
       "hash": "b0b435b3827d4912e41022b0a3b37988a4d71a5ec23c88619ff11341adca2377",
       "size": 150842,
       "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wizards-castle-0.8/wizards-castle-0.8-b0b435b3.zip"
+    },
+    {
+      "manifest": {
+        "slug": "wrong-ceiling",
+        "name": "The Wrong Ceiling",
+        "version": "0.2",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.24"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.1"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "kits"
+          ],
+          "lands": [
+            "the-wrong-ceiling"
+          ],
+          "assets": [
+            "bodies",
+            "cave-themes",
+            "objects"
+          ]
+        }
+      },
+      "hash": "59d30eafe3966ca8357f8fb8892e67d7df30c9e0a5db12cedbdc08ab7093050a",
+      "size": 105648,
+      "url": "https://github.com/wanderdelve/fragment/releases/download/dungeons/wrong-ceiling-0.2/wrong-ceiling-0.2-59d30eaf.zip"
     }
   ]
 }
