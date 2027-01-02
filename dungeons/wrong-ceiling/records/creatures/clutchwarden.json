@@ -15,7 +15,7 @@
     "speed": 2.4
   },
   "armor": 1.2,
-  "health": 0.55,
+  "health": 0.27,
   "damage": 0.7,
   "resists": {
     "fire": 50
@@ -47,9 +47,9 @@
   ],
   "bossTrack": "stock-audio:cold-wyrm",
   "tags": ["melee"],
-  "notes": "An old drake guarding the eggs in the Clutch, by a hot seep. Steam vents burst under you, and his tail sweeps round him. Every 30 s two eggs hatch. Below 30% he stops guarding and fights faster.",
+  "notes": "An old drake guarding the eggs in the Clutch, by a hot seep. Steam vents burst under you, and his tail sweeps round him. Every 30 s an egg hatches. Below 30% he stops guarding and fights faster.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:44:46Z"
+    "at": "2027-01-02T01:54:32Z"
   }
 }

@@ -701,7 +701,7 @@
       },
       "ability": {
         "name": "Hatch",
-        "description": "Two eggs crack, and hatchlings come at you.",
+        "description": "An egg cracks, and a hatchling comes at you.",
         "target": "none",
         "school": "physical",
         "gcd": 1,
@@ -710,7 +710,7 @@
             "type": "summon",
             "affects": "self",
             "creature": "hatchling",
-            "count": 2,
+            "count": 1,
             "at": ["egg-1", "egg-2", "egg-3", "egg-4"],
             "again": true
           }
