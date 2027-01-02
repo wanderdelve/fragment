@@ -56,8 +56,8 @@
     "speed": 2.6
   },
   "armor": 1.2,
-  "health": 0.55,
-  "damage": 0.7,
+  "health": 0.42,
+  "damage": 0.75,
   "classification": "boss",
   "title": "Chief Digger",
   "bossTrack": "stock-audio:burrower",
@@ -84,6 +84,6 @@
   "notes": "The chief digger, in his stope. Every 15 s he knocks out a prop and the roof comes down where you stand, marked first. Below 50% it comes down in threes, and two diggers come out of the side drifts.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:14:03Z"
+    "at": "2027-01-02T01:43:50Z"
   }
 }
