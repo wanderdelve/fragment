@@ -37,7 +37,6 @@
   },
   "attack": {
     "speed": 2.0,
-    "range": 30,
     "school": "fire"
   },
   "health": 0.85,
@@ -46,6 +45,6 @@
   "notes": "A geomancer who brings the ceiling down on you.",
   "$written": {
     "build": "unknown",
-    "at": "2027-01-02T01:56:28Z"
+    "at": "2027-01-02T01:57:17Z"
   }
 }
